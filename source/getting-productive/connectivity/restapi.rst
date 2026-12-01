@@ -106,7 +106,7 @@ these optional OpenAPI docs annotations.
      **Example OpenApiResource.java**
 
 
-  .. literalinclude:: includes/OpenApiResource.java
+  .. literalinclude:: ../../reference/process/process-elements/includes/process-samples/src/com/axonivy/connectivity/rest/provider/OpenApiResource.java
     :language: java
     :start-after: import com.axonivy.connectivity.Person;
     :emphasize-lines: 7, 12, 13, 15, 17
