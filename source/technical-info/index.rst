@@ -8,3 +8,4 @@ Release Information
    system-requirements
    release-notes/index
    migration/index
+   update-checker
