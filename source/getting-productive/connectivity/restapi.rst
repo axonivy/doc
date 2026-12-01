@@ -6,14 +6,15 @@ REST Services
 REST (representational state transfer) is an architectural style, based on
 resources to provide inter-system communication.
 
-The Java API specification for RESTful Web Services is called `JAX-RS
-<https://docs.oracle.com/javaee/7/api/javax/ws/rs/package-summary.html#package.description>`__.
+The Java API specification for RESTful Web Services is called `Jakarta RESTful
+Web Services (JAX-RS)
+<https://jakarta.ee/specifications/restful-ws/4.0/apidocs/>`__.
 It provides portable APIs for developing, exposing and accessing web
 applications designed and implemented in compliance with principles of the REST
 architectural style.
 
-Axon Ivy uses the reference implementation libraries of JAX-RS called `Jersey
-<https://jersey.github.io/>`__.
+Axon Ivy uses the reference implementation of Jakarta RESTful Web Services
+(JAX-RS), `Eclipse Jersey <https://eclipse-ee4j.github.io/jersey/>`__.
 
 
 Call a Remote REST Service
@@ -31,8 +32,8 @@ Find examples in the :ref:`ConnectivityDemos <demo-projects>` project.
 Provide Your Own REST Services
 ------------------------------
 
-To provide a custom REST service in your Axon Ivy project, `JAX-RS
-<https://docs.oracle.com/javaee/7/api/javax/ws/rs/package-summary.html#package.description>`__
+To provide a custom REST service in your Axon Ivy project, `Jakarta RESTful Web
+Services (JAX-RS) <https://jakarta.ee/specifications/restful-ws/4.0/apidocs/>`__
 annotations can be used. A REST resource is created by adding a Java class to
 the ``src`` directory. The Java class has to use the correct annotations (as
 shown below) so it is detected as a REST resource and published automatically.
@@ -57,8 +58,8 @@ After publishing, the resource will be available on the base path
        }
    }
 
-Further information is available in the `JAX-RS API Specification
-<https://docs.oracle.com/javaee/7/api/javax/ws/rs/package-summary.html#package.description>`__.
+Further information is available in the `Jakarta RESTful Web Services API
+Specification <https://jakarta.ee/specifications/restful-ws/4.0/apidocs/>`__.
 
 Many example REST services are available in the :ref:`ConnectivityDemos
 <demo-projects>`.
