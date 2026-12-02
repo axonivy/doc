@@ -31,8 +31,7 @@ On this tab you define the Java class to be executed.
 
 Java Class
    Fully qualified name of the Java class that implements the
-   :public-api:`IProcessStartEventBean
-   </ch/ivyteam/ivy/process/eventstart/IProcessStartEventBean.html>` interface.
+   ``ch.ivyteam.ivy.process.eventstart.IProcessStartEventBean`` interface.
 
 Permission
    Defines the role that is required to be able to start a process. The
