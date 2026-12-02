@@ -239,10 +239,10 @@ will be applied to this client variable.
 
 .. code-block:: java
 
-  import javax.ws.rs.client.Entity;
+  import jakarta.ws.rs.client.Entity;
   import com.fasterxml.jackson.databind.JsonNode;
-  import javax.ws.rs.core.MultivaluedHashMap;
-  import javax.ws.rs.core.MultivaluedMap;
+  import jakarta.ws.rs.core.MultivaluedHashMap;
+  import jakarta.ws.rs.core.MultivaluedMap;
 
   MultivaluedMap map = new MultivaluedHashMap();
   map.add("title","I need a new car");
@@ -290,7 +290,7 @@ Rest Client Activity.
 
 The entry point to access REST Clients is ``Ivy.rest()``. The returned
 object is an instance of a
-`javax.ws.rs.client.WebTarget <http://docs.oracle.com/javaee/7/api/javax/ws/rs/client/WebTarget.html>`__
+`jakarta.ws.rs.client.WebTarget <https://jakarta.ee/specifications/restful-ws/4.0/apidocs/jakarta.ws.rs/jakarta/ws/rs/client/WebTarget.html>`__
 which is pre-configured as defined in the :ref:`rest-clients-configuration`. It
 provides fluent API to call the remote REST service.
 
@@ -305,7 +305,7 @@ provides fluent API to call the remote REST service.
    String token = Ivy.rest().client(UUID.fromString("e00c9735-7733-4da8-85c8-6413c6fb2cd3")).request().get(String.class);
 
    // POST request to send a complex object. Don't forget to close the response to prevent connection leaks
-   try (Response response = Ivy.rest().client("crmService").request().post(javax.ws.rs.client.Entity.json(myPerson))) {
+   try (Response response = Ivy.rest().client("crmService").request().post(jakarta.ws.rs.client.Entity.json(myPerson))) {
      if (response.getStatus() != 200) {
        throw new RuntimeException("Error failed to update person");
      }
@@ -321,7 +321,7 @@ Rest Client Activities you can reduce this duplication of effort.
 Instead of applying the configuration multiple times, you can set it
 globally in the :ref:`rest-clients-configuration`. Almost any aspect of a REST 
 Client call can be configured by implementing a custom feature
-(``javax.ws.rs.core.Feature``). Our authorization feature can be taken
+(``jakarta.ws.rs.core.Feature``). Our authorization feature can be taken
 as an example:
 ``ch.ivyteam.ivy.rest.client.authentication.HttpBasicAuthenticationFeature``.
 

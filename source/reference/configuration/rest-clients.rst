@@ -117,8 +117,8 @@ Features Section
 
 Shows the configured "features" classes. The classes configured here
 are registered in the WebTarget using the method ``register(Class)``.
-The classes need to implement a JAX-RS contract interface :code:`javax.ws.rs.core.Feature` and must
-have a default constructor.
+The classes need to implement a JAX-RS contract interface
+:code:`jakarta.ws.rs.core.Feature` and must have a default constructor.
 
 .. tip::
 
@@ -197,8 +197,8 @@ of the calling element.
 **Connection Properties**
 
 You can configure the library used to create and manage connections by setting a
-connector provider ``jersey.client.connectorProvider``. By default, the Apache
-HTTP Client (``org.glassfish.jersey.apache5.connector.Apache5ConnectorProvider``)
+connector provider ``jersey.client.connectorProvider``. By default, Apache
+HttpClient 5 (``org.glassfish.jersey.apache5.connector.Apache5ConnectorProvider``)
 is used. This library uses a connection pool to reuse connections. By default,
 the connection pool is limited to 5 connections. You can see how many
 connections are currently in use by looking at the :ref:`life stats
