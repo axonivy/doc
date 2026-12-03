@@ -71,6 +71,12 @@ Java-index
 
 Process
 -------
+- :doc:`ivy.ivyscript.deprecation <codes/ivy.ivyscript.deprecation>`
+- :doc:`ivy.ivyscript.other <codes/ivy.ivyscript.other>`
+- :doc:`ivy.ivyscript.semantic <codes/ivy.ivyscript.semantic>`
+- :doc:`ivy.ivyscript.statement <codes/ivy.ivyscript.statement>`
+- :doc:`ivy.ivyscript.syntax <codes/ivy.ivyscript.syntax>`
+- :doc:`ivy.ivyscript.variable-type-inaccessible <codes/ivy.ivyscript.variable-type-inaccessible>`
 - :doc:`ivy.process.alternative-condition-connector-missing <codes/ivy.process.alternative-condition-connector-missing>`
 - :doc:`ivy.process.alternative-condition-empty <codes/ivy.process.alternative-condition-empty>`
 - :doc:`ivy.process.boundary-event-not-bound <codes/ivy.process.boundary-event-not-bound>`
@@ -110,8 +116,6 @@ Process
 - :doc:`ivy.process.invalid-parameter-name <codes/ivy.process.invalid-parameter-name>`
 - :doc:`ivy.process.invalid-result-name <codes/ivy.process.invalid-result-name>`
 - :doc:`ivy.process.invalid-signature-character <codes/ivy.process.invalid-signature-character>`
-- :doc:`ivy.process.ivy-script-validation-message <codes/ivy.process.ivy-script-validation-message>`
-- :doc:`ivy.process.ivy-script-variable-type-inaccessible <codes/ivy.process.ivy-script-variable-type-inaccessible>`
 - :doc:`ivy.process.java-bean-class-not-defined <codes/ivy.process.java-bean-class-not-defined>`
 - :doc:`ivy.process.java-bean-class-not-found <codes/ivy.process.java-bean-class-not-found>`
 - :doc:`ivy.process.java-bean-default-constructor-missing <codes/ivy.process.java-bean-default-constructor-missing>`
