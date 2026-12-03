@@ -112,8 +112,13 @@ System Database
 OpenSearch
 ~~~~~~~~~~
 
-Version 3.10. Only required if you run your :ref:`own <opensearch-external>`
-OpenSearch instance!
+Only required if you run your :ref:`own <opensearch-external>` OpenSearch instance!
+
++---------------+--------------+
+|Supported      |Tested        |
++===============+==============+
+|3.9 - 3.x      |3.10          |
++---------------+--------------+
 
 
 .. _browser-system-requirements:
