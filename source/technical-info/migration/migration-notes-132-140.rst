@@ -181,8 +181,21 @@ The following certificate settings were moved under :code:`Connector.HTTPS.SslHo
     See the `Tomcat HTTP Connector reference <https://tomcat.apache.org/tomcat-9.0-doc/config/http.html>`_, especially the deprecated SSL connector attributes.
 
 
-Java EE to Jakarta EE Migration
+IvyContentServlet for CMS Links
 *******************************
+
+|tag-ops-changed|
+
+Since Axon Ivy Engine 14.0.3, macro evaluation in the IvyContentServlet
+(:code:`/cm/*`) is disabled by default. When CMS content is accessed through a
+URL (e.g. with :code:`ivy.cms.cr(...)`), its macros are no longer evaluated. If
+you rely on this behavior, enable
+:code:`WebServer.Servlet.IvyContentServlet.MacroExpansion` in the Engine's
+:ref:`ivy-yaml` configuration. Macro expansion evaluates embedded IvyScript, so
+only enable it if needed and your CMS content is trusted.
+
+Java EE to Jakarta EE Migration
+********************************
 
 |tag-project-auto-convert|
 
