@@ -1,3 +1,5 @@
+.. _business-data-limitations:
+
 Business Data Limitations
 -------------------------
 
@@ -9,6 +11,11 @@ Persistence
    :ref:`business-case-data` can only be applied if the case is persistent (i.e.,
    it has at least one task).
 
+   The **Persistent** setting controls workflow process data. It does not
+   control which fields are stored in Business Data. Business Data fields are
+   serialized by Jackson. If a field should not be stored, exclude it with
+   ``@JsonIgnore`` as described in :ref:`business-data-customization`.
+
 Types
    The Axon Ivy scripting types ``XML``, and ``Tree`` are not serializable.
 
@@ -19,6 +26,13 @@ Types
    Public API objects like ``IUser``, ``ITask`` should not be stored into the
    Business Data repository. Store the **Id** of a User or Task instead, and reload
    the object using this Id.
+
+   Do not store ``ch.ivyteam.ivy.scripting.objects.File`` objects that refer to
+   temporary files, such as session files. If a temporary file is no longer
+   available on disk when Business Data is loaded, deserialization can fail with
+   an ``IOException``. A possible message is ``File location is not valid``.
+   Store a document ID or metadata instead. Exclude the field with
+   ``@JsonIgnore`` if it should not be stored in Business Data.
 
    Do not change the type of a stored field (e.g., from ``Number`` to
    ``String``)! The serialization of data you stored previously will fail, and

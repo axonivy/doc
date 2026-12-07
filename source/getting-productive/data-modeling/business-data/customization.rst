@@ -1,3 +1,5 @@
+.. _business-data-customization:
+
 Customization
 -------------
 
@@ -30,6 +32,10 @@ https://github.com/FasterXML/jackson-databind/#annotations-using-custom-construc
 Field without getter/setter
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+To exclude a field from Business Data, annotate the field or its getter with
+``@JsonIgnore``. The Persistent setting does not control Business Data. See
+:ref:`business-data-limitations`.
+
 The ObjectMapper will only store fields as JSON which are accessible ``public``, either by
 getter methods or its field visibility. The recreation of such a field will fail
 if no setter is accessible ``public``. Via annotations, either the serialization
@@ -40,9 +46,9 @@ of this field can be avoided or the recreation can be enabled.
 ::
 
    public class MyCar{
+       @JsonIgnore
        private List<Wheel> wheels;
 
-       @JsonIgnore
        public List<Wheel> getWheels(){
            return wheels;
        }

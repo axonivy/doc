@@ -8,6 +8,15 @@ data that flows through your business or User Dialog process. You can build
 complex data structures in your Data Classes. Use composition to split up your
 data if the amount of your data is getting large.
 
+.. note::
+   The **Persistent** property on a Data Class attribute controls whether
+   process data is saved across task switches. It does not control which fields
+   the Business Data Repository (``ivy.repo``) stores. To exclude a field from
+   Business Data, use
+   ``@com.fasterxml.jackson.annotation.JsonIgnore``. See
+   :ref:`business-data-customization` for details and
+   :ref:`business-data-limitations` for related constraints.
+
 Types of Data Classes
 ---------------------
 
