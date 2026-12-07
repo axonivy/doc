@@ -72,6 +72,8 @@ Name / Type / Comment
    :width: 16px
    :height: 16px
 
+.. _data_class_persistent_setting:
+
 Properties
   Persistent
     Decide if the data should be persistent between task switches. If the data

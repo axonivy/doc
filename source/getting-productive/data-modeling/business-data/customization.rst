@@ -33,8 +33,13 @@ Field without getter/setter
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 To exclude a field from Business Data, annotate the field or its getter with
-``@JsonIgnore``. The Persistent setting does not control Business Data. See
-:ref:`business-data-limitations`.
+``@JsonIgnore``. The **Persistent** setting controls workflow process data, not
+Business Data serialization.
+
+For a Data Class, select the attribute in the editor and add the annotation in
+the **Annotations** section. Enter
+``@com.fasterxml.jackson.annotation.JsonIgnore`` under **Name / Class**. The
+annotation is added to the generated Java source.
 
 The ObjectMapper will only store fields as JSON which are accessible ``public``, either by
 getter methods or its field visibility. The recreation of such a field will fail
@@ -46,9 +51,9 @@ of this field can be avoided or the recreation can be enabled.
 ::
 
    public class MyCar{
-       @JsonIgnore
        private List<Wheel> wheels;
 
+       @JsonIgnore
        public List<Wheel> getWheels(){
            return wheels;
        }

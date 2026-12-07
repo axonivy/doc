@@ -11,7 +11,8 @@ Persistence
    :ref:`business-case-data` can only be applied if the case is persistent (i.e.,
    it has at least one task).
 
-   The **Persistent** setting controls workflow process data. It does not
+   The :ref:`Persistent <data_class_persistent_setting>` setting in the Data Class
+   Editor controls workflow process data across task switches. It does not
    control which fields are stored in Business Data. Business Data fields are
    serialized by Jackson. If a field should not be stored, exclude it with
    ``@JsonIgnore`` as described in :ref:`business-data-customization`.
@@ -31,8 +32,8 @@ Types
    temporary files, such as session files. If a temporary file is no longer
    available on disk when Business Data is loaded, deserialization can fail with
    an ``IOException``. A possible message is ``File location is not valid``.
-   Store a document ID or metadata instead. Exclude the field with
-   ``@JsonIgnore`` if it should not be stored in Business Data.
+   Store a document ID or metadata instead, or exclude the attribute with
+   ``@JsonIgnore`` as described in :ref:`business-data-customization`.
 
    Do not change the type of a stored field (e.g., from ``Number`` to
    ``String``)! The serialization of data you stored previously will fail, and
