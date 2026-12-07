@@ -4599,9 +4599,8 @@ msgid "OpenSearch"
 msgstr "OpenSearch"
 
 #: ../../source/engine-guide/installation/system-requirements.rst:115
-#, fuzzy
 msgid "Only required if you run your :ref:`own <opensearch-external>` OpenSearch instance!"
-msgstr "バージョン 3.8/3.9/3.10。:ref:`独自の <opensearch-external>` OpenSearch インスタンスを実行する場合にのみ必要です。"
+msgstr ":ref:`独自の <opensearch-external>` OpenSearch インスタンスを実行する場合にのみ必要です！"
 
 #: ../../source/engine-guide/installation/system-requirements.rst:120
 msgid "3.9 - 3.x"
@@ -5127,7 +5126,6 @@ msgid "**Test your filter before applying it in production.** Previously synchro
 msgstr ""
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-ad/index.rst:45
-#, fuzzy
 msgid "**Configuration**"
 msgstr "設定"
 
@@ -5336,7 +5334,6 @@ msgid "For systems with high load or when running Axon Ivy in a :ref:`cluster <c
 msgstr "高負荷のシステムや、Axon Ivy を :ref:`cluster <cluster>` で実行する場合、外部の OpenSearch インスタンスを実行する必要がある場合があります。そのためには、`OpenSearch <https://opensearch.org>`__ のドキュメントに従って OpenSearch をダウンロードしてインストールしてください。"
 
 #: ../../source/engine-guide/integration/opensearch/external.rst:11
-#, fuzzy
 msgid "We only support the versions of OpenSearch which are defined in :ref:`system requirements <engine-system-requirements>`."
 msgstr ":ref:`システム要件<engine-system-requirements>` で定義されているバージョンの OpenSearch のみサポートします。"
 
@@ -9104,9 +9101,8 @@ msgid "A sample file is created in the ``src_test`` folder of the new test proje
 msgstr "新しいテストプロジェクトの ``src_test`` フォルダーにサンプルファイルが作成されます。"
 
 #: ../../source/getting-productive/ci-testing/process-testing.rst:29
-#, fuzzy
 msgid "You now have a simple test called ``SampleIvyProcessTest``."
-msgstr "これで、``SampleProcessTest`` という名前の簡単なテストが用意できました。"
+msgstr "これで、``SampleIvyProcessTest`` という名前の簡単なテストが用意できました。"
 
 #: ../../source/getting-productive/ci-testing/process-testing.rst:31
 msgid "Note a few things at this point:"
@@ -9437,9 +9433,8 @@ msgid "Choose the ``IvyWebTest`` test type."
 msgstr ""
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:29
-#, fuzzy
 msgid "You now have a simple test called ``SampleIvyWebTestIT``."
-msgstr "これで、``SampleIvyTest`` という名前の簡単なテストが用意できました。"
+msgstr "これで、``SampleIvyWebTestIT`` という名前の簡単なテストが用意できました。"
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:41
 msgid "Write a Web Test"
@@ -9831,14 +9826,12 @@ msgid "REST (representational state transfer) is an architectural style, based o
 msgstr "REST（Representational State Transfer）は、システム間通信を提供するためのリソースをベースにしたアーキテクチャスタイルです。"
 
 #: ../../source/getting-productive/connectivity/restapi.rst:9
-#, fuzzy
 msgid "The Java API specification for RESTful Web Services is called `Jakarta RESTful Web Services (JAX-RS) <https://jakarta.ee/specifications/restful-ws/4.0/apidocs/>`__. It provides portable APIs for developing, exposing and accessing web applications designed and implemented in compliance with principles of the REST architectural style."
-msgstr "RESTful Web サービスの Java API 仕様は `JAX-RS <https://docs.oracle.com/javaee/7/api/javax/ws/rs/package-summary.html#package.description>`__ と呼ばれ、REST アーキテクチャスタイルの原則に従って設計、実装されたウェブアプリケーションを開発、公開、アクセスするためのポータブルな API を提供します。"
+msgstr "RESTful Web サービスの Java API 仕様は `Jakarta RESTful Web Services (JAX-RS) <https://jakarta.ee/specifications/restful-ws/4.0/apidocs/>`__ と呼ばれます。この仕様は、REST アーキテクチャスタイルの原則に準拠して設計・実装された Web アプリケーションを開発、公開、利用するための移植可能な API を提供します。"
 
 #: ../../source/getting-productive/connectivity/restapi.rst:16
-#, fuzzy
 msgid "Axon Ivy uses the reference implementation of Jakarta RESTful Web Services (JAX-RS), `Eclipse Jersey <https://eclipse-ee4j.github.io/jersey/>`__."
-msgstr "Axon Ivy は、JAX-RS のリファレンス実装ライブラリである `Jersey <https://jersey.github.io/>`__ を使用します。"
+msgstr "Axon Ivy は、Jakarta RESTful Web Services (JAX-RS) のリファレンス実装である `Eclipse Jersey <https://eclipse-ee4j.github.io/jersey/>`__ を使用します。"
 
 #: ../../source/getting-productive/connectivity/restapi.rst:21
 msgid "Call a Remote REST Service"
@@ -9857,9 +9850,8 @@ msgid "Provide Your Own REST Services"
 msgstr "独自の REST サービスの提供"
 
 #: ../../source/getting-productive/connectivity/restapi.rst:35
-#, fuzzy
 msgid "To provide a custom REST service in your Axon Ivy project, `Jakarta RESTful Web Services (JAX-RS) <https://jakarta.ee/specifications/restful-ws/4.0/apidocs/>`__ annotations can be used. A REST resource is created by adding a Java class to the ``src`` directory. The Java class has to use the correct annotations (as shown below) so it is detected as a REST resource and published automatically. After publishing, the resource will be available on the base path */<appName>/api/*."
-msgstr "Axon Ivy プロジェクトでカスタム REST サービスを提供するには、`JAX-RS &lt;https://docs.oracle.com/javaee/7/api/javax/ws/rs/package-summary.html#package.description&gt;`__アノテーションを使用します。Java クラスを ``src`` ディレクトリに追加して、REST リソースを作成します。REST リソースとして検出され、自動的に公開されるように、Java クラスは正しいアノテーション（以下を参照）を使用する必要があります。公開後、リソースがベースパス */<appName>/api/* で利用できるようになります。"
+msgstr "Axon Ivy プロジェクトでカスタム REST サービスを提供するには、`Jakarta RESTful Web Services (JAX-RS) <https://jakarta.ee/specifications/restful-ws/4.0/apidocs/>`__ のアノテーションを使用できます。``src`` ディレクトリに Java クラスを追加して REST リソースを作成します。このクラスが REST リソースとして検出され、自動的に公開されるように、以下に示す適切なアノテーションを付ける必要があります。公開後、リソースはベースパス */<appName>/api/* で利用できます。"
 
 #: ../../source/getting-productive/connectivity/restapi.rst:61
 msgid "Further information is available in the `Jakarta RESTful Web Services API Specification <https://jakarta.ee/specifications/restful-ws/4.0/apidocs/>`__."
@@ -15787,9 +15779,8 @@ msgid "Features Section"
 msgstr "機能セクション"
 
 #: ../../source/reference/configuration/rest-clients.rst:118
-#, fuzzy
 msgid "Shows the configured \"features\" classes. The classes configured here are registered in the WebTarget using the method ``register(Class)``. The classes need to implement a JAX-RS contract interface :code:`jakarta.ws.rs.core.Feature` and must have a default constructor."
-msgstr ":guilabel:`機能リスト` 設定されている\"機能\"クラスを表示します。ここで設定されたクラスは ``register(Class)`` メソッドを使用して WebTarget に登録されます。クラスは JAX-RS のコントラクトインターフェースを実装し、デフォルトのコンストラクタを持つ必要があります。"
+msgstr "設定されている「features」クラスを表示します。ここで設定されたクラスは ``register(Class)`` メソッドを使用して WebTarget に登録されます。クラスは JAX-RS のコントラクトインターフェース :code:`jakarta.ws.rs.core.Feature` を実装し、デフォルトコンストラクターを持つ必要があります。"
 
 #: ../../source/reference/configuration/rest-clients.rst:125
 msgid "E.g. add the :code:`JsonFeature` that maps Java objects to JSON for requests and JSON to Java objects for responses."
@@ -15889,9 +15880,8 @@ msgid "**Connection Properties**"
 msgstr "**接続のプロパティ**"
 
 #: ../../source/reference/configuration/rest-clients.rst:199
-#, fuzzy
 msgid "You can configure the library used to create and manage connections by setting a connector provider ``jersey.client.connectorProvider``. By default, Apache HttpClient 5 (``org.glassfish.jersey.apache5.connector.Apache5ConnectorProvider``) is used. This library uses a connection pool to reuse connections. By default, the connection pool is limited to 5 connections. You can see how many connections are currently in use by looking at the :ref:`life stats <engine-cockpit-monitor-services>` in the :ref:`engine-cockpit`. If all connections are in use most of the time, consider increasing the maximum number of connections in the pool to avoid performance issues. Configure it by setting the property ``jersey.client.pool.maxConnections``."
-msgstr "``jersey.client.connectorProvider`` コネクタプロバイダーを設定して、接続の作成と管理に使用するライブラリを設定できます。デフォルトでは、Apache HTTP クライアント（ ``org.glassfish.jersey.apache.connector.ApacheConnectorProvider`` ）が使用されます。このライブラリは接続プールを使用して接続を再利用します。デフォルトでは、接続プールの接続数は 5 に制限されています。 :ref:`engine-cockpit` :ref:`ライフステータス<engine-cockpit-monitor-services>` 見て、現在使用されている接続の数を確認できます。 すべての接続がほとんどの時間使用されている場合は、パフォーマンスの問題を回避するためにプールの最大接続数を増やすことを検討してください。``jersey.client.pool.maxConnections`` プロパティを設定して、プールの最大接続数を設定できます。"
+msgstr "``jersey.client.connectorProvider`` コネクタープロバイダーを設定すると、接続の作成と管理に使用するライブラリーを構成できます。デフォルトでは、Apache HttpClient 5（``org.glassfish.jersey.apache5.connector.Apache5ConnectorProvider``）が使用されます。このライブラリーは接続プールを使用して接続を再利用します。デフォルトでは、プール内の接続数は 5 に制限されています。現在使用中の接続数は、:ref:`engine-cockpit` の :ref:`ライフ統計 <engine-cockpit-monitor-services>` で確認できます。接続がほとんど常にすべて使用中の場合は、パフォーマンスの問題を避けるため、プールの最大接続数を増やすことを検討してください。``jersey.client.pool.maxConnections`` プロパティで接続数を設定します。"
 
 #: ../../source/reference/configuration/rest-clients.rst:210
 msgid "As an alternative to the Apache HTTP Client, you can use ``java.net.URLConnection`` from the Java core library (``org.glassfish.jersey.client.HttpUrlConnectorProvider``). This connection provider does not have a maximum connection limit but has other restrictions like missing NTLM support."
@@ -20532,9 +20522,8 @@ msgid "The Program Start element allows you to start a process by a custom trigg
 msgstr "プログラム開始要素を使用して、カスタムトリガーによりプロセスを開始できます。ワークフローケースの開始に有用だと思うレガシーシステムや Java 実装を統合するのに最適です。"
 
 #: ../../source/reference/process/process-elements/program-start.rst:33
-#, fuzzy
 msgid "Fully qualified name of the Java class that implements the ``ch.ivyteam.ivy.process.eventstart.IProcessStartEventBean`` interface."
-msgstr ":code:`ch.ivyteam.ivy.process.program.activity.ProgramExecutor` インターフェースを実装する Java クラスの完全修飾名。"
+msgstr "``ch.ivyteam.ivy.process.eventstart.IProcessStartEventBean`` インターフェースを実装する Java クラスの完全修飾名。"
 
 #: ../../source/reference/process/process-elements/program-start.rst:37
 msgid "Defines the role that is required to be able to start a process. The bean will set up an authorized session that calls the ``fireProcessStartEventRequest()`` from the ``eventRuntime`` to trigger a process."
@@ -20826,9 +20815,8 @@ msgid "Rest Client calls can also be executed via Public API without using the R
 msgstr "また、REST クライアントアクティビティを使用せずに、パブリック API から REST クライアントの呼び出しを実行できます。"
 
 #: ../../source/reference/process/process-elements/rest-client-activity.rst:291
-#, fuzzy
 msgid "The entry point to access REST Clients is ``Ivy.rest()``. The returned object is an instance of a `jakarta.ws.rs.client.WebTarget <https://jakarta.ee/specifications/restful-ws/4.0/apidocs/jakarta.ws.rs/jakarta/ws/rs/client/WebTarget.html>`__ which is pre-configured as defined in the :ref:`rest-clients-configuration`. It provides fluent API to call the remote REST service."
-msgstr "REST クライアントにアクセスするエントリポイントは、``Ivy.rest()`` です :ref:`rest-clients-configuration` で定義されているように、返されるオブジェクトは、事前設定済みの `javax.ws.rs.client.WebTarget <http://docs.oracle.com/javaee/7/api/javax/ws/rs/client/WebTarget.html>`__ のインスタンスです。これは、リモート REST サービスを呼び出す Fluent API を提供します。"
+msgstr "REST クライアントにアクセスするエントリーポイントは ``Ivy.rest()`` です。返されるオブジェクトは、:ref:`rest-clients-configuration` で定義された設定が適用済みの `jakarta.ws.rs.client.WebTarget <https://jakarta.ee/specifications/restful-ws/4.0/apidocs/jakarta.ws.rs/jakarta/ws/rs/client/WebTarget.html>`__ のインスタンスです。このオブジェクトは、リモート REST サービスを呼び出すための流れるような API を提供します。"
 
 #: ../../source/reference/process/process-elements/rest-client-activity.rst:297
 msgid "**Java Example**"
@@ -20843,9 +20831,8 @@ msgid "If you notice that you configure precisely the same thing on multiple Res
 msgstr "複数の REST クライアントアクティビティでまったく同じものを設定する場合、その手間を減らすことができます。"
 
 #: ../../source/reference/process/process-elements/rest-client-activity.rst:321
-#, fuzzy
 msgid "Instead of applying the configuration multiple times, you can set it globally in the :ref:`rest-clients-configuration`. Almost any aspect of a REST Client call can be configured by implementing a custom feature (``jakarta.ws.rs.core.Feature``). Our authorization feature can be taken as an example: ``ch.ivyteam.ivy.rest.client.authentication.HttpBasicAuthenticationFeature``."
-msgstr "設定を複数回適用する代わりに :ref:`rest-clients-configuration` で設定をグローバルに設定できます。カスタム機能（``javax.ws.rs.core.Feature`` ）を実装して、REST クライアント呼び出しのほぼすべての設定を行うことができます。Axon Ivy の認可機能の一例として、 ``ch.ivyteam.ivy.rest.client.authentication.HttpBasicAuthenticationFeature`` があります。"
+msgstr "設定を複数回適用する代わりに、:ref:`rest-clients-configuration` でグローバルに設定できます。カスタム機能（``jakarta.ws.rs.core.Feature``）を実装することで、REST クライアント呼び出しのほぼすべての要素を構成できます。例として、``ch.ivyteam.ivy.rest.client.authentication.HttpBasicAuthenticationFeature`` のような認証機能があります。"
 
 #: ../../source/reference/process/process-elements/script-step.rst:4
 msgid "Script Step"
@@ -23121,19 +23108,17 @@ msgid "ivy.form.textarea.value-empty"
 msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.deprecation.rst:6
-#, fuzzy
 msgid "ivy.ivyscript.deprecation"
-msgstr "IvyScript と Java の統合"
+msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.deprecation.rst:8
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "**Message:** ${name} is deprecated"
-msgstr "**メッセージ:** ページが指定されていません"
+msgstr "**メッセージ:** ${name} は非推奨です"
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.internal.rst:6
-#, fuzzy
 msgid "ivy.ivyscript.internal"
-msgstr "IvyScript と Java の統合"
+msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.internal.rst:8
 #, python-brace-format
@@ -23141,9 +23126,8 @@ msgid "**Message:** ${name} is internal and should not be used"
 msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.other.rst:6
-#, fuzzy
 msgid "ivy.ivyscript.other"
-msgstr "IvyScript"
+msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.other.rst:8
 #: ../../source/reference/validation/codes/ivy.ivyscript.semantic.rst:8
@@ -23165,9 +23149,8 @@ msgid "**Message:** A statement is expected, not an expression (maybe missing se
 msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.syntax.rst:6
-#, fuzzy
 msgid "ivy.ivyscript.syntax"
-msgstr "IvyScript"
+msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.variable-type-inaccessible.rst:6
 msgid "ivy.ivyscript.variable-type-inaccessible"
