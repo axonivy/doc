@@ -7301,9 +7301,8 @@ msgid "Dashboard"
 msgstr "ダッシュボード"
 
 #: ../../source/engine-guide/reference/engine-cockpit/index.rst:27
-#, fuzzy
 msgid "The **dashboard** provides a quick overview of your running engine. It displays real time information about open sessions, user count, working tasks and deployed applications. In addition, it shows information about the host the engine is running on. When you check for updates, information about a newer patch version is shown on the dashboard; newer major or LTS releases are not reported."
-msgstr "**ダッシュボード** には、実行中のエンジンの概要が表示されます。開いているセッション、ユーザー数、作業中のタスク、展開されているアプリケーションに関する情報がリアルタイムで表示されます。また、エンジンが動作しているホストに関する情報も表示されます。"
+msgstr "**ダッシュボード** には、実行中のエンジンの概要が表示されます。開いているセッション、ユーザー数、作業中のタスク、デプロイ済みアプリケーションに関する情報がリアルタイムで表示されます。また、エンジンが動作しているホストに関する情報も表示されます。更新を確認すると、新しいパッチバージョンに関する情報がダッシュボードに表示されます。新しいメジャーリリースやLTSリリースは通知されません。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/index.rst:34
 msgid "In the :guilabel:`Health` panel, you see if the engine is healthy. A description of the problem is displayed if it is not healthy."
