@@ -1,3 +1,5 @@
+.. _business-data-customization:
+
 Customization
 -------------
 
@@ -29,6 +31,15 @@ https://github.com/FasterXML/jackson-databind/#annotations-using-custom-construc
 
 Field without getter/setter
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+To exclude a field from Business Data, annotate the field or its getter with
+``@JsonIgnore``. The **Persistent** setting controls workflow process data, not
+Business Data serialization.
+
+For a Data Class, select the attribute in the editor and add the annotation in
+the **Annotations** section. Enter
+``@com.fasterxml.jackson.annotation.JsonIgnore`` under **Name / Class**. The
+annotation is added to the generated Java source.
 
 The ObjectMapper will only store fields as JSON which are accessible ``public``, either by
 getter methods or its field visibility. The recreation of such a field will fail
