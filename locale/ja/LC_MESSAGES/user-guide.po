@@ -1270,63 +1270,67 @@ msgstr "ワークスペースの検証"
 msgid "This setting lets you enable and disable the different validators in case you don't want to see the warnings and errors. During development, it can be helpful to temporarily disable the validators for specific file types."
 msgstr "この設定では、警告やエラーが表示されたくない場合に、さまざまなバリデータを有効にして無効にします。 開発中は、特定のファイルタイプのバリデータを一時的に無効にすることができます."
 
-#: ../../source/designer/designer-settings.rst:89
+#: ../../source/designer/designer-settings.rst:85
+msgid "To troubleshoot workspace validation, open the **Output** view and select **Axon Ivy Validation**. At the default log level, the channel shows when a workspace validation starts and finishes, including its total duration. To see more detail, set the log level for this channel to **Debug**. The debug output lists the validators that ran and how long each took."
+msgstr ""
+
+#: ../../source/designer/designer-settings.rst:94
 msgid "Axon Ivy > Process > Animation"
 msgstr "Axon Ivy > Process > Animation"
 
-#: ../../source/designer/designer-settings.rst:94
+#: ../../source/designer/designer-settings.rst:99
 msgid "Process Animation"
 msgstr "プロセスアニメーション"
 
-#: ../../source/designer/designer-settings.rst:95
+#: ../../source/designer/designer-settings.rst:100
 msgid "This setting lets you enable or disable the process animation. If enabled, whenever you simulate a process, the animation will visually guide you through the triggered processes."
 msgstr "この設定では、プロセスアニメーションを有効にまたは無効にすることができます。 有効にすると、プロセスをシミュレートすると、アニメーションはトリガーされたプロセスを視覚的にガイドします."
 
-#: ../../source/designer/designer-settings.rst:102
+#: ../../source/designer/designer-settings.rst:107
 msgid "Mode"
 msgstr "モード"
 
-#: ../../source/designer/designer-settings.rst:103
+#: ../../source/designer/designer-settings.rst:108
 msgid "Specify the process animation mode. The following modes are available:"
 msgstr "プロセスアニメーションのモードを指定します。次のモードを利用できます："
 
-#: ../../source/designer/designer-settings.rst:106
+#: ../../source/designer/designer-settings.rst:111
 msgid "Show and open all touched processes (default)"
 msgstr "すべてのタッチされたプロセスを表示し、開く (デフォルト)"
 
-#: ../../source/designer/designer-settings.rst:107
+#: ../../source/designer/designer-settings.rst:112
 msgid "Follow only in the current editor on top"
 msgstr "上の現在のエディタでのみフォロー"
 
-#: ../../source/designer/designer-settings.rst:108
+#: ../../source/designer/designer-settings.rst:113
 msgid "Follow only in open editors"
 msgstr "開いているエディターのみを追従"
 
-#: ../../source/designer/designer-settings.rst:109
+#: ../../source/designer/designer-settings.rst:114
 msgid "Do not enter dialog logic"
 msgstr "ダイアログロジックに入らない"
 
-#: ../../source/designer/designer-settings.rst:110
+#: ../../source/designer/designer-settings.rst:115
 msgid "Follow only top-level business processes"
 msgstr "トップレベルのビジネスプロセスのみをフォロー"
 
-#: ../../source/designer/designer-settings.rst:116
+#: ../../source/designer/designer-settings.rst:121
 msgid "Speed"
 msgstr "速度"
 
-#: ../../source/designer/designer-settings.rst:117
+#: ../../source/designer/designer-settings.rst:122
 msgid "Adjust the speed of the process animation."
 msgstr "プロセスアニメーションの速度を調整します。"
 
-#: ../../source/designer/designer-settings.rst:121
+#: ../../source/designer/designer-settings.rst:126
 msgid "Axon Ivy > Local Mcp"
 msgstr "アクソンアイビー > ローカルマップ"
 
-#: ../../source/designer/designer-settings.rst:122
+#: ../../source/designer/designer-settings.rst:127
 msgid "Enable local loopback MCP endpoints for third-party harness automation clients."
 msgstr "サードパーティ製のハーネスオートメーションクライアント用のローカルループバックMCPエンドポイントを有効にします."
 
-#: ../../source/designer/designer-settings.rst:126
+#: ../../source/designer/designer-settings.rst:131
 msgid "Use only on trusted machines."
 msgstr "信頼できる機械だけを使用して下さい."
 
@@ -4594,7 +4598,7 @@ msgstr "MySQL 9.7 はまだサポートされていません。詳しくは `こ
 
 #: ../../source/engine-guide/installation/system-requirements.rst:113
 #: ../../source/engine-guide/integration/opensearch/index.rst:4
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:43
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:58
 msgid "OpenSearch"
 msgstr "OpenSearch"
 
@@ -5889,7 +5893,7 @@ msgid "Keep in mind that an unfavorable log configuration can lead to failures. 
 msgstr "推奨されないログの設定により、異常が発生する可能性があることに留意してください。例えば、ルートログレベルを DEBUG に設定すると、多くのログが書き込まれ、エンジンのリソースが枯渇して他のタスクを実行できなくなります。"
 
 #: ../../source/engine-guide/monitoring/logging.rst:27
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:2
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:4
 #: ../../source/reference/process/process-elements/rest-client-activity.rst:222
 #: ../../source/reference/process/process-elements/web-service-process-start.rst:140
 msgid "Customization"
@@ -6045,8 +6049,8 @@ msgstr "実行されるプロセス要素ごとに 1 つのエントリがビュ
 #: ../../source/engine-guide/monitoring/process-element-performance.rst:64
 #: ../../source/reference/data/index.rst:32
 #: ../../source/reference/data/index.rst:59
-#: ../../source/reference/data/index.rst:103
-#: ../../source/reference/data/index.rst:116
+#: ../../source/reference/data/index.rst:105
+#: ../../source/reference/data/index.rst:118
 #: ../../source/reference/process/process-elements/common-tabs.rst:169
 #: ../../source/reference/process/process-elements/start.rst:97
 msgid "Name"
@@ -7297,67 +7301,67 @@ msgid "Dashboard"
 msgstr "ダッシュボード"
 
 #: ../../source/engine-guide/reference/engine-cockpit/index.rst:27
-msgid "The **dashboard** provides a quick overview of your running engine. It displays real time information about open sessions, user count, working tasks and deployed applications. In addition, it shows information about the host the engine is running on."
-msgstr "**ダッシュボード** には、実行中のエンジンの概要が表示されます。開いているセッション、ユーザー数、作業中のタスク、展開されているアプリケーションに関する情報がリアルタイムで表示されます。また、エンジンが動作しているホストに関する情報も表示されます。"
+msgid "The **dashboard** provides a quick overview of your running engine. It displays real time information about open sessions, user count, working tasks and deployed applications. In addition, it shows information about the host the engine is running on. When you check for updates, information about a newer patch version is shown on the dashboard; newer major or LTS releases are not reported."
+msgstr "**ダッシュボード** には、実行中のエンジンの概要が表示されます。開いているセッション、ユーザー数、作業中のタスク、デプロイ済みアプリケーションに関する情報がリアルタイムで表示されます。また、エンジンが動作しているホストに関する情報も表示されます。更新を確認すると、新しいパッチバージョンに関する情報がダッシュボードに表示されます。新しいメジャーリリースやLTSリリースは通知されません。"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:32
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:34
 msgid "In the :guilabel:`Health` panel, you see if the engine is healthy. A description of the problem is displayed if it is not healthy."
 msgstr ":guilabel:`ヘルス` パネルには、エンジンが正常かどうかが表示されます。正常でない場合は、問題の説明が表示されます。"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:35
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:37
 msgid "In the :guilabel:`License` panel you have a quick overview of your license. In the :ref:`engine-cockpit-license` view you have more information and the ability to upload a new license."
 msgstr ":guilabel:`ライセンス` パネルには、ライセンスの概要が表示されます :ref:`engine-cockpit-license` ビューで詳細を確認し、新しいライセンスをアップロードできます。"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:39
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:41
 msgid "If you have configured an EMail server you can test it by clicking on the :guilabel:`Send` button in the :guilabel:`Email` panel. This will send a test Email."
 msgstr "メールサーバーを設定している場合は、:guilabel:`メール` パネルの :guilabel:`送信` ボタンをクリックしてテストできます。これにより、テストメールが送信されます。"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:46
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:48
 msgid "Top Menu"
 msgstr "トップメニュー"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:47
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:49
 msgid "A breadcrumb in the top menu bar on the right side helps you navigate and shows your current location. On the left side are different items that provide important and useful information or features like:"
 msgstr "右上のトップメニューバーにあるパンくずナビゲーションに、現在位置が表示されます。左側には、以下のような重要で役立つ情報や機能が表示されます。"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:50
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:52
 msgid "License messages"
 msgstr "ライセンスメッセージ"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:51
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:53
 msgid "Cluster warning"
 msgstr "クラスタの警告"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:52
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:54
 msgid "Health messages"
 msgstr "ヘルスメッセージ"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:53
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:55
 msgid "Documentation"
 msgstr "ドキュメント"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:54
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:56
 msgid "Switch between dark and light mode"
 msgstr "ダークテーマとライトテーマの切り替え"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:55
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:57
 msgid "Administrator user menu"
 msgstr "管理者ユーザーメニュー"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:57
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:59
 msgid "Some items may not be available or shown depending on your engine."
 msgstr "エンジンによって、使用できない項目や表示されない項目があります。"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:60
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:62
 #: ../../source/reference/configuration/persistence.rst:54
 #: ../../source/reference/data/index.rst:26
-#: ../../source/reference/data/index.rst:100
+#: ../../source/reference/data/index.rst:102
 #: ../../source/reference/process/ivyscript/editor.rst:35
 #: ../../source/reference/process/process-outline-view.rst:13
 msgid "Features"
 msgstr "機能"
 
-#: ../../source/engine-guide/reference/engine-cockpit/index.rst:61
+#: ../../source/engine-guide/reference/engine-cockpit/index.rst:63
 msgid "Additional configuration views of the cockpit are accessible via menu drawer."
 msgstr "コックピットの追加の設定ビューにはメニュードロワーからアクセスできます。"
 
@@ -7526,7 +7530,7 @@ msgstr "**ヘルスチェック** ビューには、すべてのヘルスチェ�
 #: ../../source/getting-productive/user-interface/user-dialogs/html-dialog-workflow.rst:2
 #: ../../source/getting-productive/workflow/index.rst:4
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:521
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:381
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:387
 msgid "Workflow"
 msgstr "Workflow"
 
@@ -9788,7 +9792,7 @@ msgstr "以下のジェネリック要素があります。"
 
 #: ../../source/getting-productive/connectivity/process-extensions.rst:130
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:659
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:438
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:444
 msgid ":ref:`process-element-program-start`"
 msgstr ":ref:`process-element-program-start`"
 
@@ -9799,7 +9803,7 @@ msgstr "（外部）イベントの発生時に新しいプロセスの開始を
 #: ../../source/getting-productive/connectivity/process-extensions.rst:133
 #: ../../source/getting-productive/process-modeling/process-modeling/index.rst:55
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:661
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:440
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:446
 msgid ":ref:`process-element-wait-program-intermediate-event`"
 msgstr ":ref:`process-element-wait-program-intermediate-event`"
 
@@ -9809,7 +9813,7 @@ msgstr "（外部）イベントが発生するまでプロセスの実行を中
 
 #: ../../source/getting-productive/connectivity/process-extensions.rst:136
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:660
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:439
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:445
 msgid ":ref:`process-element-pi`"
 msgstr ":ref:`process-element-pi`"
 
@@ -10076,55 +10080,63 @@ msgstr "楽観ロック"
 msgid "Business Data supports optimistic locking. It is possible to check if the current version is up to date and save only if there are differences. It is possible to update a value partially so that multiple participants can work on different parts of the same Business Data value. See the *Concurrent Modification* :ref:`WorkflowDemos projects <demo-projects>` for a practical example."
 msgstr "Business Data は楽観ロックをサポートしています。現在のバージョンが最新かどうかを確認し、差分がある場合にのみ保存できます。また、値の一部だけを更新できるため、複数の参加者が同じ Business Data の異なる部分を編集できます。具体例については、:ref:`WorkflowDemos projects <demo-projects>` の *Concurrent Modification* を参照してください。"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:4
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:6
 msgid "The BusinessData store serializes Java objects to schema-less JSON by using `Jackson <https://github.com/FasterXML/jackson>`__. Axon Ivy DataClasses can be serialized with Jackson. However, Jackson can store and load any Java object hierarchy. The following customizations will help you to store your special plain old Java objects, which may not be serializable by default."
 msgstr "ビジネスデータストアは、`Jackson <https://github.com/FasterXML/jackson>`__ を使用して、Java オブジェクトをスキーマレス JSON にシリアライズします。Axon Ivy のデータクラスは Jackson でシリアライズできます。ただし、Jackson は任意の Java オブジェクト階層を格納し、読み込むことができます。以下のカスタマイズを利用して、デフォルトではシリアライズできないような特殊な古い Java オブジェクトを格納できます。"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:12
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:14
 msgid "Jackson is not only used for BusinessData serialization, but also to provide and :ref:`integration-rest`. If you customize the serialization of Jackson, it will very likely also affect the serialization of Java objects used as input or return parameters of REST services. If a serialization behavior must only be applied for the BusinessData serialization, declare it as :ref:`business-data-own-module`."
 msgstr "Jackson は、ビジネスデータのシリアライズに使用されるだけでなく :ref:`integration-rest` の提供にも使用されます。Jackson のシリアライズをカスタマイズすると、REST サービスの入力パラメーターまたは戻りパラメーターとして使用される Java オブジェクトのシリアライズにも影響が及ぶ可能性が非常に高くなります。シリアライズの動作をビジネスデータのシリアライズにのみ適用する必要がある場合は :ref:`business-data-own-module` として宣言してください。"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:20
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:22
 msgid "Custom constructor"
 msgstr "カスタムコンストラクタ"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:22
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:24
 msgid "The deserializer expects an empty default constructor to recreate a Java object. If you have a non-default constructor (with parameters) or a factory method to create instances of your object, Jackson annotations are required so that the deserializer knows how to recreate the object."
 msgstr "デシリアライザは、空のデフォルトコンストラクタを想定して、Java オブジェクトを再作成します。デフォルトでないコンストラクタ（パラメーター付き）やファクトリメソッドを使用してオブジェクトのインスタンスを作成する場合は、デシリアライザがオブジェクトを再作成する方法を認識できるように、Jackson のアノテーションが必要です。"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:27
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:29
 msgid "For a sample see: https://github.com/FasterXML/jackson-databind/#annotations-using-custom-constructor"
 msgstr "サンプルについては、https://github.com/FasterXML/jackson-databind/#annotations-using-custom-constructor を参照してください。"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:31
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:33
 msgid "Field without getter/setter"
 msgstr "getter/setter のないフィールド"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:33
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:35
+msgid "To exclude a field from Business Data, annotate the field or its getter with ``@JsonIgnore``. The **Persistent** setting controls workflow process data, not Business Data serialization."
+msgstr ""
+
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:39
+msgid "For a Data Class, select the attribute in the editor and add the annotation in the **Annotations** section. Enter ``@com.fasterxml.jackson.annotation.JsonIgnore`` under **Name / Class**. The annotation is added to the generated Java source."
+msgstr ""
+
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:44
 msgid "The ObjectMapper will only store fields as JSON which are accessible ``public``, either by getter methods or its field visibility. The recreation of such a field will fail if no setter is accessible ``public``. Via annotations, either the serialization of this field can be avoided or the recreation can be enabled."
 msgstr "ObjectMapperは、getter メソッドやフィールドの可視性によって ``パブリック`` アクセス可能なフィールドのみを JSON として保存します。``パブリック`` アクセス可能な setter がない場合、そのようなフィールドの再作成は失敗します。アノテーションにより、このフィールドのシリアライズを回避したり、再作成を有効にしたりすることができます。"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:38
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:49
 msgid "**Avoid the serialization of a field:**"
 msgstr "**フィールドのシリアライズの回避：**"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:51
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:62
 msgid "**Enable recreation of a setterless field:**"
 msgstr "**setter のないフィールドの再作成の有効化：**"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:67
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:78
 msgid "Own module"
 msgstr "独自のモジュール"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:69
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:80
 msgid "If simple annotations do not solve a serialization task problem, it's possible to write a custom serializer and deserializer for Jackson. You have to implement a class that extends ``com.fasterxml.jackson.databind.module.SimpleModule`` and add your custom code to it. Register the class via SPI: create a file ``META-INF/services/com.fasterxml.jackson.databind.Module`` and store the qualified name of your module implementation in this file."
 msgstr "単純なアノテーションではシリアライズタスクの問題を解決できない場合、Jackson 用のカスタムシリアライザとデシリアライザを作成できます。 ``com.fasterxml.jackson.databind.module.SimpleModule`` を拡張するクラスを実装し、カスタムコードをそのクラスに追加する必要があります。SPI を介してクラスを登録します。 ``META-INF/services/com.fasterxml.jackson.databind.Module`` ファイルを作成し、このファイルにモジュール実装の修飾名を格納してください。"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:76
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:87
 msgid "However, if you need to serialize instances of a popular library, there could already be a Jackson module available that handles its serialization. See https://github.com/FasterXML/jackson#third-party-datatype-modules"
 msgstr "なお、一般的なライブラリのインスタンスをシリアライズする必要がある場合は、そのシリアライズを処理する Jackson モジュールがすでに公開されている可能性があります。https://github.com/FasterXML/jackson#third-party-datatype-modules を確認してください。"
 
-#: ../../source/getting-productive/data-modeling/business-data/customization.rst:81
+#: ../../source/getting-productive/data-modeling/business-data/customization.rst:92
 msgid "If a module is already available ``public``, add its JAR to the classpath of your project."
 msgstr "モジュールがすでに ``パブリック`` で利用可能な場合は、その JAR をプロジェクトのクラスパスに追加します。"
 
@@ -10144,68 +10156,76 @@ msgstr "ビジネスデータ構造は、通常のデータクラスを宣言し
 msgid "Moreover, the business data feature allows you to search the stored data by defining field based filters."
 msgstr "さらに、ビジネスデータ機能では、フィールドベースのフィルターを定義して、格納されたデータを検索できます。"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:2
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:4
 msgid "Business Data Limitations"
 msgstr "ビジネスデータの制限"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:4
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:6
 msgid "Size"
 msgstr "サイズ"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:5
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:7
 msgid "The Business Data store is not designed to store huge binary objects like PDFs."
 msgstr "ビジネスデータストアは、PDF のような巨大なバイナリオブジェクトを格納するようには設計されていません。"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:8
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:10
 #: ../../source/getting-productive/data-modeling/persistence/index.rst:4
 msgid "Persistence"
 msgstr "永続性"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:9
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:11
 msgid ":ref:`business-case-data` can only be applied if the case is persistent (i.e., it has at least one task)."
 msgstr ":ref:`business-case-data` は、ケースが永続的である（つまり、少なくとも 1 つのタスクがある）場合にのみ適用できます。"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:12
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:14
+msgid "The :ref:`Persistent <data_class_persistent_setting>` setting in the Data Class Editor controls workflow process data across task switches. It does not control which fields are stored in Business Data. Business Data fields are serialized by Jackson. If a field should not be stored, exclude it with ``@JsonIgnore`` as described in :ref:`business-data-customization`."
+msgstr ""
+
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:20
 msgid "Types"
 msgstr "型"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:13
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:21
 msgid "The Axon Ivy scripting types ``XML``, and ``Tree`` are not serializable."
 msgstr "Axon Ivy のスクリプト型である ``XML`` と ``ツリー`` はシリアライズできません。"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:15
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:23
 msgid "You can store Collection types like an ``ArrayList`` in a field, but not as the root object. Always use a simple DataClass or plain old Java objects as the root object to store and load in the repository."
 msgstr "フィールドに ``ArrayList`` のような収集タイプを格納することはできますが、ルートオブジェクトとして格納することはできません。リポジトリに格納し、読み込むルートオブジェクトには、必ず単純なデータクラスまたは古い Java オブジェクトを使用してください。"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:19
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:27
 msgid "Public API objects like ``IUser``, ``ITask`` should not be stored into the Business Data repository. Store the **Id** of a User or Task instead, and reload the object using this Id."
 msgstr "``IUser``、``ITask`` のようなパブリック API オブジェクトをビジネスデータリポジトリに格納しないでください。代わりにユーザーやタスクの **ID** を保存し、この ID を使用してオブジェクトを再度読み込みます。"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:23
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:31
+msgid "Do not store ``ch.ivyteam.ivy.scripting.objects.File`` objects that refer to temporary files, such as session files. If a temporary file is no longer available on disk when Business Data is loaded, deserialization can fail with an ``IOException``. A possible message is ``File location is not valid``. Store a document ID or metadata instead, or exclude the attribute with ``@JsonIgnore`` as described in :ref:`business-data-customization`."
+msgstr ""
+
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:38
 msgid "Do not change the type of a stored field (e.g., from ``Number`` to ``String``)! The serialization of data you stored previously will fail, and Axon Ivy cannot find Business Data with the new type via the search API as the search index is `strongly typed <https://opensearch.org/docs/latest/field-types/>`__."
 msgstr "格納されたフィールドの型を変更しないでください（``Number`` から ``String`` など）。検索インデックスは `strongly typed <https://opensearch.org/docs/latest/field-types/>`__ のため、以前に保存したデータのシリアライズに失敗し、Axon Ivy は検索 API から新しい型を持つビジネスデータを見つけられません。"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:29
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:44
 msgid "Project Dependencies"
 msgstr "プロジェクトの依存関係"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:30
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:45
 msgid "When using the same Business Data value type in the projects 'a' and 'b', it is best to define the data classes for the business data in a separate project 'base'. Then define a dependency from projects 'a' and 'b' to project 'base'."
 msgstr "プロジェクト「a」と「b」で同じビジネスデータ値型を使用する場合は、ビジネスデータのデータクラスを別のプロジェクト「base」で定義するのが最適です。それから、プロジェクト「a」と「b」からプロジェクト「base」への依存関係を定義します。"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:37
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:52
 msgid "If you use an object of a type defined in project 'a' inside the business data value (e.g., add it to a list), then the business data value cannot be loaded in project 'b'. This is because project 'b' is not depending on project 'a' and therefore cannot load objects of classes that are defined in project 'a'."
 msgstr "プロジェクト「a」で定義された型のオブジェクトをビジネスデータ値の内部で使用する場合（リストへの追加など）、そのビジネスデータ値はプロジェクト「b」では読み込むことができません。これは、プロジェクト「b」がプロジェクト「a」に依存していないため、プロジェクト「a」で定義されているクラスのオブジェクトを読み込むことができないためです。"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:44
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:59
 msgid "The business data is duplicated into OpenSearch. This offers powerful search capabilities. However, there are limitations to be dealt with."
 msgstr "ビジネスデータは OpenSearch に複製されます。OpenSearch は強力な検索機能を提供しますが、対処すべき制限もあります。"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:47
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:62
 msgid "Do not use a ``Map`` with random or generated keys in your data structure, as this forces the creation of an OpenSearch mapping for every data item."
 msgstr "データ構造にランダムなキーや生成されたキーを含む ``マップ`` を使用しないでください。データ項目ごとに OpenSearch マッピングを作成しなければならなくなります。"
 
-#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:50
+#: ../../source/getting-productive/data-modeling/business-data/limitations.rst:65
 msgid "Prevent cyclic references and back references from lists to the parent object, as this can lead to huge json structures while expanding these data structures."
 msgstr "親オブジェクトへのリストからの循環参照や逆参照は避けてください。これらのデータ構造が拡大し、json 構造が巨大化する可能性があります。"
 
@@ -13698,7 +13718,7 @@ msgstr "タスクの状態"
 #: ../../source/getting-productive/workflow/case-task/states.rst:109
 #: ../../source/getting-productive/workflow/case-task/states.rst:133
 #: ../../source/getting-productive/workflow/case-task/states.rst:183
-#: ../../source/reference/data/index.rst:76
+#: ../../source/reference/data/index.rst:78
 msgid "Persistent"
 msgstr "Persistent"
 
@@ -15351,7 +15371,7 @@ msgstr "|generate-icon| を押して、データベース接続からデータ�
 
 #: ../../source/reference/configuration/databases.rst:43
 #: ../../source/reference/configuration/rest-clients.rst:240
-#: ../../source/reference/data/index.rst:109
+#: ../../source/reference/data/index.rst:111
 msgid "Generate"
 msgstr "生成"
 
@@ -15652,8 +15672,8 @@ msgid "**Only Listed:** Only the explicitly listed classes are included. No auto
 msgstr "**リストのみ:** 明示的にリストされているクラスのみが含まれています。 自動発見はありません."
 
 #: ../../source/reference/configuration/persistence.rst:79
-#: ../../source/reference/data/index.rst:75
-#: ../../source/reference/data/index.rst:131
+#: ../../source/reference/data/index.rst:77
+#: ../../source/reference/data/index.rst:133
 #: ../../source/reference/dialog/form-editor.rst:190
 #: ../../source/reference/process/process-elements/web-service-call-activity.rst:36
 msgid "Properties"
@@ -16389,7 +16409,7 @@ msgid "Use this field to document your Data Class."
 msgstr "このフィールドを使用して、データクラスをドキュメント化します。"
 
 #: ../../source/reference/data/index.rst:40
-#: ../../source/reference/data/index.rst:81
+#: ../../source/reference/data/index.rst:83
 msgid "Annotations"
 msgstr "アノテーション"
 
@@ -16418,7 +16438,7 @@ msgid ":ref:`Entity <persistence-entity-classes>`"
 msgstr ":ref:`エンティティ<persistence-entity-classes>`"
 
 #: ../../source/reference/data/index.rst:53
-#: ../../source/reference/data/index.rst:113
+#: ../../source/reference/data/index.rst:115
 #: ../../source/reference/dialog/xhtml-editor.rst:50
 msgid "Attributes"
 msgstr "属性"
@@ -16451,211 +16471,211 @@ msgstr "コメント"
 msgid "Use this field to document your attribute."
 msgstr "このフィールドを使用して、属性をドキュメント化します。"
 
-#: ../../source/reference/data/index.rst:77
+#: ../../source/reference/data/index.rst:79
 msgid "Decide if the data should be persistent between task switches. If the data is not set to be persistent, then you lose all information if the execution of the process passes a task switch process element."
 msgstr "タスクスイッチ間でデータを永続化するかどうかを決定します。データが永続に設定されていない場合、プロセスの実行がタスクスイッチプロセス要素を通過すると、すべての情報が失われます。"
 
-#: ../../source/reference/data/index.rst:82
+#: ../../source/reference/data/index.rst:84
 msgid "Use annotations on your attributes for advanced configuration. The annotations will be written as is into the generated Java file. Therefore, you need to use the fully qualified name of the annotation and provide all desired arguments."
 msgstr "属性でアノテーションを使用して、高度な設定を行うことができます。アノテーションは、生成された Java ファイルにそのまま書き込まれます。そのため、アノテーションの完全修飾名を使用し、必要な引数をすべて指定する必要があります。"
 
-#: ../../source/reference/data/index.rst:90
+#: ../../source/reference/data/index.rst:92
 msgid "Entity Class Editor"
 msgstr "エンティティクラスエディター"
 
-#: ../../source/reference/data/index.rst:92
+#: ../../source/reference/data/index.rst:94
 msgid "Use this editor to add, delete, and edit your Entity Class and its Attributes."
 msgstr "このエディターを使用して、エンティティクラスとその属性を追加、削除、編集します。"
 
-#: ../../source/reference/data/index.rst:95
+#: ../../source/reference/data/index.rst:97
 msgid "All the features mentioned in the :ref:`data-class-editor` apply to this editor as well. This is simply an extension of those features specific to Entity Classes."
 msgstr ":ref:`data-class-editor` で言及されているすべての機能は、このエディターにも適用されます。これは単にエンティティクラスに特化した機能を拡張したものです。"
 
-#: ../../source/reference/data/index.rst:102
+#: ../../source/reference/data/index.rst:104
 msgid "Database Table"
 msgstr "データベース表"
 
-#: ../../source/reference/data/index.rst:104
+#: ../../source/reference/data/index.rst:106
 msgid "The name of the database table of your Entity Class. If not specified, the name of your Entity Class is used. This value is used when the database table of your Entity Class gets generated."
 msgstr "エンティティクラスのデータベース表の名前。指定されない場合は、エンティティクラスの名前が使用されます。エンティティクラスのデータベース表の生成時にこの値が使用されます。"
 
-#: ../../source/reference/data/index.rst:108
+#: ../../source/reference/data/index.rst:110
 msgid "Data Repository"
 msgstr "データリポジトリ"
 
-#: ../../source/reference/data/index.rst:110
+#: ../../source/reference/data/index.rst:112
 msgid "Select to create :ref:`data-repository-api` for the Entity Class."
 msgstr "選択すると、エンティティクラスの :ref:`data-repository-api` が作成されます。"
 
-#: ../../source/reference/data/index.rst:115
+#: ../../source/reference/data/index.rst:117
 msgid "Database Field"
 msgstr "データベースフィールド"
 
-#: ../../source/reference/data/index.rst:117
+#: ../../source/reference/data/index.rst:119
 msgid "The name of the database table column of this Attribute. This value is used when the database table of your Entity Class gets generated. Allowed characters are the letters A-Z, the digits 0-9, and the underscore ``_``."
 msgstr "この属性のデータベース表の列の名前。エンティティクラスのデータベース表の生成時にこの名前が使用されます。使用可能な文字は、英字（A ～ Z）、数字（0 ～ 9）、アンダースコア（``_``）です。"
 
-#: ../../source/reference/data/index.rst:121
+#: ../../source/reference/data/index.rst:123
 msgid "Length"
 msgstr "文字数"
 
-#: ../../source/reference/data/index.rst:122
+#: ../../source/reference/data/index.rst:124
 msgid "The length of the field in the database table. The following Attribute types can have their length defined and have the specified default values:"
 msgstr "データベース表内のフィールドの文字数。以下の属性タイプには文字数を定義でき、指定された初期値を持ちます。"
 
-#: ../../source/reference/data/index.rst:125
+#: ../../source/reference/data/index.rst:127
 msgid "``String`` : 255"
 msgstr "``String``：255"
 
-#: ../../source/reference/data/index.rst:126
+#: ../../source/reference/data/index.rst:128
 msgid "``BigDecimal`` : 19,2"
 msgstr "``BigDecimal``：19、2"
 
-#: ../../source/reference/data/index.rst:127
+#: ../../source/reference/data/index.rst:129
 msgid "``BigInteger`` : 19,2"
 msgstr "``BigInteger``：19、2"
 
-#: ../../source/reference/data/index.rst:129
+#: ../../source/reference/data/index.rst:131
 msgid "Changing the length has only an effect if the database schema is recreated."
 msgstr "文字数の変更は、データベーススキーマを再作成した場合にのみ、有効です。"
 
-#: ../../source/reference/data/index.rst:132
+#: ../../source/reference/data/index.rst:134
 msgid "**ID**: Defines the primary key field of an entity. Every Entity Class must have exactly one primary key."
 msgstr "**ID** ：エンティティの主キーフィールドを定義します。各エンティティクラスは 1 つの主キーを持つ必要があります。"
 
-#: ../../source/reference/data/index.rst:134
+#: ../../source/reference/data/index.rst:136
 msgid "**Generated**: Defines if the primary key should be generated automatically."
 msgstr "**Generated** ：主キーを自動的に生成するかどうかを定義します。"
 
-#: ../../source/reference/data/index.rst:136
+#: ../../source/reference/data/index.rst:138
 msgid "**Not nullable**: Defines whether the field value can be ``NULL`` in the database."
 msgstr "**Not nullable** ：データベースのフィールドの値を ``NULL`` にできるかどうかを定義します。"
 
-#: ../../source/reference/data/index.rst:138
+#: ../../source/reference/data/index.rst:140
 msgid "**Unique**: Defines whether the field value must be unique across the database table column."
 msgstr "**Unique** ：データベース表の列のフィールド値が一意でなければならないかどうかを定義します。"
 
-#: ../../source/reference/data/index.rst:140
+#: ../../source/reference/data/index.rst:142
 msgid "**Not updateable**: Defines whether the column is omitted in ``SQL UPDATE`` statements generated by the persistence provider."
 msgstr "**Not updateable** ：永続性プロバイダーが生成する ``SQL UPDATE`` 文で列を省略するかどうかを定義します。"
 
-#: ../../source/reference/data/index.rst:142
+#: ../../source/reference/data/index.rst:144
 msgid "**Not insertable**: Defines whether the column is omitted in ``SQL INSERT`` statements generated by the persistence provider."
 msgstr "**Not insertable** ：永続性プロバイダーが生成する ``SQL INSERT`` 文で列を省略するかどうかを定義します。"
 
-#: ../../source/reference/data/index.rst:144
+#: ../../source/reference/data/index.rst:146
 msgid "**Version**: Defines the version field of an entity. This is used as the optimistic lock value and ensures integrity when performing the merge operation. The following Attribute types can be used as version:"
 msgstr "**Version** ：エンティティのバージョンフィールドを定義します。これは楽観ロック値として使用され、マージ操作の実行時の整合性を保証します。以下の属性タイプをバージョンとして使用できます。"
 
-#: ../../source/reference/data/index.rst:148
+#: ../../source/reference/data/index.rst:150
 msgid "``Short``"
 msgstr "``Short``"
 
-#: ../../source/reference/data/index.rst:149
+#: ../../source/reference/data/index.rst:151
 msgid "``Integer``"
 msgstr "``Integer``"
 
-#: ../../source/reference/data/index.rst:150
+#: ../../source/reference/data/index.rst:152
 msgid "``Long``"
 msgstr "``Long``"
 
-#: ../../source/reference/data/index.rst:151
+#: ../../source/reference/data/index.rst:153
 msgid "``java.sql.Timestamp``"
 msgstr "``java.sql.Timestamp``"
 
-#: ../../source/reference/data/index.rst:153
+#: ../../source/reference/data/index.rst:155
 msgid "Association"
 msgstr "アソシエーション"
 
-#: ../../source/reference/data/index.rst:154
+#: ../../source/reference/data/index.rst:156
 msgid "Defines the association to another Entity Class. For a bidirectional relationship, an inverse association with a mapped-by specification must be configured on the referenced Entity Class."
 msgstr "別のエンティティクラスとのアソシエーションを定義します。双方向リレーションシップでは、参照されるエンティティクラスに mapped-by 指定の逆アソシエーションを設定する必要があります。"
 
-#: ../../source/reference/data/index.rst:158
+#: ../../source/reference/data/index.rst:160
 msgid "Cardinality"
 msgstr "Cardinality"
 
-#: ../../source/reference/data/index.rst:159
+#: ../../source/reference/data/index.rst:161
 msgid "**One-to-One**: Defines a One-to-One (1:1) association to another Entity Class. Only allowed if the Attribute type is an Entity Class. The inverse association is another One-to-One association."
 msgstr "**One-to-One** ：別のエンティティクラスへの 1 対 1（1:1）のアソシエーションを定義します。属性タイプがエンティティクラスの場合にのみ許可されます。逆アソシエーションも 1 対 1 のアソシエーションです。"
 
-#: ../../source/reference/data/index.rst:163
+#: ../../source/reference/data/index.rst:165
 msgid "**Many-to-One**: Defines a Many-to-One (n:1) association to another Entity Class. Only allowed if the Attribute type is an Entity Class. The inverse association is a One-to-Many association."
 msgstr "**Many-to-One** ：別のエンティティクラスに対する多対 1（n:1）のアソシエーションを定義します。属性タイプがエンティティクラスの場合にのみ許可されます。逆アソシエーションは 1 対多のアソシエーションです。"
 
-#: ../../source/reference/data/index.rst:167
+#: ../../source/reference/data/index.rst:169
 msgid "**One-to-Many**: Defines a One-to-Many (1:n) association to another Entity Class. Only allowed if the Attribute type is a ``List`` or ``Set`` of an Entity Class. This association type always requires a mapped-by specification since it is the inverse of a Many-to-One association."
 msgstr "**One-to-Many** ：別のエンティティクラスへの 1 対多（1:n）のアソシエーションを定義します。属性タイプがエンティティクラスの ``List`` または ``Set`` である場合にのみ許可されます。このアソシエーションタイプは多対 1 のアソシエーションの逆であるため、常にmapped-by 指定が必要です。"
 
-#: ../../source/reference/data/index.rst:173
+#: ../../source/reference/data/index.rst:175
 msgid "A One-to-Many association comes with a significant performance impact. Only use it if it is absolutely necessary."
 msgstr "1 対多のアソシエーションはパフォーマンスに大きな影響を及ぼします。絶対に必要な場合のみ使用してください。"
 
-#: ../../source/reference/data/index.rst:176
+#: ../../source/reference/data/index.rst:178
 msgid "Cascade"
 msgstr "Cascade"
 
-#: ../../source/reference/data/index.rst:177
+#: ../../source/reference/data/index.rst:179
 msgid "Defines the cascadable operations that are propagated to the associated Entity. If checked, operations performed on this Entity will be applied automatically to the associated Entity."
 msgstr "関連付けられたエンティティに伝搬されるカスケード可能な操作を定義します。選択されている場合、このエンティティで実行された操作は自動的に関連付けられたエンティティに適用されます。"
 
-#: ../../source/reference/data/index.rst:181
+#: ../../source/reference/data/index.rst:183
 msgid "**Persist**: See :ref:`Persist an Entity Object <persistence-api-persist>`."
 msgstr "**Persist** ：「 :ref:`エンティティオブジェクトの永続化<persistence-api-persist>` 」を参照してください。"
 
-#: ../../source/reference/data/index.rst:184
+#: ../../source/reference/data/index.rst:186
 msgid "**Merge**: See :ref:`Merge an Entity Object <persistence-api-merge>`."
 msgstr "**Merge** ：「 :ref:`エンティティオブジェクトのマージ<persistence-api-merge>` 」を参照してください。"
 
-#: ../../source/reference/data/index.rst:186
+#: ../../source/reference/data/index.rst:188
 msgid "**Remove**: See :ref:`Remove an Entity Object <persistence-api-remove>`."
 msgstr "**Remove** ：「 :ref:`エンティティオブジェクトの削除<persistence-api-remove>` 」を参照してください。"
 
-#: ../../source/reference/data/index.rst:188
+#: ../../source/reference/data/index.rst:190
 msgid "**Refresh**: See :ref:`Refresh an Entity Object <persistence-api-refresh>`."
 msgstr "**Refresh** ：「 :ref:`エンティティオブジェクトの更新<persistence-api-refresh>` 」を参照してください。"
 
-#: ../../source/reference/data/index.rst:191
+#: ../../source/reference/data/index.rst:193
 msgid "Mapped by"
 msgstr "Mapped by"
 
-#: ../../source/reference/data/index.rst:192
+#: ../../source/reference/data/index.rst:194
 msgid "Defines the Attribute that owns the relationship in the associated Entity. This value must be defined on the inverse (non-owning) side of the association."
 msgstr "関連付けられたエンティティ内でリレーションシップを所有する属性を定義します。アソシエーションの逆側（非所有側）でこの値を定義する必要があります。"
 
-#: ../../source/reference/data/index.rst:196
+#: ../../source/reference/data/index.rst:198
 msgid "Remove orphans"
 msgstr "Remove orphans"
 
-#: ../../source/reference/data/index.rst:197
+#: ../../source/reference/data/index.rst:199
 msgid "If enabled and an Entity that is the target of a relationship is removed from the relationship (either by removal from the collection or by setting the relationship to null), the orphaned Entity will be removed. If the orphaned Entity is a detached, new, or removed Entity, the semantics do not apply."
 msgstr "有効にした場合、リレーションシップのターゲットであるエンティティがリレーションシップから削除されると（コレクションから削除、またはリレーションシップを NULL に設定）、孤立したエンティティが削除されます。孤立したエンティティが切り離されたエンティティ、新しいエンティティ、または削除されたエンティティである場合、セマンティクスは適用されません。"
 
-#: ../../source/reference/data/index.rst:203
+#: ../../source/reference/data/index.rst:205
 msgid "If enabled and the remove operation is applied to the source Entity, the remove operation will be propagated as defined in the cascade section."
 msgstr "有効にした場合、remove オペレーションがソースエンティティに適用されると、remove オペレーションは Cascade セクションで定義されているように伝搬されます。"
 
-#: ../../source/reference/data/index.rst:206
+#: ../../source/reference/data/index.rst:208
 msgid "The remove operation is applied at the time of the flush operation. The orphans removal functionality is intended for Entities that are privately \"owned\" by their parent Entity."
 msgstr "remove オペレーションは flush オペレーション時に適用されます。孤立の削除機能は、親エンティティがプライベートに「所有」するエンティティを対象にしています。"
 
-#: ../../source/reference/data/index.rst:210
+#: ../../source/reference/data/index.rst:212
 msgid "**Example**:"
 msgstr "**例** ："
 
-#: ../../source/reference/data/index.rst:212
+#: ../../source/reference/data/index.rst:214
 msgid "A 'Basket' Entity holds a list of 'Product' Entities. What happens if ``basket.getProducts().remove(..)`` is called?"
 msgstr "「Basket」エンティティは「Product」エンティティのリストを保持しています。``basket.getProducts().remove(..)`` が呼び出されたらどうなるでしょうか。"
 
-#: ../../source/reference/data/index.rst:215
+#: ../../source/reference/data/index.rst:217
 msgid "Remove orphans is enabled: The product is removed from the list of referenced products even if the Entity is reloaded or refreshed."
 msgstr "Remove orphans が有効の場合：たとえエンティティが再度読み込まれたり、更新されたとしても、製品は参照される製品リストから削除されます。"
 
-#: ../../source/reference/data/index.rst:218
+#: ../../source/reference/data/index.rst:220
 msgid "Remove orphans is disabled: The product stays in the list of referenced products if the Entity is reloaded or refreshed."
 msgstr "Remove orphans が無効の場合：たとえエンティティが再度読み込まれたり、更新されたとしても、製品は参照される製品リストに残ります。"
 
-#: ../../source/reference/data/index.rst:222
+#: ../../source/reference/data/index.rst:224
 msgid "Internally, the Jakarta Persistence API is used to implement Entity Classes and their relations. For further details, please refer to the official `Jakarta Persistence API documentation <https://jakarta.ee/learn/docs/jakartaee-tutorial/current/persist/persistence-intro/persistence-intro.html>`_."
 msgstr "内部的には、Java Persistence APIはエンティティクラスとその関係を実装するのに使用されます。詳細については、公式の`Jakarta Persistence API documentation <https://jakarta.ee/learn/docs/jakartaee-tutorial/current/persist/persistence-intro/persistence-intro.html>`_を参照してください。"
 
@@ -26590,8 +26610,8 @@ msgstr "Axon IvyパブリックAPI Maven依存関係"
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:21
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:430
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:487
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:200
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:231
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:206
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:237
 msgid "|tag-project-auto-convert|"
 msgstr "|tag-project-auto-convert|"
 
@@ -26608,7 +26628,7 @@ msgstr "1つのタスクに対する複数の担当と、プロセス開始に�
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:33
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:501
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:551
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:360
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:366
 msgid "|tag-project-changed|"
 msgstr "|tag-project-changed|"
 
@@ -26719,8 +26739,8 @@ msgstr "Runtime ロガー名を :code:`runtime.[アプリ名].[プロジェク�
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:175
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:353
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:646
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:220
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:427
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:226
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:433
 msgid "**Detail**"
 msgstr "**詳細**"
 
@@ -26768,7 +26788,7 @@ msgstr "この移行により、エンジンのオペレーションの一部が
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:274
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:687
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:91
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:304
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:310
 msgid "|tag-ops-deprecated|"
 msgstr "|tag-ops-deprecated|"
 
@@ -26878,7 +26898,7 @@ msgstr ""
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:72
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:462
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:57
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:255
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:261
 msgid "**Details**"
 msgstr "**詳細**"
 
@@ -27100,7 +27120,7 @@ msgstr ":code:`Connector.HTTPS.KeystoreType` -> :code:`Connector.HTTPS.SslHostCo
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:258
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:414
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:173
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:291
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:297
 msgid "**Hint**"
 msgstr "**タイムアウト**"
 
@@ -27161,11 +27181,11 @@ msgstr "Ivy プロジェクトの変更点"
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:22
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:42
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:63
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:245
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:314
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:331
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:376
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:411
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:251
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:320
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:337
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:382
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:417
 msgid "|tag-project-changed| |tag-project-auto-convert|"
 msgstr "|tag-project-changed| |tag-project-auto-convert|"
 
@@ -27182,7 +27202,7 @@ msgid "Use Java 25 to run your Maven project builds."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:314
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:198
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:204
 msgid "Java EE to Jakarta EE Migration"
 msgstr ""
 
@@ -27207,17 +27227,17 @@ msgid "There is no longer a :code:`@ManagedBean` annotation, instead beans for J
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:339
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:210
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:216
 msgid "Beans can still be named via :code:`@Named(\"myBean\")`, however this name needs to be unique within the whole application; otherwise the application will fail to start. If you don't define a name, the simple class name will be used like before (e.g. :code:`class MyBean` will be available as :code:`myBean` in JSF pages)."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:345
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:213
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:219
 msgid "Also :code:`@FacesConverter` and :code:`@FacesValidator` are now CDI-managed and must be adapted accordingly. They must set :code:`managed = true`, and they also need to have a scope (see above)."
 msgstr "また :code:`@FacesConverter` と :code:`@FacesValidator` は CDI 管理されており、それに応じて適応する必要があります。 :code:`managed = true` を設定しなければなりません。また、スコープ(上記参照)を持つ必要があります."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:357
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:224
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:230
 msgid "We have also dropped internal scopes for :code:`@ApplicationScoped` and :code:`@SessionScoped` beans. This could lead to small behavior changes in the bean lifecycle, but the idea behind these scopes is still the same."
 msgstr ""
 
@@ -27269,57 +27289,57 @@ msgid "The REST and WebService APIs have been migrated from Java EE to Jakarta E
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:392
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:273
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:279
 msgid "Apache HTTP Client 4 and 5 REST and SOAP WebService Client Connectors"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:394
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:275
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:281
 msgid "|tag-project-auto-convert| |tag-ops-removed|"
 msgstr "|tag-project-auto-convert|"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:396
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:277
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:283
 msgid "REST and SOAP WebService clients now use Apache HTTP Client 5-based connectors instead of Apache HTTP Client 4-based connectors by default."
 msgstr "REST および SOAP WebService クライアントは、デフォルトで Apache HTTP クライアント 4 ベースのコネクターではなく、Apache HTTP クライアント 5 ベースのコネクタを使用します."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:399
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:279
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:285
 msgid "For REST clients, the Apache HTTP Client 4 based connector was removed."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:401
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:281
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:287
 msgid "The project migration tool will automatically convert HTTP Client 4–based connectors to Apache HTTP Client 5 for you. However, if you have custom code for REST or SOAP WebService features that directly references Apache HTTP Client 4 classes, you must manually update those to the HTTP Client 5 equivalents (adjust imports and API usage) and re-test the integrations."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:407
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:285
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:291
 msgid "The Apache HTTP Client 4 library itself is still available but will be removed in a future version."
 msgstr "Apache HTTP クライアント 4 ライブラリ自体は引き続き利用できますが、将来のバージョンでは削除されます."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:418
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:295
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:301
 msgid "For SOAP Web Service clients, this behavior can be changed back to Apache HTTP Client 4 engine-wide by setting the :code:`ch.ivyteam.ivy.webservice.exec.cxf.http.conduit.use.apache.4` system property in the :ref:`configuration/jvm.options <jvm-options>` file of your Engine to :code:`true`. This is a last resort option and should only be used if you have a SOAP Web Service that is not compatible with Apache HTTP Client 5. You should migrate to Apache HTTP Client 5 based connectors as soon as possible."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:428
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:229
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:235
 msgid "PrimeFaces 15"
 msgstr "PrimeFlex"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:432
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:233
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:239
 msgid "We have updated the PrimeFaces library from version 13.0 to 15.0. This version includes new components, bug fixes, and performance improvements. However, it also introduces some breaking changes that may affect your existing code. Some of them are converted automatically by our project converter (:code:`Running refactoring 'Primefaces 15`) , but you may need to manually adapt your code in some cases. Please read the official PrimeFaces migration guides for more information:"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:440
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:239
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:245
 msgid "`PrimeFaces 14 Migration Guide <https://primefaces.github.io/primefaces/14_0_0/#/../migrationguide/14_0_0>`_"
 msgstr "`PrimeFaces 14 移行ガイド <https://primefaces.github.io/primefaces/14_0_0/#/../migrationguide/14_0_0>`"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:442
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:240
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:246
 msgid "`PrimeFaces 15 Migration Guide <https://primefaces.github.io/primefaces/15_0_0/#/../migrationguide/15_0_0>`_"
 msgstr "`PrimeFaces 15 移行ガイド <https://primefaces.github.io/primefaces/15_0_0/#/../migrationguide/15_0_0>`"
 
@@ -27328,32 +27348,32 @@ msgid "Notably, Charts have been changed and are not migrated automatically. You
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:450
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:243
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:249
 msgid "Jackson 3"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:454
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:247
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:253
 msgid "The JSON library Jackson was switched from Jackson 2 to Jackson 3. Jackson is mainly used for REST service communication, and most projects are automatically converted to work as before."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:466
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:259
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:265
 msgid "The configurable RestClient properties have been updated to match Jackson 3. See the new properties prefixed with :code:`JSON.DateTime.` and :code: `JSON.Enum.`."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:470
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:262
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:268
 msgid "Jackson's :code:`JsonNode` type is suggested to read raw RestClientCall results, occurrences of these are automatically converted in existing processes."
 msgstr "Jackson の :code:`JsonNode` 型を使用して RestClientCall の生の結果を読み取ることを推奨します。これらの結果は既存のプロセスで自動的に変換されます。"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:474
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:265
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:271
 msgid "If you have used Jackson for custom JSON serialization solutions, most Java problems can be addressed by correcting namespace imports from :code:`com.fasterxml.jackson` to :code:`tools.jackson` (e.g. :code:`com.fasterxml.jackson.databind.JsonNode` to :code:`tools.jackson.databind.JsonNode`). The exception is the widely used :code:`com.fasterxml.jackson.annotation` namespace, which remains untouched."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:481
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:269
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:275
 msgid "For a detailed list of changes see the `Jackson3 Migration guide <https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md>`_"
 msgstr ""
 
@@ -27362,142 +27382,142 @@ msgid "We now include the Axon Ivy Public API as Maven dependency in the project
 msgstr "Axon Ivy Public API をプロジェクトの :code:`pom.xml` ファイルに Maven 依存関係として含めるようになりました。これを行うには、POM に :code:`ivy-project-parent` を親として追加し、:code:`ivy-api` 依存関係を挿入します。これにより、Visual Studio Code など、Maven に対応した任意の IDE で Axon Ivy プロジェクトの Java 部分を開発できます。この変換は、プロジェクトの :code:`pom.xml` に親が定義されていない場合にのみ行われます。"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:499
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:358
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:364
 msgid "Axon Ivy Extension API"
 msgstr "Axon Ivy 拡張 API"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:503
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:362
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:368
 msgid "The available API for projects has been reduced. By default there are fewer third-party dependencies. Additionally, some technical Public API has been migrated to the new :doc:`Extension API <../../reference/extension-api/index>`."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:508
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:367
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:373
 msgid "If you have compile errors after migrating to 14, please check our extension APIs. The idea is that you opt-in to using the new Extension APIs where necessary, without getting the overhead of it in most projects, that do not require it."
 msgstr "移行後14にエラーをコンパイルしている場合は、拡張子APIを確認してください。 アイデアは、必要な新しいエクステンション API を使用することをオプトインすることです。ほとんどのプロジェクトでは、そのオーバーヘッドを得ることなく、必要ではありません."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:514
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:374
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:380
 msgid "Project Structure Improvements"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:518
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:378
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:384
 msgid "Some folders have been moved or renamed to improve the project structure."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:523
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:383
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:389
 msgid "Renamed :code:`processes` folder to :code:`process`."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:524
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:384
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:390
 msgid "Renamed :code:`dataclasses` folder to :code:`dataclass`."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:525
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:385
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:391
 msgid "Renamed :code:`src_hd` folder to :code:`dialog`."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:527
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:387
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:393
 msgid "This change improves the consistency of folder names and better reflects their content."
 msgstr "この変更により、フォルダー名の一貫性が向上し、コンテンツが反映されます."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:531
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:391
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:397
 msgid "Generated Source Files"
 msgstr "［一般］ > ［アーカイブファイル］"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:533
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:393
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:399
 msgid "The following folders containing generated source files have been moved to the :code:`target` folder:"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:536
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:396
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:402
 msgid ":code:`libs/mvn-deps`"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:537
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:397
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:403
 msgid ":code:`src_generated/dataclass`"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:538
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:398
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:404
 msgid ":code:`src_generated/repo`"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:539
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:399
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:405
 msgid ":code:`src_generated/wsprocess`"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:541
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:401
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:407
 msgid "These folders contain files that are generated during the build process by the `project-build-plugin <https://axonivy.github.io/project-build-plugin>`__ and should not be modified directly. Therefore, they have been moved to the :code:`target` folder to indicate that they are generated files clearly and to avoid confusion with other source files. The corresponding entries in the :code:`.gitignore` file have been removed."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:573
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:312
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:318
 msgid "Remove UUID from Rest Client and GUID from Web Service Client"
 msgstr "WebサービスクライアントからUUIDを削除"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:577
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:316
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:322
 msgid "We have removed the UUID from the Rest Client and the GUID from the Web Service Client. This means we no longer use these IDs in your processes to reference the clients. Instead we use the YAML key of the client. This makes the client easier to identify and copy between projects. We do an automatic project conversion, but it can happen that we cannot find the client if it is defined in a different project. In this case, you need to manually update the client reference in your processes to use the YAML key of the client. The old ID is still available in the YAML configuration prefixed with `Legacy`, but you can remove this after you have migrated all your projects."
 msgstr "UUIDは、WebサービスクライアントのRestクライアントとGUIDから削除しました。 つまり、クライアントを参照するために、これらの ID をプロセスで使用しなくなりました。 代わりに、クライアントのYAMLキーを使用します。 これにより、クライアントはプロジェクト間で識別し、コピーしやすくなります。 自動プロジェクト変換を行いますが、異なるプロジェクトで定義されている場合、クライアントが見つからなくなる可能性があります。 この場合、クライアントのYAMLキーを使用するプロセスでクライアントの参照を手動で更新する必要があります。 古い ID は、`Legacy` と接頭辞した YAML 構成ではまだ利用できますが、すべてのプロジェクトを移行した後にこれを削除できます."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:587
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:324
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:330
 msgid "We also deprecated the :public-api:`ivy.rest.client(UUID) </ch/ivyteam/ivy/rest/client/IRestClientContext.html#client(java.util.UUID)>` PublicAPI, please use :public-api:`ivy.rest.client(String) </ch/ivyteam/ivy/rest/client/IRestClientContext.html#client(java.lang.String)>` instead."
 msgstr "また、:public-api:`ivy.rest.client(UUID) </ch/ivyteam/ivy/rest/client/IRestClientContext.html#client(java.util.UUID)>` PublicAPIを廃止し、代わりに :public-api:`ivy.rest.client(String) </ch/ivyteam/ivy/rest/client/IRestClientContext.html#client(java.lang.String)>` を使用してください."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:594
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:329
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:335
 msgid "Removal of the :code:`.classpath` File"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:598
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:333
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:339
 msgid "The :code:`.classpath` file is no longer part of the project. Previously, the :code:`.classpath` file was used to reference local JAR files that were not available from a remote Maven repository. These JARs were added to the project's classpath for both design time and runtime. It also contained references to generated REST and web service client JARs. During automatic project conversion, generated client JARs are handled automatically. Specifically, the generated :code:`cxfClient_*.jar` and :code:`jaxRsClient_*.jar` files are unpacked into their corresponding :code:`src_generated` directories as part of the conversion process. If you have manually added additional local JAR references to the :code:`.classpath` file, you must declare them as Maven system-scoped dependencies to make those JARs available on the project's classpath."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:610
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:342
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:348
 msgid "Example of a system-scoped dependency:"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:622
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:354
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:360
 msgid "`For more information, see the Maven documentation on system dependencies <https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html#system-dependencies>`_"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:626
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:409
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:415
 msgid "Program Elements replace IBpmnElementExtensions"
 msgstr "プログラム要素はIBpmnElementExtensionsを置き換えます"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:630
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:413
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:419
 msgid "We streamlined how to implement custom behavior for process elements. Program Elements can now provide a custom icon and can also appear in the :ref:`Extension <process-element-extension-item>` group of the process editor toolbar. Therefore, we removed the previous :code:`IBpmnElementExtension` interface and its infrastructure completely, which was used to contribute the icon and process-editor integration behavior."
 msgstr "プロセス要素のカスタム動作を実装する方法を合理化しました。 プログラム要素は、カスタムアイコンを提供し、プロセスエディタツールバーの :ref:`拡張子 <process-element-extension-item>` グループに表示することもできます。 そのため、以前の :code:`IBpmnElementExtension` インターフェイスとそのインフラストラクチャを完全に削除し、アイコンとプロセスエディタの統合動作に貢献しました."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:637
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:419
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:425
 msgid "You are affected by this change if you run your solution with an extension in the :code:`dropin` directory that implements the :code:`IBpmnElementExtension` interface."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:650
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:431
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:437
 msgid "If you have used `IBpmnElementExtension` elements in your project, the project-migration tool will automatically convert occurrences of these elements into the new Program Element infrastructure. However, the execution behavior of these elements is not converted automatically. You need to implement the new Program Element interface and configure it on the corresponding element."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:657
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:436
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:442
 msgid "For implementation details, see the Program Elements reference:"
 msgstr "実装の詳細については、プログラム要素参照を参照してください"
 
@@ -27514,12 +27534,12 @@ msgid "The Axon Ivy Designer is now available as a `VS Code extension <https://m
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:685
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:302
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:308
 msgid "NTLM Authentication for REST and SOAP Web Service Client Connectors"
 msgstr "REST および SOAP Web サービス クライアント コネクタの NTLM 認証"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:689
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:306
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:312
 msgid "NTLM Authentication for REST and SOAP Web Service clients is deprecated and will be removed in a future version. This is because NTLM support in the library Apache HTTP Client 5 was also deprecated and is no longer actively maintained. Microsoft recommends using more modern and secure authentication methods such as Basic or Digest Authentication combined with TLS."
 msgstr ""
 
@@ -27620,18 +27640,22 @@ msgid "Upgrading to version 14.0 is supported only from an Axon Ivy Engine 10.0 
 msgstr "バージョン13.2へのアップグレードは、Axon Ivy Engine 10.0以降でのみサポートされています。Axon Ivy Engineがバージョン10.0よりも古い場合は、最初に10.0～12.0のバージョンに移行する必要があります。"
 
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:185
-msgid "IvyContentServlet for CMS Links"
+msgid "IvyContentServlet and IvyPageServlet Macro Expansion"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:189
-msgid "Since Axon Ivy Engine 14.0.3, macro evaluation in the IvyContentServlet (:code:`/cm/*`) is disabled by default. When CMS content is accessed through a URL (e.g. with :code:`ivy.cms.cr(...)`), its macros are no longer evaluated. If you rely on this behavior, enable :code:`WebServer.Servlet.IvyContentServlet.MacroExpansion` in the Engine's :ref:`ivy-yaml` configuration. Macro expansion evaluates embedded IvyScript, so only enable it if needed and your CMS content is trusted."
+msgid "Since Axon Ivy Engine 14.0.3, macro evaluation is disabled by default in both servlets. When CMS content is accessed through the IvyContentServlet (:code:`/cm/*`, e.g. with :code:`ivy.cms.cr(...)`), its macros are no longer evaluated. If you rely on this behavior, enable :code:`WebServer.Servlet.IvyContentServlet.MacroExpansion` in the Engine's :ref:`ivy-yaml` configuration."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:202
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:196
+msgid "Macro evaluation is also disabled for text-based CMS and webContent files served through the IvyPageServlet. To keep evaluating macros for these files, enable :code:`WebServer.Servlet.IvyPageServlet.MacroExpansion` in the Engine's :ref:`ivy-yaml` configuration and restart the Engine. This setting does not affect JSP behavior. Macro expansion evaluates embedded IvyScript, so only enable it if needed and your content is trusted."
+msgstr ""
+
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:208
 msgid "We have updated our platform from Java EE (:code:`javax`) to Jakarta EE (:code:`jakarta`) API's and implementation libraries. This means that all :code:`javax.*` packages have been replaced with :code:`jakarta.*` packages. The biggest change is that there is no longer a :code:`@ManagedBean` annotation, instead beans for Jakarta Faces (JSF) are resolved via `CDI <https://jakarta.ee/specifications/cdi/4.1/jakarta-cdi-spec-4.1>`_. CDI beans need to be annotated with :code:`@Named` and they need to have a scope (:code:`@RequestScoped`, :code:`@SessionScoped`, :code:`@ApplicationScoped`, :code:`@ViewScoped`) if they are used in JSF pages. If the beans are :code:`@SessionScoped` or :code:`@ViewScoped`, they need to implement the :code:`Serializable` interface."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:447
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:453
 msgid "In the Axon Ivy Market, we maintain a `MIGRATE14 log <https://github.com/axonivy-market/market-up2date-keeper/blob/master/doc/MIGRATE14.md>`_ of popular manual conversion steps. You can use it for applied examples or feed it to your Agent for assisted migration."
 msgstr ""
 
@@ -27684,7 +27708,7 @@ msgid "Update checker"
 msgstr ""
 
 #: ../../source/technical-info/update-checker.rst:4
-msgid "The Axon Ivy Engine periodically checks for new versions and sends statistics to the update server to help improve the product. For configuration, or revising the reported data, see :code:`UpdateChecker` in :ref:`ivy.yaml <ivy-yaml>`."
+msgid "The Axon Ivy Engine periodically checks for new versions and sends statistics to the update server to help improve the product. The checker displays update information on the Engine Cockpit dashboard only when a newer patch version is available; newer major and LTS releases are not reported. For configuration, or revising the reported data, see :code:`UpdateChecker` in :ref:`ivy.yaml <ivy-yaml>`."
 msgstr ""
 
 #~ msgid "You need to define at least one persistence unit configuration. A persistence unit manages all or a subset of your entity classes and defines the database where those entities are stored. Once you have configured one or more persistence units, you can use them in your process steps with the :ref:`persistence-api` to load/update entity objects directly from the database or save and update them in the database."
@@ -32986,4 +33010,13 @@ msgstr ""
 #~ msgstr ""
 
 #~ msgid ":doc:`ivy.process.ivy-script-variable-type-inaccessible <codes/ivy.process.ivy-script-variable-type-inaccessible>`"
+#~ msgstr ""
+
+#~ msgid "IvyContentServlet for CMS Links"
+#~ msgstr ""
+
+#~ msgid "Since Axon Ivy Engine 14.0.3, macro evaluation in the IvyContentServlet (:code:`/cm/*`) is disabled by default. When CMS content is accessed through a URL (e.g. with :code:`ivy.cms.cr(...)`), its macros are no longer evaluated. If you rely on this behavior, enable :code:`WebServer.Servlet.IvyContentServlet.MacroExpansion` in the Engine's :ref:`ivy-yaml` configuration. Macro expansion evaluates embedded IvyScript, so only enable it if needed and your CMS content is trusted."
+#~ msgstr ""
+
+#~ msgid "The Axon Ivy Engine periodically checks for new versions and sends statistics to the update server to help improve the product. For configuration, or revising the reported data, see :code:`UpdateChecker` in :ref:`ivy.yaml <ivy-yaml>`."
 #~ msgstr ""
