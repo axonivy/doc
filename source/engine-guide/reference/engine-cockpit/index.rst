@@ -27,7 +27,9 @@ http://ServerName:Port/system/engine-cockpit
 The **dashboard** provides a quick overview of your running engine. It displays 
 real time information about open sessions, user count, working tasks and
 deployed applications. In addition, it shows information about the host 
-the engine is running on.
+the engine is running on. When you check for updates, information about a newer
+patch version is shown on the dashboard; newer major or LTS releases are not
+reported.
 
 In the :guilabel:`Health` panel, you see if the engine is healthy. 
 A description of the problem is displayed if it is not healthy. 
