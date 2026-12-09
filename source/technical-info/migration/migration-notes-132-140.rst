@@ -181,18 +181,24 @@ The following certificate settings were moved under :code:`Connector.HTTPS.SslHo
     See the `Tomcat HTTP Connector reference <https://tomcat.apache.org/tomcat-9.0-doc/config/http.html>`_, especially the deprecated SSL connector attributes.
 
 
-IvyContentServlet for CMS Links
-*******************************
+IvyContentServlet and IvyPageServlet Macro Expansion
+*****************************************************
 
 |tag-ops-changed|
 
-Since Axon Ivy Engine 14.0.3, macro evaluation in the IvyContentServlet
-(:code:`/cm/*`) is disabled by default. When CMS content is accessed through a
-URL (e.g. with :code:`ivy.cms.cr(...)`), its macros are no longer evaluated. If
-you rely on this behavior, enable
+Since Axon Ivy Engine 14.0.3, macro evaluation is disabled by default in both
+servlets. When CMS content is accessed through the IvyContentServlet
+(:code:`/cm/*`, e.g. with :code:`ivy.cms.cr(...)`), its macros are no longer
+evaluated. If you rely on this behavior, enable
 :code:`WebServer.Servlet.IvyContentServlet.MacroExpansion` in the Engine's
-:ref:`ivy-yaml` configuration. Macro expansion evaluates embedded IvyScript, so
-only enable it if needed and your CMS content is trusted.
+:ref:`ivy-yaml` configuration.
+
+Macro evaluation is also disabled for text-based CMS and webContent files
+served through the IvyPageServlet. To keep evaluating macros for these files,
+enable :code:`WebServer.Servlet.IvyPageServlet.MacroExpansion` in the Engine's
+:ref:`ivy-yaml` configuration and restart the Engine. This setting does not
+affect JSP behavior. Macro expansion evaluates embedded IvyScript, so only
+enable it if needed and your content is trusted.
 
 Java EE to Jakarta EE Migration
 ********************************
