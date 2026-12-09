@@ -82,6 +82,11 @@ Workspace Validation
 This setting lets you enable and disable the different validators in case you don't want to see the warnings and errors.
 During development, it can be helpful to temporarily disable the validators for specific file types.
 
+To troubleshoot workspace validation, open the **Output** view and select **Axon Ivy Validation**.
+At the default log level, the channel shows when a workspace validation starts and finishes, including its total duration.
+To see more detail, set the log level for this channel to **Debug**.
+The debug output lists the validators that ran and how long each took.
+
 
 
 
