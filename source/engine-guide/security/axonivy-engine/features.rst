@@ -33,10 +33,14 @@ set in the :ref:`ivy-yaml`.
   secure REST API configuration.
 * ``Session.RenewIdOnLogin`` should always be set to ``true``, so that
   the session id is renewed after log in.
-  
-By default, all cookies (including the session cookies ``JSESSIONID`` and ``IVYSESSIONID``) have set 
-the ``same-site`` cookie header to value ``lax``. You can disable or harden XSS
-cookie restrictions in :ref:`context-xml`.
+* Since Axon Ivy 14.0.3, macro expansion is disabled by default in the
+  ``IvyContentServlet`` and ``IvyPageServlet``. This does not affect JSP end
+  pages. The behavior can be changed with the
+  ``WebServer.Servlet.IvyContentServlet.MacroExpansion`` and
+  ``WebServer.Servlet.IvyPageServlet.MacroExpansion`` settings.
+* By default, all cookies (including the session cookies ``JSESSIONID`` and
+  ``IVYSESSIONID``) have the ``same-site`` cookie header set to ``lax``. You
+  can disable or harden XSS cookie restrictions in :ref:`context-xml`.
 
 TLS
 ^^^
