@@ -287,6 +287,21 @@ enable :code:`WebServer.Servlet.IvyPageServlet.MacroExpansion` in the Engine's
 affect JSP behavior. Macro expansion evaluates embedded IvyScript, so only
 enable it if needed and your content is trusted.
 
+Offline Dialog Keys
+-------------------
+
+|tag-ops-changed|
+
+Since Axon Ivy Engine 14.0.3, offline dialogs on production engines require
+:code:`OfflineDialog.EncryptionKey` and :code:`OfflineDialog.SigningKey` in the
+Engine's :ref:`ivy-yaml` configuration. Without them, offline dialogs are
+disabled.
+
+If you use offline dialogs, generate two different keys with
+:code:`openssl rand -base64 32`, set them on all cluster nodes and restart the
+Engine. Offline forms downloaded before the keys are set can no longer be
+submitted.
+
 HttpHeaderSecurityFilter and RemoteIpFilter in web.xml
 ------------------------------------------------------
 
