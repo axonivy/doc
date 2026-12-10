@@ -75,14 +75,14 @@ public class ErpPrintJob implements IProcessIntermediateEventBean, ProgramEditor
 
   @Override
   public void editor(ProgramUiBuilder ui) {
-    ui.textField(Config.PATH)
-      .label("Path to read produced PDF files from:")
-      .create();
+    ui.macroField(Config.PATH)
+        .label("Path to read produced PDF files from:")
+        .create();
 
     ui.scriptField(Config.INTERVAL)
-      .requireType(Integer.class)
-      .label("Interval in seconds to check for changes:")
-      .create();
+        .requireType(Integer.class)
+        .label("Interval in seconds to check for changes:")
+        .create();
   }
 
   private interface Config {
