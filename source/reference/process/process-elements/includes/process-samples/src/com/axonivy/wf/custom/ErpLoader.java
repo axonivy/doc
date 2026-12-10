@@ -41,6 +41,11 @@ public class ErpLoader implements ProgramExecutor, ProgramEditorUi, ProgramIconD
 
     ui.multiSelect(Config.TYPES)
       .label("File extensions:")
+      .action("ivyProjects.installMarketProduct")
+        .label("Install Excel support")
+        .extension("axonivy.vscode-designer-14")
+        .args("excel")
+        .create()
       .items(List.of(
           SelectItem.of("CSV", "CSV", "🪪️", "stable plain text"),
           SelectItem.of("XLS"),

@@ -14,3 +14,4 @@ Supported widgets are:
 - Script: input for dynamic ivy-script values
 - Text: static text enriched with macro values
 - Multi-Select: to select multiple values from a list
+- Action: a button that invokes a VS Code command
