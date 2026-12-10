@@ -8640,9 +8640,8 @@ msgid "Since Axon Ivy 14.0.3, macro expansion is disabled by default in the ``Iv
 msgstr ""
 
 #: ../../source/engine-guide/security/axonivy-engine/features.rst:41
-#, fuzzy
 msgid "By default, all cookies (including the session cookies ``JSESSIONID`` and ``IVYSESSIONID``) have the ``same-site`` cookie header set to ``lax``. You can disable or harden XSS cookie restrictions in :ref:`context-xml`."
-msgstr "デフォルトでは、すべての Cookie（``JSESSIONID`` および ``IVYSESSIONID`` セッション Cookie を含む）の ``same-site`` Cookie ヘッダーの値は ``lax`` に設定されています。 :ref:`context-xml` で XSS Cookie の制限を無効にしたり、強化したりすることができます。"
+msgstr "デフォルトでは、セッション Cookie ``JSESSIONID`` と ``IVYSESSIONID`` を含むすべての Cookie で、``same-site`` Cookie ヘッダーの値が ``lax`` に設定されています。:ref:`context-xml` で XSS 対策の Cookie 制限を無効化または強化できます。"
 
 #: ../../source/engine-guide/security/axonivy-engine/features.rst:46
 msgid "TLS"
@@ -20497,9 +20496,8 @@ msgid "Text: static text enriched with macro values"
 msgstr "Text：マクロ値で拡張された静的テキストです。"
 
 #: ../../source/reference/process/process-elements/_programEditor.rst:16
-#, fuzzy
 msgid "Select: to choose one item from a list"
-msgstr "Multi-Select：リストから複数の値を選択します。"
+msgstr "Select: リストから項目を1つ選択します。"
 
 #: ../../source/reference/process/process-elements/_programEditor.rst:17
 msgid "Multi-Select: to select multiple values from a list"
@@ -27153,9 +27151,8 @@ msgid "Macro evaluation is also disabled for text-based CMS and webContent files
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:291
-#, fuzzy
 msgid "Offline Dialog Keys"
-msgstr "オフラインダイアログ"
+msgstr "オフラインダイアログのキー"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:295
 msgid "Since Axon Ivy Engine 14.0.3, offline dialogs on production engines require :code:`OfflineDialog.EncryptionKey` and :code:`OfflineDialog.SigningKey` in the Engine's :ref:`ivy-yaml` configuration. Without them, offline dialogs are disabled."
