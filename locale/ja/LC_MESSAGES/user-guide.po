@@ -7529,7 +7529,7 @@ msgstr "**ヘルスチェック** ビューには、すべてのヘルスチェ�
 #: ../../source/getting-productive/ci-testing/process-testing.rst:263
 #: ../../source/getting-productive/user-interface/user-dialogs/html-dialog-workflow.rst:2
 #: ../../source/getting-productive/workflow/index.rst:4
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:521
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:555
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:387
 msgid "Workflow"
 msgstr "Workflow"
@@ -8635,19 +8635,23 @@ msgstr "REST API はデフォルトで CSRF（クロスサイトリクエスト�
 msgid "``Session.RenewIdOnLogin`` should always be set to ``true``, so that the session id is renewed after log in."
 msgstr "ログイン後にセッション ID が更新されるように、``Session.RenewIdOnLogin`` は常に ``true`` に設定してください。"
 
-#: ../../source/engine-guide/security/axonivy-engine/features.rst:37
-msgid "By default, all cookies (including the session cookies ``JSESSIONID`` and ``IVYSESSIONID``) have set the ``same-site`` cookie header to value ``lax``. You can disable or harden XSS cookie restrictions in :ref:`context-xml`."
-msgstr "デフォルトでは、すべての Cookie（``JSESSIONID`` および ``IVYSESSIONID`` セッション Cookie を含む）の ``same-site`` Cookie ヘッダーの値は ``lax`` に設定されています。 :ref:`context-xml` で XSS Cookie の制限を無効にしたり、強化したりすることができます。"
+#: ../../source/engine-guide/security/axonivy-engine/features.rst:36
+msgid "Since Axon Ivy 14.0.3, macro expansion is disabled by default in the ``IvyContentServlet`` and ``IvyPageServlet``. This does not affect JSP end pages. The behavior can be changed with the ``WebServer.Servlet.IvyContentServlet.MacroExpansion`` and ``WebServer.Servlet.IvyPageServlet.MacroExpansion`` settings."
+msgstr ""
 
-#: ../../source/engine-guide/security/axonivy-engine/features.rst:42
+#: ../../source/engine-guide/security/axonivy-engine/features.rst:41
+msgid "By default, all cookies (including the session cookies ``JSESSIONID`` and ``IVYSESSIONID``) have the ``same-site`` cookie header set to ``lax``. You can disable or harden XSS cookie restrictions in :ref:`context-xml`."
+msgstr "デフォルトでは、セッション Cookie ``JSESSIONID`` と ``IVYSESSIONID`` を含むすべての Cookie で、``same-site`` Cookie ヘッダーの値が ``lax`` に設定されています。:ref:`context-xml` で XSS 対策の Cookie 制限を無効化または強化できます。"
+
+#: ../../source/engine-guide/security/axonivy-engine/features.rst:46
 msgid "TLS"
 msgstr "TLS"
 
-#: ../../source/engine-guide/security/axonivy-engine/features.rst:44
+#: ../../source/engine-guide/security/axonivy-engine/features.rst:48
 msgid "TLS versions 1.2 and 1.3 are enabled by default. You can disable TLS version 1.2 by setting the Java system property ``jdk.tls.client.protocols`` to value ``\"TLSv1.3\"`` in the :ref:`configuration/jvm.options <jvm-options>` file."
 msgstr "TLS バージョン 1.2 と 1.3 がデフォルトで有効になっています :ref:`configuration/jvm.options <jvm-options>` ァイルで Java システムプロパティ ``jdk.tls.client.protocols`` の値を ``\"TLSv1.3\"`` に設定して、TLS バージョン 1.2 を無効にすることができます。"
 
-#: ../../source/engine-guide/security/axonivy-engine/features.rst:47
+#: ../../source/engine-guide/security/axonivy-engine/features.rst:51
 msgid "See also property ``jdk.tls.disabledAlgorithms`` that can be set in the JVM's ``conf/security/java.security`` file for more options."
 msgstr "JVM の ``conf/security/java.security`` ファイルで設定できるその他のオプションについては、``jdk.tls.disabledAlgorithms`` プロパティも参照してください。"
 
@@ -9791,7 +9795,7 @@ msgid "These generic elements are:"
 msgstr "以下のジェネリック要素があります。"
 
 #: ../../source/getting-productive/connectivity/process-extensions.rst:130
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:659
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:693
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:444
 msgid ":ref:`process-element-program-start`"
 msgstr ":ref:`process-element-program-start`"
@@ -9802,7 +9806,7 @@ msgstr "（外部）イベントの発生時に新しいプロセスの開始を
 
 #: ../../source/getting-productive/connectivity/process-extensions.rst:133
 #: ../../source/getting-productive/process-modeling/process-modeling/index.rst:55
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:661
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:695
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:446
 msgid ":ref:`process-element-wait-program-intermediate-event`"
 msgstr ":ref:`process-element-wait-program-intermediate-event`"
@@ -9812,7 +9816,7 @@ msgid "Interrupts process execution until an (external) event occurs."
 msgstr "（外部）イベントが発生するまでプロセスの実行を中断します。"
 
 #: ../../source/getting-productive/connectivity/process-extensions.rst:136
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:660
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:694
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:445
 msgid ":ref:`process-element-pi`"
 msgstr ":ref:`process-element-pi`"
@@ -14539,7 +14543,7 @@ msgid "See also section :ref:`Project <project>`."
 msgstr "「 :ref:`プロジェクト <project>` 」のセクションも参照してください。"
 
 #: ../../source/glossary/glossary.rst:120
-#: ../../source/reference/validation/_overview.rst:185
+#: ../../source/reference/validation/_overview.rst:184
 msgid "Role"
 msgstr "ロール"
 
@@ -14586,7 +14590,7 @@ msgstr "特定のユーザー、ロール、または全員にタスクを割り
 
 #: ../../source/glossary/glossary.rst:172
 #: ../../source/reference/process/process-elements/bpmn-activity-elements.rst:20
-#: ../../source/reference/validation/_overview.rst:191
+#: ../../source/reference/validation/_overview.rst:190
 msgid "User"
 msgstr "ユーザー"
 
@@ -20492,8 +20496,16 @@ msgid "Text: static text enriched with macro values"
 msgstr "Text：マクロ値で拡張された静的テキストです。"
 
 #: ../../source/reference/process/process-elements/_programEditor.rst:16
+msgid "Select: to choose one item from a list"
+msgstr "Select: リストから項目を1つ選択します。"
+
+#: ../../source/reference/process/process-elements/_programEditor.rst:17
 msgid "Multi-Select: to select multiple values from a list"
 msgstr "Multi-Select：リストから複数の値を選択します。"
+
+#: ../../source/reference/process/process-elements/_programEditor.rst:18
+msgid "Action: a button that invokes a VS Code command"
+msgstr ""
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:96
 msgid "Access configuration"
@@ -23136,15 +23148,6 @@ msgstr ""
 msgid "**Message:** ${name} is deprecated"
 msgstr "**メッセージ:** ${name} は非推奨です"
 
-#: ../../source/reference/validation/codes/ivy.ivyscript.internal.rst:6
-msgid "ivy.ivyscript.internal"
-msgstr ""
-
-#: ../../source/reference/validation/codes/ivy.ivyscript.internal.rst:8
-#, python-brace-format
-msgid "**Message:** ${name} is internal and should not be used"
-msgstr ""
-
 #: ../../source/reference/validation/codes/ivy.ivyscript.other.rst:6
 msgid "ivy.ivyscript.other"
 msgstr ""
@@ -25530,734 +25533,730 @@ msgid ":doc:`ivy.ivyscript.deprecation <codes/ivy.ivyscript.deprecation>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:75
-msgid ":doc:`ivy.ivyscript.internal <codes/ivy.ivyscript.internal>`"
-msgstr ""
-
-#: ../../source/reference/validation/_overview.rst:76
 msgid ":doc:`ivy.ivyscript.other <codes/ivy.ivyscript.other>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:77
+#: ../../source/reference/validation/_overview.rst:76
 msgid ":doc:`ivy.ivyscript.semantic <codes/ivy.ivyscript.semantic>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:78
+#: ../../source/reference/validation/_overview.rst:77
 msgid ":doc:`ivy.ivyscript.statement <codes/ivy.ivyscript.statement>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:79
+#: ../../source/reference/validation/_overview.rst:78
 msgid ":doc:`ivy.ivyscript.syntax <codes/ivy.ivyscript.syntax>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:80
+#: ../../source/reference/validation/_overview.rst:79
 msgid ":doc:`ivy.ivyscript.variable-type-inaccessible <codes/ivy.ivyscript.variable-type-inaccessible>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:81
+#: ../../source/reference/validation/_overview.rst:80
 msgid ":doc:`ivy.process.alternative-condition-connector-missing <codes/ivy.process.alternative-condition-connector-missing>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:82
+#: ../../source/reference/validation/_overview.rst:81
 msgid ":doc:`ivy.process.alternative-condition-empty <codes/ivy.process.alternative-condition-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:83
+#: ../../source/reference/validation/_overview.rst:82
 msgid ":doc:`ivy.process.boundary-event-not-bound <codes/ivy.process.boundary-event-not-bound>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:84
+#: ../../source/reference/validation/_overview.rst:83
 msgid ":doc:`ivy.process.boundary-event-not-overlaying <codes/ivy.process.boundary-event-not-overlaying>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:85
+#: ../../source/reference/validation/_overview.rst:84
 msgid ":doc:`ivy.process.boundary-event-overlays-wrong-element <codes/ivy.process.boundary-event-overlays-wrong-element>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:86
+#: ../../source/reference/validation/_overview.rst:85
 msgid ":doc:`ivy.process.boundary-event-target-not-found <codes/ivy.process.boundary-event-target-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:87
+#: ../../source/reference/validation/_overview.rst:86
 msgid ":doc:`ivy.process.cache-entry-fixed-time-empty <codes/ivy.process.cache-entry-fixed-time-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:88
+#: ../../source/reference/validation/_overview.rst:87
 msgid ":doc:`ivy.process.cache-entry-lifetime-empty <codes/ivy.process.cache-entry-lifetime-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:89
+#: ../../source/reference/validation/_overview.rst:88
 msgid ":doc:`ivy.process.cache-entry-name-empty <codes/ivy.process.cache-entry-name-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:90
+#: ../../source/reference/validation/_overview.rst:89
 msgid ":doc:`ivy.process.cache-group-fixed-time-empty <codes/ivy.process.cache-group-fixed-time-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:91
+#: ../../source/reference/validation/_overview.rst:90
 msgid ":doc:`ivy.process.cache-group-lifetime-empty <codes/ivy.process.cache-group-lifetime-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:92
+#: ../../source/reference/validation/_overview.rst:91
 msgid ":doc:`ivy.process.cache-group-name-empty <codes/ivy.process.cache-group-name-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:93
+#: ../../source/reference/validation/_overview.rst:92
 msgid ":doc:`ivy.process.content-object-page-not-found <codes/ivy.process.content-object-page-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:94
+#: ../../source/reference/validation/_overview.rst:93
 msgid ":doc:`ivy.process.content-object-page-unsupported <codes/ivy.process.content-object-page-unsupported>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:95
+#: ../../source/reference/validation/_overview.rst:94
 msgid ":doc:`ivy.process.custom-field-name-empty <codes/ivy.process.custom-field-name-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:96
+#: ../../source/reference/validation/_overview.rst:95
 msgid ":doc:`ivy.process.database-column-not-found <codes/ivy.process.database-column-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:97
+#: ../../source/reference/validation/_overview.rst:96
 msgid ":doc:`ivy.process.database-condition-invalid <codes/ivy.process.database-condition-invalid>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:98
+#: ../../source/reference/validation/_overview.rst:97
 msgid ":doc:`ivy.process.database-not-found <codes/ivy.process.database-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:99
+#: ../../source/reference/validation/_overview.rst:98
 msgid ":doc:`ivy.process.database-not-selected <codes/ivy.process.database-not-selected>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:100
+#: ../../source/reference/validation/_overview.rst:99
 msgid ":doc:`ivy.process.database-table-not-found <codes/ivy.process.database-table-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:101
+#: ../../source/reference/validation/_overview.rst:100
 msgid ":doc:`ivy.process.database-table-not-selected <codes/ivy.process.database-table-not-selected>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:102
+#: ../../source/reference/validation/_overview.rst:101
 msgid ":doc:`ivy.process.database-tables-not-loaded <codes/ivy.process.database-tables-not-loaded>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:103
+#: ../../source/reference/validation/_overview.rst:102
 msgid ":doc:`ivy.process.deprecated-activity <codes/ivy.process.deprecated-activity>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:104
+#: ../../source/reference/validation/_overview.rst:103
 msgid ":doc:`ivy.process.duplicate-display-name <codes/ivy.process.duplicate-display-name>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:105
+#: ../../source/reference/validation/_overview.rst:104
 msgid ":doc:`ivy.process.duplicate-error-boundary-code <codes/ivy.process.duplicate-error-boundary-code>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:106
+#: ../../source/reference/validation/_overview.rst:105
 msgid ":doc:`ivy.process.duplicate-error-start-code <codes/ivy.process.duplicate-error-start-code>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:107
+#: ../../source/reference/validation/_overview.rst:106
 msgid ":doc:`ivy.process.duplicate-process-id <codes/ivy.process.duplicate-process-id>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:108
+#: ../../source/reference/validation/_overview.rst:107
 msgid ":doc:`ivy.process.duplicate-process-path <codes/ivy.process.duplicate-process-path>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:109
+#: ../../source/reference/validation/_overview.rst:108
 msgid ":doc:`ivy.process.duplicate-signature <codes/ivy.process.duplicate-signature>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:110
+#: ../../source/reference/validation/_overview.rst:109
 msgid ":doc:`ivy.process.error-code-invalid <codes/ivy.process.error-code-invalid>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:111
+#: ../../source/reference/validation/_overview.rst:110
 msgid ":doc:`ivy.process.error-code-missing <codes/ivy.process.error-code-missing>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:112
+#: ../../source/reference/validation/_overview.rst:111
 msgid ":doc:`ivy.process.error-code-or-cause-missing <codes/ivy.process.error-code-or-cause-missing>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:113
+#: ../../source/reference/validation/_overview.rst:112
 msgid ":doc:`ivy.process.error-start-not-found <codes/ivy.process.error-start-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:114
+#: ../../source/reference/validation/_overview.rst:113
 msgid ":doc:`ivy.process.intermediate-event-id-missing <codes/ivy.process.intermediate-event-id-missing>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:115
+#: ../../source/reference/validation/_overview.rst:114
 msgid ":doc:`ivy.process.invalid-display-name-character <codes/ivy.process.invalid-display-name-character>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:116
+#: ../../source/reference/validation/_overview.rst:115
 msgid ":doc:`ivy.process.invalid-link-name <codes/ivy.process.invalid-link-name>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:117
+#: ../../source/reference/validation/_overview.rst:116
 msgid ":doc:`ivy.process.invalid-parameter-name <codes/ivy.process.invalid-parameter-name>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:118
+#: ../../source/reference/validation/_overview.rst:117
 msgid ":doc:`ivy.process.invalid-result-name <codes/ivy.process.invalid-result-name>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:119
+#: ../../source/reference/validation/_overview.rst:118
 msgid ":doc:`ivy.process.invalid-signature-character <codes/ivy.process.invalid-signature-character>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:120
+#: ../../source/reference/validation/_overview.rst:119
 msgid ":doc:`ivy.process.java-bean-class-not-defined <codes/ivy.process.java-bean-class-not-defined>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:121
+#: ../../source/reference/validation/_overview.rst:120
 msgid ":doc:`ivy.process.java-bean-class-not-found <codes/ivy.process.java-bean-class-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:122
+#: ../../source/reference/validation/_overview.rst:121
 msgid ":doc:`ivy.process.java-bean-default-constructor-missing <codes/ivy.process.java-bean-default-constructor-missing>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:123
+#: ../../source/reference/validation/_overview.rst:122
 msgid ":doc:`ivy.process.java-bean-deprecated <codes/ivy.process.java-bean-deprecated>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:124
+#: ../../source/reference/validation/_overview.rst:123
 msgid ":doc:`ivy.process.java-bean-interface-mismatch <codes/ivy.process.java-bean-interface-mismatch>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:125
+#: ../../source/reference/validation/_overview.rst:124
 msgid ":doc:`ivy.process.not-allowed-in-process <codes/ivy.process.not-allowed-in-process>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:126
+#: ../../source/reference/validation/_overview.rst:125
 msgid ":doc:`ivy.process.notification-template-not-found <codes/ivy.process.notification-template-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:127
+#: ../../source/reference/validation/_overview.rst:126
 msgid ":doc:`ivy.process.override-component-missing-method <codes/ivy.process.override-component-missing-method>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:128
+#: ../../source/reference/validation/_overview.rst:127
 msgid ":doc:`ivy.process.override-method-signature-mismatch <codes/ivy.process.override-method-signature-mismatch>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:129
+#: ../../source/reference/validation/_overview.rst:128
 msgid ":doc:`ivy.process.page-not-specified <codes/ivy.process.page-not-specified>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:130
+#: ../../source/reference/validation/_overview.rst:129
 msgid ":doc:`ivy.process.parameter-type-not-found <codes/ivy.process.parameter-type-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:131
+#: ../../source/reference/validation/_overview.rst:130
 msgid ":doc:`ivy.process.process-call-start-deprecated <codes/ivy.process.process-call-start-deprecated>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:132
+#: ../../source/reference/validation/_overview.rst:131
 msgid ":doc:`ivy.process.process-call-start-not-found <codes/ivy.process.process-call-start-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:133
+#: ../../source/reference/validation/_overview.rst:132
 msgid ":doc:`ivy.process.process-call-target-no-start <codes/ivy.process.process-call-target-no-start>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:134
+#: ../../source/reference/validation/_overview.rst:133
 msgid ":doc:`ivy.process.process-call-target-not-defined <codes/ivy.process.process-call-target-not-defined>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:135
+#: ../../source/reference/validation/_overview.rst:134
 msgid ":doc:`ivy.process.process-call-target-process-not-found <codes/ivy.process.process-call-target-process-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:136
+#: ../../source/reference/validation/_overview.rst:135
 msgid ":doc:`ivy.process.process-data-class-not-found <codes/ivy.process.process-data-class-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:137
+#: ../../source/reference/validation/_overview.rst:136
 msgid ":doc:`ivy.process.process-data-class-wrong-type <codes/ivy.process.process-data-class-wrong-type>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:138
+#: ../../source/reference/validation/_overview.rst:137
 msgid ":doc:`ivy.process.process-version-mismatch <codes/ivy.process.process-version-mismatch>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:139
+#: ../../source/reference/validation/_overview.rst:138
 msgid ":doc:`ivy.process.referenced-error-start-event-not-found <codes/ivy.process.referenced-error-start-event-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:140
+#: ../../source/reference/validation/_overview.rst:139
 msgid ":doc:`ivy.process.request-custom-field-name-empty <codes/ivy.process.request-custom-field-name-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:141
+#: ../../source/reference/validation/_overview.rst:140
 msgid ":doc:`ivy.process.responsible-role-not-found <codes/ivy.process.responsible-role-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:142
+#: ../../source/reference/validation/_overview.rst:141
 msgid ":doc:`ivy.process.rest-body-attribute-required <codes/ivy.process.rest-body-attribute-required>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:143
+#: ../../source/reference/validation/_overview.rst:142
 msgid ":doc:`ivy.process.rest-client-not-found <codes/ivy.process.rest-client-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:144
+#: ../../source/reference/validation/_overview.rst:143
 msgid ":doc:`ivy.process.rest-client-not-selected <codes/ivy.process.rest-client-not-selected>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:145
+#: ../../source/reference/validation/_overview.rst:144
 msgid ":doc:`ivy.process.rest-parameter-required <codes/ivy.process.rest-parameter-required>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:146
+#: ../../source/reference/validation/_overview.rst:145
 msgid ":doc:`ivy.process.rest-path-parameter-unused <codes/ivy.process.rest-path-parameter-unused>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:147
+#: ../../source/reference/validation/_overview.rst:146
 msgid ":doc:`ivy.process.rest-resource-not-specified <codes/ivy.process.rest-resource-not-specified>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:148
+#: ../../source/reference/validation/_overview.rst:147
 msgid ":doc:`ivy.process.rest-response-validation <codes/ivy.process.rest-response-validation>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:149
+#: ../../source/reference/validation/_overview.rst:148
 msgid ":doc:`ivy.process.result-type-not-found <codes/ivy.process.result-type-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:150
+#: ../../source/reference/validation/_overview.rst:149
 msgid ":doc:`ivy.process.role-not-found <codes/ivy.process.role-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:151
+#: ../../source/reference/validation/_overview.rst:150
 msgid ":doc:`ivy.process.signal-code-invalid <codes/ivy.process.signal-code-invalid>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:152
+#: ../../source/reference/validation/_overview.rst:151
 msgid ":doc:`ivy.process.signal-code-macro-not-supported <codes/ivy.process.signal-code-macro-not-supported>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:153
+#: ../../source/reference/validation/_overview.rst:152
 msgid ":doc:`ivy.process.signal-code-too-many-parts <codes/ivy.process.signal-code-too-many-parts>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:154
+#: ../../source/reference/validation/_overview.rst:153
 msgid ":doc:`ivy.process.signature-too-long <codes/ivy.process.signature-too-long>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:155
+#: ../../source/reference/validation/_overview.rst:154
 msgid ":doc:`ivy.process.task-exception-start-not-found <codes/ivy.process.task-exception-start-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:156
+#: ../../source/reference/validation/_overview.rst:155
 msgid ":doc:`ivy.process.task-role-not-found <codes/ivy.process.task-role-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:157
+#: ../../source/reference/validation/_overview.rst:156
 msgid ":doc:`ivy.process.user-dialog-method-name-missing <codes/ivy.process.user-dialog-method-name-missing>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:158
+#: ../../source/reference/validation/_overview.rst:157
 msgid ":doc:`ivy.process.user-dialog-not-found <codes/ivy.process.user-dialog-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:159
+#: ../../source/reference/validation/_overview.rst:158
 msgid ":doc:`ivy.process.user-dialog-not-selected <codes/ivy.process.user-dialog-not-selected>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:160
+#: ../../source/reference/validation/_overview.rst:159
 msgid ":doc:`ivy.process.user-dialog-start-method-name-missing <codes/ivy.process.user-dialog-start-method-name-missing>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:161
+#: ../../source/reference/validation/_overview.rst:160
 msgid ":doc:`ivy.process.user-dialog-start-not-found <codes/ivy.process.user-dialog-start-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:162
+#: ../../source/reference/validation/_overview.rst:161
 msgid ":doc:`ivy.process.web-content-page-not-found <codes/ivy.process.web-content-page-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:163
+#: ../../source/reference/validation/_overview.rst:162
 msgid ":doc:`ivy.process.web-service-not-found <codes/ivy.process.web-service-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:164
+#: ../../source/reference/validation/_overview.rst:163
 msgid ":doc:`ivy.process.web-service-not-selected <codes/ivy.process.web-service-not-selected>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:165
+#: ../../source/reference/validation/_overview.rst:164
 msgid ":doc:`ivy.process.web-service-operation-empty <codes/ivy.process.web-service-operation-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:166
+#: ../../source/reference/validation/_overview.rst:165
 msgid ":doc:`ivy.process.web-service-operation-not-found <codes/ivy.process.web-service-operation-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:167
+#: ../../source/reference/validation/_overview.rst:166
 msgid ":doc:`ivy.process.web-service-parameter-type-invalid <codes/ivy.process.web-service-parameter-type-invalid>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:168
+#: ../../source/reference/validation/_overview.rst:167
 msgid ":doc:`ivy.process.web-service-port-empty <codes/ivy.process.web-service-port-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:169
+#: ../../source/reference/validation/_overview.rst:168
 msgid ":doc:`ivy.process.web-service-port-not-found <codes/ivy.process.web-service-port-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:170
+#: ../../source/reference/validation/_overview.rst:169
 msgid ":doc:`ivy.process.web-service-process-implementation-info <codes/ivy.process.web-service-process-implementation-info>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:171
+#: ../../source/reference/validation/_overview.rst:170
 msgid ":doc:`ivy.process.web-service-process-name-invalid <codes/ivy.process.web-service-process-name-invalid>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:172
+#: ../../source/reference/validation/_overview.rst:171
 msgid ":doc:`ivy.process.web-service-process-name-not-defined <codes/ivy.process.web-service-process-name-not-defined>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:175
+#: ../../source/reference/validation/_overview.rst:174
 msgid "Restclient"
 msgstr "REST クライアント"
 
-#: ../../source/reference/validation/_overview.rst:176
+#: ../../source/reference/validation/_overview.rst:175
 msgid ":doc:`ivy.restclient.duplicate-key-in-project <codes/ivy.restclient.duplicate-key-in-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:177
+#: ../../source/reference/validation/_overview.rst:176
 msgid ":doc:`ivy.restclient.duplicate-key-in-unrelated-project <codes/ivy.restclient.duplicate-key-in-unrelated-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:178
+#: ../../source/reference/validation/_overview.rst:177
 msgid ":doc:`ivy.restclient.feature.class-not-accessible <codes/ivy.restclient.feature.class-not-accessible>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:179
+#: ../../source/reference/validation/_overview.rst:178
 msgid ":doc:`ivy.restclient.feature.default-constructor-missing <codes/ivy.restclient.feature.default-constructor-missing>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:180
+#: ../../source/reference/validation/_overview.rst:179
 msgid ":doc:`ivy.restclient.feature.not-jax-rs-component <codes/ivy.restclient.feature.not-jax-rs-component>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:181
+#: ../../source/reference/validation/_overview.rst:180
 msgid ":doc:`ivy.restclient.key-not-sanitized <codes/ivy.restclient.key-not-sanitized>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:182
+#: ../../source/reference/validation/_overview.rst:181
 msgid ":doc:`ivy.restclient.uri-invalid <codes/ivy.restclient.uri-invalid>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:186
+#: ../../source/reference/validation/_overview.rst:185
 msgid ":doc:`ivy.role.member-not-found <codes/ivy.role.member-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:187
+#: ../../source/reference/validation/_overview.rst:186
 msgid ":doc:`ivy.role.parent-mismatch-across-projects <codes/ivy.role.parent-mismatch-across-projects>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:188
+#: ../../source/reference/validation/_overview.rst:187
 msgid ":doc:`ivy.role.parent-not-found <codes/ivy.role.parent-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:192
+#: ../../source/reference/validation/_overview.rst:191
 msgid ":doc:`ivy.user.role-not-defined <codes/ivy.user.role-not-defined>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:193
+#: ../../source/reference/validation/_overview.rst:192
 msgid ":doc:`ivy.user.user-defined-in-other-project <codes/ivy.user.user-defined-in-other-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:196
+#: ../../source/reference/validation/_overview.rst:195
 msgid "Variable"
 msgstr "変数"
 
-#: ../../source/reference/validation/_overview.rst:197
+#: ../../source/reference/validation/_overview.rst:196
 msgid ":doc:`ivy.variable.duplicate-key <codes/ivy.variable.duplicate-key>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:198
+#: ../../source/reference/validation/_overview.rst:197
 msgid ":doc:`ivy.variable.duplicate-key-in-unrelated-project <codes/ivy.variable.duplicate-key-in-unrelated-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:199
+#: ../../source/reference/validation/_overview.rst:198
 msgid ":doc:`ivy.variable.empty-value <codes/ivy.variable.empty-value>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:200
+#: ../../source/reference/validation/_overview.rst:199
 msgid ":doc:`ivy.variable.invalid-key-info <codes/ivy.variable.invalid-key-info>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:201
+#: ../../source/reference/validation/_overview.rst:200
 msgid ":doc:`ivy.variable.invalid-key-warning <codes/ivy.variable.invalid-key-warning>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:202
+#: ../../source/reference/validation/_overview.rst:201
 msgid ":doc:`ivy.variable.namespace-conflict <codes/ivy.variable.namespace-conflict>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:203
+#: ../../source/reference/validation/_overview.rst:202
 msgid ":doc:`ivy.variable.namespace-conflict-in-other-project <codes/ivy.variable.namespace-conflict-in-other-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:204
+#: ../../source/reference/validation/_overview.rst:203
 msgid ":doc:`ivy.variable.unencrypted-password <codes/ivy.variable.unencrypted-password>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:207
+#: ../../source/reference/validation/_overview.rst:206
 msgid "Webserviceclient"
 msgstr "Web サービスクライアント"
 
-#: ../../source/reference/validation/_overview.rst:208
+#: ../../source/reference/validation/_overview.rst:207
 msgid ":doc:`ivy.webserviceclient.duplicate-key-in-project <codes/ivy.webserviceclient.duplicate-key-in-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:209
+#: ../../source/reference/validation/_overview.rst:208
 msgid ":doc:`ivy.webserviceclient.duplicate-key-in-unrelated-project <codes/ivy.webserviceclient.duplicate-key-in-unrelated-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:210
+#: ../../source/reference/validation/_overview.rst:209
 msgid ":doc:`ivy.webserviceclient.key-not-sanitized <codes/ivy.webserviceclient.key-not-sanitized>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:213
+#: ../../source/reference/validation/_overview.rst:212
 msgid "Xhtml"
 msgstr "XHTML"
 
-#: ../../source/reference/validation/_overview.rst:214
+#: ../../source/reference/validation/_overview.rst:213
 msgid ":doc:`ivy.xhtml.boolean.invalid-value <codes/ivy.xhtml.boolean.invalid-value>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:215
+#: ../../source/reference/validation/_overview.rst:214
 msgid ":doc:`ivy.xhtml.converter-id.missing-scope <codes/ivy.xhtml.converter-id.missing-scope>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:216
+#: ../../source/reference/validation/_overview.rst:215
 msgid ":doc:`ivy.xhtml.converter-id.not-found <codes/ivy.xhtml.converter-id.not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:217
+#: ../../source/reference/validation/_overview.rst:216
 msgid ":doc:`ivy.xhtml.converter-id.not-managed <codes/ivy.xhtml.converter-id.not-managed>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:218
+#: ../../source/reference/validation/_overview.rst:217
 msgid ":doc:`ivy.xhtml.define.invalid-parameter <codes/ivy.xhtml.define.invalid-parameter>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:219
+#: ../../source/reference/validation/_overview.rst:218
 msgid ":doc:`ivy.xhtml.define.missing-template <codes/ivy.xhtml.define.missing-template>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:220
+#: ../../source/reference/validation/_overview.rst:219
 msgid ":doc:`ivy.xhtml.define.template-not-found <codes/ivy.xhtml.define.template-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:221
+#: ../../source/reference/validation/_overview.rst:220
 msgid ":doc:`ivy.xhtml.duplicate-param.detected <codes/ivy.xhtml.duplicate-param.detected>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:222
+#: ../../source/reference/validation/_overview.rst:221
 msgid ":doc:`ivy.xhtml.el.co-uri-argument-empty <codes/ivy.xhtml.el.co-uri-argument-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:223
+#: ../../source/reference/validation/_overview.rst:222
 msgid ":doc:`ivy.xhtml.el.co-uri-argument-not-string <codes/ivy.xhtml.el.co-uri-argument-not-string>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:224
+#: ../../source/reference/validation/_overview.rst:223
 msgid ":doc:`ivy.xhtml.el.co-uri-argument-null <codes/ivy.xhtml.el.co-uri-argument-null>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:225
+#: ../../source/reference/validation/_overview.rst:224
 msgid ":doc:`ivy.xhtml.el.deprecated <codes/ivy.xhtml.el.deprecated>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:226
+#: ../../source/reference/validation/_overview.rst:225
 msgid ":doc:`ivy.xhtml.el.internal-error <codes/ivy.xhtml.el.internal-error>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:227
+#: ../../source/reference/validation/_overview.rst:226
 msgid ":doc:`ivy.xhtml.el.invalid-any-type <codes/ivy.xhtml.el.invalid-any-type>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:228
+#: ../../source/reference/validation/_overview.rst:227
 msgid ":doc:`ivy.xhtml.el.invalid-arithmetic-left-argument <codes/ivy.xhtml.el.invalid-arithmetic-left-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:229
+#: ../../source/reference/validation/_overview.rst:228
 msgid ":doc:`ivy.xhtml.el.invalid-arithmetic-right-argument <codes/ivy.xhtml.el.invalid-arithmetic-right-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:230
+#: ../../source/reference/validation/_overview.rst:229
 msgid ":doc:`ivy.xhtml.el.invalid-assignment-type <codes/ivy.xhtml.el.invalid-assignment-type>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:231
+#: ../../source/reference/validation/_overview.rst:230
 msgid ":doc:`ivy.xhtml.el.invalid-boolean-operator-argument <codes/ivy.xhtml.el.invalid-boolean-operator-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:232
+#: ../../source/reference/validation/_overview.rst:231
 msgid ":doc:`ivy.xhtml.el.invalid-conditional-argument <codes/ivy.xhtml.el.invalid-conditional-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:233
+#: ../../source/reference/validation/_overview.rst:232
 msgid ":doc:`ivy.xhtml.el.invalid-empty-operator-argument <codes/ivy.xhtml.el.invalid-empty-operator-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:234
+#: ../../source/reference/validation/_overview.rst:233
 msgid ":doc:`ivy.xhtml.el.invalid-method-arguments <codes/ivy.xhtml.el.invalid-method-arguments>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:235
+#: ../../source/reference/validation/_overview.rst:234
 msgid ":doc:`ivy.xhtml.el.invalid-not-argument <codes/ivy.xhtml.el.invalid-not-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:236
+#: ../../source/reference/validation/_overview.rst:235
 msgid ":doc:`ivy.xhtml.el.invalid-operator-argument-types <codes/ivy.xhtml.el.invalid-operator-argument-types>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:237
+#: ../../source/reference/validation/_overview.rst:236
 msgid ":doc:`ivy.xhtml.el.invalid-string-concatenation-left-argument <codes/ivy.xhtml.el.invalid-string-concatenation-left-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:238
+#: ../../source/reference/validation/_overview.rst:237
 msgid ":doc:`ivy.xhtml.el.invalid-type <codes/ivy.xhtml.el.invalid-type>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:239
+#: ../../source/reference/validation/_overview.rst:238
 msgid ":doc:`ivy.xhtml.el.local-var-circular-dependency <codes/ivy.xhtml.el.local-var-circular-dependency>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:240
+#: ../../source/reference/validation/_overview.rst:239
 msgid ":doc:`ivy.xhtml.el.missing-bean-variable <codes/ivy.xhtml.el.missing-bean-variable>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:241
+#: ../../source/reference/validation/_overview.rst:240
 msgid ":doc:`ivy.xhtml.el.missing-content <codes/ivy.xhtml.el.missing-content>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:242
+#: ../../source/reference/validation/_overview.rst:241
 msgid ":doc:`ivy.xhtml.el.missing-function <codes/ivy.xhtml.el.missing-function>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:243
+#: ../../source/reference/validation/_overview.rst:242
 msgid ":doc:`ivy.xhtml.el.missing-method <codes/ivy.xhtml.el.missing-method>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:244
+#: ../../source/reference/validation/_overview.rst:243
 msgid ":doc:`ivy.xhtml.el.missing-property <codes/ivy.xhtml.el.missing-property>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:245
+#: ../../source/reference/validation/_overview.rst:244
 msgid ":doc:`ivy.xhtml.el.syntax-error <codes/ivy.xhtml.el.syntax-error>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:246
+#: ../../source/reference/validation/_overview.rst:245
 msgid ":doc:`ivy.xhtml.el.unscoped-bean <codes/ivy.xhtml.el.unscoped-bean>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:247
+#: ../../source/reference/validation/_overview.rst:246
 msgid ":doc:`ivy.xhtml.empty-attribute.value-empty <codes/ivy.xhtml.empty-attribute.value-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:248
+#: ../../source/reference/validation/_overview.rst:247
 msgid ":doc:`ivy.xhtml.escape.false <codes/ivy.xhtml.escape.false>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:249
+#: ../../source/reference/validation/_overview.rst:248
 msgid ":doc:`ivy.xhtml.execute-render.invalid-keyword <codes/ivy.xhtml.execute-render.invalid-keyword>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:250
+#: ../../source/reference/validation/_overview.rst:249
 msgid ":doc:`ivy.xhtml.id.unknown <codes/ivy.xhtml.id.unknown>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:251
+#: ../../source/reference/validation/_overview.rst:250
 msgid ":doc:`ivy.xhtml.ivy-component.type-required <codes/ivy.xhtml.ivy-component.type-required>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:252
+#: ../../source/reference/validation/_overview.rst:251
 msgid ":doc:`ivy.xhtml.method-signature.invalid <codes/ivy.xhtml.method-signature.invalid>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:253
+#: ../../source/reference/validation/_overview.rst:252
 msgid ":doc:`ivy.xhtml.missing-composite-attribute-type <codes/ivy.xhtml.missing-composite-attribute-type>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:254
+#: ../../source/reference/validation/_overview.rst:253
 msgid ":doc:`ivy.xhtml.namespace.deprecated <codes/ivy.xhtml.namespace.deprecated>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:255
+#: ../../source/reference/validation/_overview.rst:254
 msgid ":doc:`ivy.xhtml.namespace.unknown <codes/ivy.xhtml.namespace.unknown>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:256
+#: ../../source/reference/validation/_overview.rst:255
 msgid ":doc:`ivy.xhtml.parse-error <codes/ivy.xhtml.parse-error>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:257
+#: ../../source/reference/validation/_overview.rst:256
 msgid ":doc:`ivy.xhtml.search-expression.invalid-keyword <codes/ivy.xhtml.search-expression.invalid-keyword>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:258
+#: ../../source/reference/validation/_overview.rst:257
 msgid ":doc:`ivy.xhtml.search-expression.invalid-parameter <codes/ivy.xhtml.search-expression.invalid-parameter>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:259
+#: ../../source/reference/validation/_overview.rst:258
 msgid ":doc:`ivy.xhtml.search-expression.invalid-pfs <codes/ivy.xhtml.search-expression.invalid-pfs>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:260
+#: ../../source/reference/validation/_overview.rst:259
 msgid ":doc:`ivy.xhtml.search-expression.missing-parameter <codes/ivy.xhtml.search-expression.missing-parameter>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:261
+#: ../../source/reference/validation/_overview.rst:260
 msgid ":doc:`ivy.xhtml.type.invalid <codes/ivy.xhtml.type.invalid>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:262
+#: ../../source/reference/validation/_overview.rst:261
 msgid ":doc:`ivy.xhtml.type.not-found <codes/ivy.xhtml.type.not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:263
+#: ../../source/reference/validation/_overview.rst:262
 msgid ":doc:`ivy.xhtml.unique-id.duplicate <codes/ivy.xhtml.unique-id.duplicate>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:264
+#: ../../source/reference/validation/_overview.rst:263
 msgid ":doc:`ivy.xhtml.unknown-attribute <codes/ivy.xhtml.unknown-attribute>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:265
+#: ../../source/reference/validation/_overview.rst:264
 msgid ":doc:`ivy.xhtml.unknown-element <codes/ivy.xhtml.unknown-element>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:266
+#: ../../source/reference/validation/_overview.rst:265
 msgid ":doc:`ivy.xhtml.validation-failed <codes/ivy.xhtml.validation-failed>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:267
+#: ../../source/reference/validation/_overview.rst:266
 msgid ":doc:`ivy.xhtml.validator-id.missing-scope <codes/ivy.xhtml.validator-id.missing-scope>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:268
+#: ../../source/reference/validation/_overview.rst:267
 msgid ":doc:`ivy.xhtml.validator-id.not-found <codes/ivy.xhtml.validator-id.not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:269
+#: ../../source/reference/validation/_overview.rst:268
 msgid ":doc:`ivy.xhtml.validator-id.not-managed <codes/ivy.xhtml.validator-id.not-managed>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:270
+#: ../../source/reference/validation/_overview.rst:269
 msgid ":doc:`ivy.xhtml.xhtml-path.not-found <codes/ivy.xhtml.xhtml-path.not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:271
+#: ../../source/reference/validation/_overview.rst:270
 msgid ":doc:`ivy.xhtml.xhtml-path.not-xhtml <codes/ivy.xhtml.xhtml-path.not-xhtml>`"
 msgstr ""
 
@@ -26585,6 +26584,8 @@ msgstr "13.1へのアップグレードは、Axon Ivy Engine 10.0以降からの
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:164
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:208
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:222
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:274
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:293
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:109
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:23
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:31
@@ -26602,14 +26603,14 @@ msgid "You need to request a new license for Axon Ivy Engine 13.1."
 msgstr "Axon Ivy Engine 13.1 の新しいライセンスをリクエストする必要があります。"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:19
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:485
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:519
 msgid "Axon Ivy Public API Maven dependency"
 msgstr "Axon IvyパブリックAPI Maven依存関係"
 
 #: ../../source/technical-info/migration/_tagLegend.rst:25
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:21
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:430
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:487
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:464
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:521
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:206
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:237
 msgid "|tag-project-auto-convert|"
@@ -26620,14 +26621,14 @@ msgid "We now include the Axon Ivy Public API as Maven dependency in the project
 msgstr "プロジェクトの :code:`pom.xml` ファイルに Axon Ivy Public API を Maven 依存関係として含められるようになりました。これを実行するには、POM に :code:`ivy-project-parent` を親として追加し、 :code:`ivy-api` 依存関係を挿入して更新します。このセットアップにより、Eclipse ベースの PRO Designer 以外の環境（ Visual Studio Code など ）で、Axon Ivy プロジェクトの Java 部分を開発できるようになります。この変換は、プロジェクトの :code:`pom.xml` に親が定義されていない場合にのみ発生します。現在のところ、Eclipse ベースの PRO Designer で引き続き開発する場合、この Maven 依存関係は必要ありません。"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:31
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:549
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:583
 msgid "Multiple responsibles for a task and multiple roles for process starts"
 msgstr "1つのタスクに対する複数の担当と、プロセス開始に対する複数のロール"
 
 #: ../../source/technical-info/migration/_tagLegend.rst:29
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:33
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:501
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:551
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:535
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:585
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:366
 msgid "|tag-project-changed|"
 msgstr "|tag-project-changed|"
@@ -26637,32 +26638,32 @@ msgid "tag-project-changed"
 msgstr "tag-project-changed"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:35
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:553
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:587
 msgid "It's now possible to assign multiple responsibles to a task. There is no need to create dynamic roles anymore. You can simply assign a task to different roles if needed. You will notice that you can configure on the task tab multiple responsibles e.g. :ref:`Task Tab <process-element-tab-task>`. The same is also true for the expiry task configuration."
 msgstr "1つのタスクに複数の担当を割り当てることが可能になりました。動的ロールを作成する必要はもうありません。必要に応じて、1つのタスクを複数のロールに割り当てることができます。タスクタブでは、複数の担当を設定できることがわかります。（例：:ref:`Task Tab <process-element-tab-task>`）。期限切れタスクの設定についても同様です。"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:41
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:559
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:593
 msgid "All APIs have been deprecated, which handles only one responsible. They were previously named :code:`activator`, therefore we have streamlined the naming to :code:`responsible` from deep in the core to the user interface, everywhere. Use the new APIs:"
 msgstr "1名の担当しか処理しないすべてのAPIは非推奨となりました。これらは以前、 :code:`activator` という名称でしたが、コアの深い部分からユーザーインターフェイスに至るまで、一貫して :code:`responsible` という名称に統一しました。新しいAPIを使用してください："
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:46
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:564
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:598
 msgid ":code:`ch.ivyteam.ivy.workflow.ITask.responsibles()`"
 msgstr ":code:`ch.ivyteam.ivy.workflow.ITask.responsibles()`"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:47
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:565
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:599
 msgid ":code:`ch.ivyteam.ivy.workflow.ITask.expiry()`"
 msgstr ":code:`ch.ivyteam.ivy.workflow.ITask.expiry()`"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:49
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:567
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:601
 msgid "The same applies to process starts. It's now possible to define multiple roles on a process start. You will notice that you can configure on the request tab of a start multiple roles e.g. :ref:`Start Event <process-element-start-request-tab-request>`."
 msgstr "プロセス開始についても同様です。プロセス開始に複数のロールを定義できるようになりました。開始イベントのリクエストタブで、複数のロールを設定できることがわかります（例：:ref:`Start Event <process-element-start-request-tab-request>`）。"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:56
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:696
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:730
 msgid "Support for Case Scope Override removed"
 msgstr "ケースの範囲のオーバーライドの削除"
 
@@ -26670,9 +26671,9 @@ msgstr "ケースの範囲のオーバーライドの削除"
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:58
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:67
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:76
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:698
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:706
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:715
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:732
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:740
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:749
 msgid "|tag-project-removed|"
 msgstr "|tag-project-removed|"
 
@@ -26681,38 +26682,38 @@ msgid "tag-project-removed"
 msgstr "tag-project-removed"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:60
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:700
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:734
 msgid "Case scope overriding has been deprecated in LTS 8.0 and has now been removed. Use :ref:`strict_overriding` if you rely on case scope overriding."
 msgstr "ケースの範囲のオーバーライドはLTS 8.0で非推奨となり、現在は削除されています。ケースの範囲のオーバーライドに依存している場合は、 :ref:`strict_overriding` を使用してください。"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:65
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:704
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:738
 msgid "Removal of Serenity PrimeFaces themes"
 msgstr "Serenity PrimeFaces テーマの削除"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:69
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:708
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:742
 msgid "We removed the Serenity themes, including the :code:`serenity-ivy` theme. Please use the :ref:`freya-ivy <freya-themes>` theme instead."
 msgstr "Serenityテーマ（:code:`serenity-ivy` テーマを含む）を削除しました。代わりに :ref:`freya-ivy <freya-themes>` テーマを使用してください。"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:74
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:713
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:747
 msgid "Removal of session role"
 msgstr "セッションロールの削除"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:78
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:717
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:751
 msgid "It was possible to assign a role directly to a session. This feature was intended primarily for unauthenticated sessions. In authenticated sessions (i.e., when a user is logged in), roles can and should be assigned directly to the user. The original idea behind this feature was to support edge cases where developers implemented their own authentication mechanisms—bypassing the platform’s built-in user management—and needed to assign a role to the session manually. This was made possible via the :code:`ISession#assignRole` method. Roles are now only supported for authenticated sessions backed by a user who has roles assigned, which means you now need to assign roles to a user."
 msgstr "以前は、ロールをセッションに直接割り当てることが可能でした。この機能は主に未認証セッション向けに設計されていました。認証済みセッション（つまりユーザーがログインしている状態）では、ロールはユーザーに直接割り当てることが可能であり、またそうあるべきです。この機能の本来の目的は、開発者がプラットフォームの組み込みユーザー管理を迂回して独自の認証メカニズムを実装し、セッションに手動でロールを割り当てる必要があるというような例外的なケースをサポートすることにありました。これを可能にしていたのが :code:`ISession#assignRole` メソッドでした。現在、ロールはユーザーにロールが割り当てられた認証済みセッションでのみサポートされます。つまり、今後は複数のロールを1人のユーザーに割り当てる必要があります。"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:90
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:675
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:709
 msgid "Removal of Server Control Center for Windows"
 msgstr "Server Control Center for Windows の削除"
 
 #: ../../source/technical-info/migration/_tagLegend.rst:19
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:92
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:677
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:711
 msgid "|tag-ops-removed|"
 msgstr "|tag-ops-removed|"
 
@@ -26721,7 +26722,7 @@ msgid "tag-ops-removed"
 msgstr "tag-ops-removed"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:94
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:679
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:713
 msgid "The Server Control Center for Windows has been removed. Prefer using Docker for Windows to run the Axon Ivy Engine. If you still want to run the Axon Ivy Engine on Windows without Docker, you can use :ref:`AxonIvyEngineService.exe <engine-service>` to register the Axon Ivy Engine as a Windows Service."
 msgstr "Server Control Center for Windows は削除されました。Docker for Windows を使用して Axon Ivy Engine を実行することを推奨します。Docker を使用せずに Windows 上で Axon Ivy Engine を実行したい場合は、 :ref:`AxonIvyEngineService.exe<engine-service>` を使用して、Axon Ivy Engine を Windows サービスとして登録できます。"
 
@@ -26737,8 +26738,8 @@ msgstr "Runtime ロガー名を :code:`runtime.[アプリ名].[プロジェク�
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:113
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:175
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:353
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:646
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:387
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:680
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:226
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:433
 msgid "**Detail**"
@@ -26785,8 +26786,8 @@ msgid "This migration will change something in the engine operation. If you are 
 msgstr "この移行により、エンジンのオペレーションの一部が変更されます。エンジンのオペレーションの担当者は、この変更による影響がないか確認してください。"
 
 #: ../../source/technical-info/migration/_tagLegend.rst:13
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:274
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:687
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:308
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:721
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:91
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:310
 msgid "|tag-ops-deprecated|"
@@ -26856,17 +26857,17 @@ msgid "You need to request a new license for Axon Ivy Engine 14.0."
 msgstr "Axon Ivy Engine 13.1 の新しいライセンスをリクエストする必要があります。"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:33
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:298
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:332
 msgid "Java 25"
 msgstr "Java 25"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:37
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:302
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:336
 msgid "We updated Java to version 25:"
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:39
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:309
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:343
 msgid "Use an `Adoptium / Eclipse Temurin JDK or JRE <https://adoptium.net/temurin/releases?version=25>`_ to run Axon Ivy on Linux or macOS."
 msgstr ""
 
@@ -26896,7 +26897,7 @@ msgid "By versioning the application as a whole, the platform provides a much mo
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:72
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:462
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:496
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:57
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:261
 msgid "**Details**"
@@ -27118,7 +27119,7 @@ msgid ":code:`Connector.HTTPS.KeystoreType` -> :code:`Connector.HTTPS.SslHostCon
 msgstr ":code:`Connector.HTTPS.KeystoreType` -> :code:`Connector.HTTPS.SslHostConfig.Certificate.CertificateKeystoreType`"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:258
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:414
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:448
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:173
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:297
 msgid "**Hint**"
@@ -27135,16 +27136,43 @@ msgid "See the `Tomcat HTTP Connector reference <https://tomcat.apache.org/tomca
 msgstr "特に非推奨の SSL コネクタ 属性の `Tomcat HTTP コネクタ参照 <https://tomcat.apache.org/tomcat-9.0-doc/config/http.html>`_ を参照してください。"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:272
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:185
+msgid "IvyContentServlet and IvyPageServlet Macro Expansion"
+msgstr ""
+
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:276
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:189
+msgid "Since Axon Ivy Engine 14.0.3, macro evaluation is disabled by default in both servlets. When CMS content is accessed through the IvyContentServlet (:code:`/cm/*`, e.g. with :code:`ivy.cms.cr(...)`), its macros are no longer evaluated. If you rely on this behavior, enable :code:`WebServer.Servlet.IvyContentServlet.MacroExpansion` in the Engine's :ref:`ivy-yaml` configuration."
+msgstr ""
+
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:283
+#: ../../source/technical-info/migration/migration-notes-132-140.rst:196
+msgid "Macro evaluation is also disabled for text-based CMS and webContent files served through the IvyPageServlet. To keep evaluating macros for these files, enable :code:`WebServer.Servlet.IvyPageServlet.MacroExpansion` in the Engine's :ref:`ivy-yaml` configuration and restart the Engine. This setting does not affect JSP behavior. Macro expansion evaluates embedded IvyScript, so only enable it if needed and your content is trusted."
+msgstr ""
+
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:291
+msgid "Offline Dialog Keys"
+msgstr "オフラインダイアログのキー"
+
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:295
+msgid "Since Axon Ivy Engine 14.0.3, offline dialogs on production engines require :code:`OfflineDialog.EncryptionKey` and :code:`OfflineDialog.SigningKey` in the Engine's :ref:`ivy-yaml` configuration. Without them, offline dialogs are disabled."
+msgstr ""
+
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:300
+msgid "If you use offline dialogs, generate two different keys with :code:`openssl rand -base64 32`, set them on all cluster nodes and restart the Engine. Offline forms downloaded before the keys are set can no longer be submitted."
+msgstr ""
+
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:306
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:89
 msgid "HttpHeaderSecurityFilter and RemoteIpFilter in web.xml"
 msgstr "web.xml内のHttpHeaderSecurityFilterおよびRemoteIpFilter"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:276
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:310
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:93
 msgid "You can now define the :ref:`reverse-proxy` HTTP Headers and security response :ref:`security-http-headers` in the :ref:`ivy-yaml` file. While it is still possible to configure these in :ref:`web-xml`, it is no longer recommended. If you continue to use :ref:`web-xml`, headers may appear twice."
 msgstr ":ref:`ivy-yaml` ファイル内で :ref:`reverse-proxy` HTTPヘッダーおよびセキュリティ応答 :ref:`security-http-headers` を定義できるようになりました。これらを :ref:`web-xml` 内でも設定できますが、今後は推奨しません。:ref:`web-xml` を使用し続ける場合、ヘッダーが2回表示される可能性があります。"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:282
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:316
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:32
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:53
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:73
@@ -27152,32 +27180,32 @@ msgstr ":ref:`ivy-yaml` ファイル内で :ref:`reverse-proxy` HTTPヘッダー
 msgid "What You Need to Do:"
 msgstr "必要なアクション："
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:284
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:318
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:101
 msgid "Remove the following configurations from :ref:`web-xml` and migrate them to :ref:`ivy-yaml`:"
 msgstr "次の設定を :ref:`web-xml` から削除し、:ref:`ivy-yaml` へ移行してください："
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:287
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:321
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:103
 msgid ":code:`org.apache.catalina.filters.HttpHeaderSecurityFilter` → :code:`WebServer.HttpHeaders`"
 msgstr ":code:`org.apache.catalina.filters.HttpHeaderSecurityFilter` → :code:`WebServer.HttpHeaders`"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:289
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:323
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:104
 msgid ":code:`org.apache.catalina.filters.RemoteIpFilter` → :code:`ReverseProxy.HttpHeaders`"
 msgstr ":code:`org.apache.catalina.filters.RemoteIpFilter` → :code:`ReverseProxy.HttpHeaders`"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:295
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:329
 msgid "Ivy Project Changes"
 msgstr "Ivy プロジェクトの変更点"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:300
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:316
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:452
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:516
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:575
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:596
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:628
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:334
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:350
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:486
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:550
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:609
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:630
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:662
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:22
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:42
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:63
@@ -27189,356 +27217,356 @@ msgstr "Ivy プロジェクトの変更点"
 msgid "|tag-project-changed| |tag-project-auto-convert|"
 msgstr "|tag-project-changed| |tag-project-auto-convert|"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:304
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:338
 msgid "Convert your Axon Ivy projects to the latest version to use the new Java 25 features."
 msgstr "新しい Java 25 の機能を利用するには、Axon Ivy プロジェクトを最新バージョンに変換してください。"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:306
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:340
 msgid "You may have to update third-party libraries that do not yet support Java 25 to newer versions."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:308
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:342
 msgid "Use Java 25 to run your Maven project builds."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:314
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:348
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:204
 msgid "Java EE to Jakarta EE Migration"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:318
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:352
 msgid "We have updated our platform from Java EE (:code:`javax`) to Jakarta EE (:code:`jakarta`) API's and implementation libraries."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:322
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:356
 msgid "Package Name Changes"
 msgstr "パッケージ名の変更"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:324
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:358
 msgid "Most :code:`javax.*` packages have been replaced with :code:`jakarta.*` packages."
 msgstr "ほとんどの :code:`javax.*` パッケージは :code:`jakarta.*` パッケージに置き換えられました。"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:328
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:362
 msgid "Faces (JSF)"
 msgstr "フェイス(JSF)"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:330
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:364
 msgid "There is no longer a :code:`@ManagedBean` annotation, instead beans for Jakarta Faces (JSF) are resolved via `CDI <https://jakarta.ee/specifications/cdi/4.1/jakarta-cdi-spec-4.1>`_. CDI beans need to be annotated with :code:`@Named` and they need to have a scope (:code:`@RequestScoped`, :code:`@SessionScoped`, :code:`@ApplicationScoped`, :code:`@ViewScoped`) if they are used in JSF pages. If the beans are :code:`@SessionScoped` or :code:`@ViewScoped`, they need to implement the :code:`Serializable` interface."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:339
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:373
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:216
 msgid "Beans can still be named via :code:`@Named(\"myBean\")`, however this name needs to be unique within the whole application; otherwise the application will fail to start. If you don't define a name, the simple class name will be used like before (e.g. :code:`class MyBean` will be available as :code:`myBean` in JSF pages)."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:345
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:379
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:219
 msgid "Also :code:`@FacesConverter` and :code:`@FacesValidator` are now CDI-managed and must be adapted accordingly. They must set :code:`managed = true`, and they also need to have a scope (see above)."
 msgstr "また :code:`@FacesConverter` と :code:`@FacesValidator` は CDI 管理されており、それに応じて適応する必要があります。 :code:`managed = true` を設定しなければなりません。また、スコープ(上記参照)を持つ必要があります."
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:357
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:391
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:230
 msgid "We have also dropped internal scopes for :code:`@ApplicationScoped` and :code:`@SessionScoped` beans. This could lead to small behavior changes in the bean lifecycle, but the idea behind these scopes is still the same."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:362
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:396
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:40
 msgid "Persistence API (Hibernate)"
 msgstr "永続性API（Hibernate）"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:364
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:398
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:44
 msgid "The Persistence API has been migrated from Java Persistence API (JPA) 2.2 to `Jakarta Persistence API <https://jakarta.ee/specifications/persistence/3.2/>`_ 3.2. The implementation has been updated from `Hibernate <https://hibernate.org/orm/documentation/7.0/>`_ 5.6 to `Hibernate <https://hibernate.org/orm/documentation/7.0/>`_ 7.0."
 msgstr "Persistence APIは、Java Persistence API (JPA) 2.2から`Jakarta Persistence API <https://jakarta.ee/specifications/persistence/3.2/>`_ 3.2へ移行されました。実装は、`Hibernate <https://hibernate.org/orm/documentation/7.0/>`_ 5.6から`Hibernate <https://hibernate.org/orm/documentation/7.0/>`_ 7.0へ更新されました。"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:371
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:405
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:61
 msgid "Mail API"
 msgstr "Mail API"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:373
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:407
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:65
 msgid "The Mail API has been migrated from Java Mail API 1.6 to `Jakarta Mail API <https://jakarta.ee/specifications/mail/2.0/>`_ 2.0."
 msgstr "Mail APIは、Java Mail API 1.6から`Jakarta Mail API <https://jakarta.ee/specifications/mail/2.0/>`_ 2.0へ移行されました。"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:376
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:410
 msgid "**Recommendation:**"
 msgstr "**推奨事項：**"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:378
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:412
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:81
 msgid "Instead of using the Jakarta Mail API, consider:"
 msgstr "Jakarta Mail APIを使用する代わりに次を検討してください："
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:380
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:414
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:83
 msgid "The :ref:`process-element-email-activity`"
 msgstr ":ref:`process-element-email-activity`"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:381
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:415
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:84
 msgid "The new :public-api:`Mail Public API </ch/ivyteam/ivy/mail/package-summary.html>`."
 msgstr "新しい:public-api:`Mail Public API </ch/ivyteam/ivy/mail/package-summary.html>`。"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:385
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:419
 msgid "REST and WebService"
 msgstr "REST と WebService"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:387
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:421
 msgid "The REST and WebService APIs have been migrated from Java EE to Jakarta EE. If you have custom REST or WebService code, run the project migration tool and then build and test your project to verify the converted integrations."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:392
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:426
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:279
 msgid "Apache HTTP Client 4 and 5 REST and SOAP WebService Client Connectors"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:394
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:428
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:281
 msgid "|tag-project-auto-convert| |tag-ops-removed|"
 msgstr "|tag-project-auto-convert|"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:396
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:430
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:283
 msgid "REST and SOAP WebService clients now use Apache HTTP Client 5-based connectors instead of Apache HTTP Client 4-based connectors by default."
 msgstr "REST および SOAP WebService クライアントは、デフォルトで Apache HTTP クライアント 4 ベースのコネクターではなく、Apache HTTP クライアント 5 ベースのコネクタを使用します."
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:399
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:433
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:285
 msgid "For REST clients, the Apache HTTP Client 4 based connector was removed."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:401
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:435
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:287
 msgid "The project migration tool will automatically convert HTTP Client 4–based connectors to Apache HTTP Client 5 for you. However, if you have custom code for REST or SOAP WebService features that directly references Apache HTTP Client 4 classes, you must manually update those to the HTTP Client 5 equivalents (adjust imports and API usage) and re-test the integrations."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:407
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:441
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:291
 msgid "The Apache HTTP Client 4 library itself is still available but will be removed in a future version."
 msgstr "Apache HTTP クライアント 4 ライブラリ自体は引き続き利用できますが、将来のバージョンでは削除されます."
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:418
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:452
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:301
 msgid "For SOAP Web Service clients, this behavior can be changed back to Apache HTTP Client 4 engine-wide by setting the :code:`ch.ivyteam.ivy.webservice.exec.cxf.http.conduit.use.apache.4` system property in the :ref:`configuration/jvm.options <jvm-options>` file of your Engine to :code:`true`. This is a last resort option and should only be used if you have a SOAP Web Service that is not compatible with Apache HTTP Client 5. You should migrate to Apache HTTP Client 5 based connectors as soon as possible."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:428
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:462
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:235
 msgid "PrimeFaces 15"
 msgstr "PrimeFlex"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:432
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:466
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:239
 msgid "We have updated the PrimeFaces library from version 13.0 to 15.0. This version includes new components, bug fixes, and performance improvements. However, it also introduces some breaking changes that may affect your existing code. Some of them are converted automatically by our project converter (:code:`Running refactoring 'Primefaces 15`) , but you may need to manually adapt your code in some cases. Please read the official PrimeFaces migration guides for more information:"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:440
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:474
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:245
 msgid "`PrimeFaces 14 Migration Guide <https://primefaces.github.io/primefaces/14_0_0/#/../migrationguide/14_0_0>`_"
 msgstr "`PrimeFaces 14 移行ガイド <https://primefaces.github.io/primefaces/14_0_0/#/../migrationguide/14_0_0>`"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:442
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:476
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:246
 msgid "`PrimeFaces 15 Migration Guide <https://primefaces.github.io/primefaces/15_0_0/#/../migrationguide/15_0_0>`_"
 msgstr "`PrimeFaces 15 移行ガイド <https://primefaces.github.io/primefaces/15_0_0/#/../migrationguide/15_0_0>`"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:445
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:479
 msgid "Notably, Charts have been changed and are not migrated automatically. You will need to manually update your chart configurations to be compatible with PrimeFaces 15."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:450
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:484
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:249
 msgid "Jackson 3"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:454
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:488
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:253
 msgid "The JSON library Jackson was switched from Jackson 2 to Jackson 3. Jackson is mainly used for REST service communication, and most projects are automatically converted to work as before."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:466
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:500
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:265
 msgid "The configurable RestClient properties have been updated to match Jackson 3. See the new properties prefixed with :code:`JSON.DateTime.` and :code: `JSON.Enum.`."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:470
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:504
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:268
 msgid "Jackson's :code:`JsonNode` type is suggested to read raw RestClientCall results, occurrences of these are automatically converted in existing processes."
 msgstr "Jackson の :code:`JsonNode` 型を使用して RestClientCall の生の結果を読み取ることを推奨します。これらの結果は既存のプロセスで自動的に変換されます。"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:474
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:508
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:271
 msgid "If you have used Jackson for custom JSON serialization solutions, most Java problems can be addressed by correcting namespace imports from :code:`com.fasterxml.jackson` to :code:`tools.jackson` (e.g. :code:`com.fasterxml.jackson.databind.JsonNode` to :code:`tools.jackson.databind.JsonNode`). The exception is the widely used :code:`com.fasterxml.jackson.annotation` namespace, which remains untouched."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:481
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:515
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:275
 msgid "For a detailed list of changes see the `Jackson3 Migration guide <https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md>`_"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:489
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:523
 msgid "We now include the Axon Ivy Public API as Maven dependency in the project's :code:`pom.xml` file. To do this, we update the POM by adding :code:`ivy-project-parent` as parent and inserting the :code:`ivy-api` dependency. This setup allows you to develop the Java part of an Axon Ivy project in any IDE that supports Maven - for example with Visual Studio Code. The conversion only takes place if no parent is defined in the :code:`pom.xml` of the project."
 msgstr "Axon Ivy Public API をプロジェクトの :code:`pom.xml` ファイルに Maven 依存関係として含めるようになりました。これを行うには、POM に :code:`ivy-project-parent` を親として追加し、:code:`ivy-api` 依存関係を挿入します。これにより、Visual Studio Code など、Maven に対応した任意の IDE で Axon Ivy プロジェクトの Java 部分を開発できます。この変換は、プロジェクトの :code:`pom.xml` に親が定義されていない場合にのみ行われます。"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:499
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:533
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:364
 msgid "Axon Ivy Extension API"
 msgstr "Axon Ivy 拡張 API"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:503
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:537
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:368
 msgid "The available API for projects has been reduced. By default there are fewer third-party dependencies. Additionally, some technical Public API has been migrated to the new :doc:`Extension API <../../reference/extension-api/index>`."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:508
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:542
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:373
 msgid "If you have compile errors after migrating to 14, please check our extension APIs. The idea is that you opt-in to using the new Extension APIs where necessary, without getting the overhead of it in most projects, that do not require it."
 msgstr "移行後14にエラーをコンパイルしている場合は、拡張子APIを確認してください。 アイデアは、必要な新しいエクステンション API を使用することをオプトインすることです。ほとんどのプロジェクトでは、そのオーバーヘッドを得ることなく、必要ではありません."
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:514
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:548
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:380
 msgid "Project Structure Improvements"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:518
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:552
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:384
 msgid "Some folders have been moved or renamed to improve the project structure."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:523
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:557
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:389
 msgid "Renamed :code:`processes` folder to :code:`process`."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:524
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:558
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:390
 msgid "Renamed :code:`dataclasses` folder to :code:`dataclass`."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:525
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:559
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:391
 msgid "Renamed :code:`src_hd` folder to :code:`dialog`."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:527
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:561
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:393
 msgid "This change improves the consistency of folder names and better reflects their content."
 msgstr "この変更により、フォルダー名の一貫性が向上し、コンテンツが反映されます."
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:531
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:565
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:397
 msgid "Generated Source Files"
 msgstr "［一般］ > ［アーカイブファイル］"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:533
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:567
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:399
 msgid "The following folders containing generated source files have been moved to the :code:`target` folder:"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:536
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:570
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:402
 msgid ":code:`libs/mvn-deps`"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:537
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:571
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:403
 msgid ":code:`src_generated/dataclass`"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:538
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:572
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:404
 msgid ":code:`src_generated/repo`"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:539
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:573
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:405
 msgid ":code:`src_generated/wsprocess`"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:541
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:575
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:407
 msgid "These folders contain files that are generated during the build process by the `project-build-plugin <https://axonivy.github.io/project-build-plugin>`__ and should not be modified directly. Therefore, they have been moved to the :code:`target` folder to indicate that they are generated files clearly and to avoid confusion with other source files. The corresponding entries in the :code:`.gitignore` file have been removed."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:573
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:607
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:318
 msgid "Remove UUID from Rest Client and GUID from Web Service Client"
 msgstr "WebサービスクライアントからUUIDを削除"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:577
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:611
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:322
 msgid "We have removed the UUID from the Rest Client and the GUID from the Web Service Client. This means we no longer use these IDs in your processes to reference the clients. Instead we use the YAML key of the client. This makes the client easier to identify and copy between projects. We do an automatic project conversion, but it can happen that we cannot find the client if it is defined in a different project. In this case, you need to manually update the client reference in your processes to use the YAML key of the client. The old ID is still available in the YAML configuration prefixed with `Legacy`, but you can remove this after you have migrated all your projects."
 msgstr "UUIDは、WebサービスクライアントのRestクライアントとGUIDから削除しました。 つまり、クライアントを参照するために、これらの ID をプロセスで使用しなくなりました。 代わりに、クライアントのYAMLキーを使用します。 これにより、クライアントはプロジェクト間で識別し、コピーしやすくなります。 自動プロジェクト変換を行いますが、異なるプロジェクトで定義されている場合、クライアントが見つからなくなる可能性があります。 この場合、クライアントのYAMLキーを使用するプロセスでクライアントの参照を手動で更新する必要があります。 古い ID は、`Legacy` と接頭辞した YAML 構成ではまだ利用できますが、すべてのプロジェクトを移行した後にこれを削除できます."
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:587
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:621
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:330
 msgid "We also deprecated the :public-api:`ivy.rest.client(UUID) </ch/ivyteam/ivy/rest/client/IRestClientContext.html#client(java.util.UUID)>` PublicAPI, please use :public-api:`ivy.rest.client(String) </ch/ivyteam/ivy/rest/client/IRestClientContext.html#client(java.lang.String)>` instead."
 msgstr "また、:public-api:`ivy.rest.client(UUID) </ch/ivyteam/ivy/rest/client/IRestClientContext.html#client(java.util.UUID)>` PublicAPIを廃止し、代わりに :public-api:`ivy.rest.client(String) </ch/ivyteam/ivy/rest/client/IRestClientContext.html#client(java.lang.String)>` を使用してください."
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:594
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:628
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:335
 msgid "Removal of the :code:`.classpath` File"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:598
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:632
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:339
 msgid "The :code:`.classpath` file is no longer part of the project. Previously, the :code:`.classpath` file was used to reference local JAR files that were not available from a remote Maven repository. These JARs were added to the project's classpath for both design time and runtime. It also contained references to generated REST and web service client JARs. During automatic project conversion, generated client JARs are handled automatically. Specifically, the generated :code:`cxfClient_*.jar` and :code:`jaxRsClient_*.jar` files are unpacked into their corresponding :code:`src_generated` directories as part of the conversion process. If you have manually added additional local JAR references to the :code:`.classpath` file, you must declare them as Maven system-scoped dependencies to make those JARs available on the project's classpath."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:610
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:644
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:348
 msgid "Example of a system-scoped dependency:"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:622
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:656
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:360
 msgid "`For more information, see the Maven documentation on system dependencies <https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html#system-dependencies>`_"
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:626
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:660
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:415
 msgid "Program Elements replace IBpmnElementExtensions"
 msgstr "プログラム要素はIBpmnElementExtensionsを置き換えます"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:630
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:664
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:419
 msgid "We streamlined how to implement custom behavior for process elements. Program Elements can now provide a custom icon and can also appear in the :ref:`Extension <process-element-extension-item>` group of the process editor toolbar. Therefore, we removed the previous :code:`IBpmnElementExtension` interface and its infrastructure completely, which was used to contribute the icon and process-editor integration behavior."
 msgstr "プロセス要素のカスタム動作を実装する方法を合理化しました。 プログラム要素は、カスタムアイコンを提供し、プロセスエディタツールバーの :ref:`拡張子 <process-element-extension-item>` グループに表示することもできます。 そのため、以前の :code:`IBpmnElementExtension` インターフェイスとそのインフラストラクチャを完全に削除し、アイコンとプロセスエディタの統合動作に貢献しました."
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:637
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:671
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:425
 msgid "You are affected by this change if you run your solution with an extension in the :code:`dropin` directory that implements the :code:`IBpmnElementExtension` interface."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:650
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:684
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:437
 msgid "If you have used `IBpmnElementExtension` elements in your project, the project-migration tool will automatically convert occurrences of these elements into the new Program Element infrastructure. However, the execution behavior of these elements is not converted automatically. You need to implement the new Program Element interface and configure it on the corresponding element."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:657
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:691
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:442
 msgid "For implementation details, see the Program Elements reference:"
 msgstr "実装の詳細については、プログラム要素参照を参照してください"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:666
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:700
 msgid "Deprecation and Removals"
 msgstr "非推奨化と削除"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:669
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:703
 msgid "Removal of Eclipse-Based Axon Ivy Designer"
 msgstr "Eclipse ベースの Axon Ivy Designer の削除"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:671
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:705
 msgid "The Axon Ivy Designer is now available as a `VS Code extension <https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-14>`_."
 msgstr ""
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:685
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:719
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:308
 msgid "NTLM Authentication for REST and SOAP Web Service Client Connectors"
 msgstr "REST および SOAP Web サービス クライアント コネクタの NTLM 認証"
 
-#: ../../source/technical-info/migration/migration-notes-120-140.rst:689
+#: ../../source/technical-info/migration/migration-notes-120-140.rst:723
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:312
 msgid "NTLM Authentication for REST and SOAP Web Service clients is deprecated and will be removed in a future version. This is because NTLM support in the library Apache HTTP Client 5 was also deprecated and is no longer actively maintained. Microsoft recommends using more modern and secure authentication methods such as Basic or Digest Authentication combined with TLS."
 msgstr ""
@@ -27638,18 +27666,6 @@ msgstr "13.1から13.2への移行"
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:6
 msgid "Upgrading to version 14.0 is supported only from an Axon Ivy Engine 10.0 or higher. If your Axon Ivy Engine is older than version 10.0, you must first migrate to a version between 10.0 and 12.0."
 msgstr "バージョン13.2へのアップグレードは、Axon Ivy Engine 10.0以降でのみサポートされています。Axon Ivy Engineがバージョン10.0よりも古い場合は、最初に10.0～12.0のバージョンに移行する必要があります。"
-
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:185
-msgid "IvyContentServlet and IvyPageServlet Macro Expansion"
-msgstr ""
-
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:189
-msgid "Since Axon Ivy Engine 14.0.3, macro evaluation is disabled by default in both servlets. When CMS content is accessed through the IvyContentServlet (:code:`/cm/*`, e.g. with :code:`ivy.cms.cr(...)`), its macros are no longer evaluated. If you rely on this behavior, enable :code:`WebServer.Servlet.IvyContentServlet.MacroExpansion` in the Engine's :ref:`ivy-yaml` configuration."
-msgstr ""
-
-#: ../../source/technical-info/migration/migration-notes-132-140.rst:196
-msgid "Macro evaluation is also disabled for text-based CMS and webContent files served through the IvyPageServlet. To keep evaluating macros for these files, enable :code:`WebServer.Servlet.IvyPageServlet.MacroExpansion` in the Engine's :ref:`ivy-yaml` configuration and restart the Engine. This setting does not affect JSP behavior. Macro expansion evaluates embedded IvyScript, so only enable it if needed and your content is trusted."
-msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:208
 msgid "We have updated our platform from Java EE (:code:`javax`) to Jakarta EE (:code:`jakarta`) API's and implementation libraries. This means that all :code:`javax.*` packages have been replaced with :code:`jakarta.*` packages. The biggest change is that there is no longer a :code:`@ManagedBean` annotation, instead beans for Jakarta Faces (JSF) are resolved via `CDI <https://jakarta.ee/specifications/cdi/4.1/jakarta-cdi-spec-4.1>`_. CDI beans need to be annotated with :code:`@Named` and they need to have a scope (:code:`@RequestScoped`, :code:`@SessionScoped`, :code:`@ApplicationScoped`, :code:`@ViewScoped`) if they are used in JSF pages. If the beans are :code:`@SessionScoped` or :code:`@ViewScoped`, they need to implement the :code:`Serializable` interface."
@@ -33019,4 +33035,13 @@ msgstr ""
 #~ msgstr ""
 
 #~ msgid "The Axon Ivy Engine periodically checks for new versions and sends statistics to the update server to help improve the product. For configuration, or revising the reported data, see :code:`UpdateChecker` in :ref:`ivy.yaml <ivy-yaml>`."
+#~ msgstr ""
+
+#~ msgid "ivy.ivyscript.internal"
+#~ msgstr ""
+
+#~ msgid "**Message:** ${name} is internal and should not be used"
+#~ msgstr ""
+
+#~ msgid ":doc:`ivy.ivyscript.internal <codes/ivy.ivyscript.internal>`"
 #~ msgstr ""
