@@ -67,14 +67,19 @@ public class ErpInvoice implements IProcessStartEventBean, ProgramEditorUi {
 
   @Override
   public void editor(ProgramUiBuilder ui) {
-    ui.textField(Config.PATH)
-      .label("Path to read .CSV stock-item changes:")
-      .create();
+    ui.macroField(Config.PATH)
+        .label("Path to read .CSV stock-item changes:")
+        .action("workbench.action.browser.open")
+            .icon("help")
+            .label("Open Doc-Factory docs: https://market.axonivy.com")
+            .args("https://market.axonivy.com/product/doc-factory/#description")
+            .create()
+        .create();
 
     ui.scriptField(Config.INTERVAL)
-      .requireType(Integer.class)
-      .label("Interval in seconds to check for changes:")
-      .create();
+        .requireType(Integer.class)
+        .label("Interval in seconds to check for changes:")
+        .create();
   }
 
   private interface Config {
