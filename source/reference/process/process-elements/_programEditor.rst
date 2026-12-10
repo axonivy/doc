@@ -13,4 +13,6 @@ Supported widgets are:
 - Groups: to cluster multiple smaller widgets
 - Script: input for dynamic ivy-script values
 - Text: static text enriched with macro values
+- Select: to choose one item from a list
 - Multi-Select: to select multiple values from a list
+- Action: a button that invokes a VS Code command
