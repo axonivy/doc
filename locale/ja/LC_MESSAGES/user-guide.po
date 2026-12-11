@@ -10113,7 +10113,7 @@ msgid "To exclude a field from Business Data, annotate the field or its getter w
 msgstr ""
 
 #: ../../source/getting-productive/data-modeling/business-data/customization.rst:39
-msgid "For a Data Class, select the attribute in the editor and add the annotation in the **Annotations** section. Enter ``@com.fasterxml.jackson.annotation.JsonIgnore`` under **Name / Class**. The annotation is added to the generated Java source."
+msgid "For a Data Class, select the attribute in the editor and add the annotation in the **Annotations** section. Enter ``@com.fasterxml.jackson.annotation.JsonIgnore`` under **Annotations**. The annotation is added to the generated Java source."
 msgstr ""
 
 #: ../../source/getting-productive/data-modeling/business-data/customization.rst:44
@@ -33044,4 +33044,7 @@ msgstr ""
 #~ msgstr ""
 
 #~ msgid ":doc:`ivy.ivyscript.internal <codes/ivy.ivyscript.internal>`"
+#~ msgstr ""
+
+#~ msgid "For a Data Class, select the attribute in the editor and add the annotation in the **Annotations** section. Enter ``@com.fasterxml.jackson.annotation.JsonIgnore`` under **Name / Class**. The annotation is added to the generated Java source."
 #~ msgstr ""
