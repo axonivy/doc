@@ -38,7 +38,7 @@ Business Data serialization.
 
 For a Data Class, select the attribute in the editor and add the annotation in
 the **Annotations** section. Enter
-``@com.fasterxml.jackson.annotation.JsonIgnore`` under **Name / Class**. The
+``@com.fasterxml.jackson.annotation.JsonIgnore`` under **Annotations**. The
 annotation is added to the generated Java source.
 
 The ObjectMapper will only store fields as JSON which are accessible ``public``, either by
