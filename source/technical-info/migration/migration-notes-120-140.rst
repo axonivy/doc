@@ -515,6 +515,43 @@ converted to work as before.
     For a detailed list of changes see the `Jackson3 Migration guide
     <https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md>`_
 
+
+Ivy Date type serialization for REST services
+*********************************************************************
+
+|tag-project-changed|
+
+Since 14.0.3 we changed the serialization of the Ivy Date types for REST services.
+So if you had these on REST service resource types, or used in REST-clients,
+their compatibility needs to be verified and potentially updated.
+
+.. container:: admonition note toggle
+
+  .. container:: admonition-title header
+
+     **Details**
+
+  .. container:: detail
+
+    The following Ivy scripting types are now serialized as flat JSON strings in
+    java.time-compatible formats instead of JSON objects:
+
+    - :code:`ch.ivyteam.ivy.scripting.objects.Date`
+    - :code:`ch.ivyteam.ivy.scripting.objects.DateTime`
+    - :code:`ch.ivyteam.ivy.scripting.objects.Time`
+    - :code:`ch.ivyteam.ivy.scripting.objects.Duration`
+
+    Their OpenAPI schemas are also described as strings with the corresponding formats.
+
+    To preserve the legacy object representation, disable the new serialization
+    separately for each use:
+
+    * For REST services, set :code:`REST.Servlet.JSON.IvyDateAsJavaTime` to
+      :code:`false` in :file:`ivy.yaml` (a restart is required).
+    * For a REST client, set the client property
+      :code:`JSON.IvyDate.TypesAsJavaTime` to :code:`false` in its properties.
+
+
 Axon Ivy Public API Maven dependency
 ------------------------------------
 
