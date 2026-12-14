@@ -72,6 +72,7 @@ Java-index
 Process
 -------
 - :doc:`ivy.ivyscript.deprecation <codes/ivy.ivyscript.deprecation>`
+- :doc:`ivy.ivyscript.internal <codes/ivy.ivyscript.internal>`
 - :doc:`ivy.ivyscript.other <codes/ivy.ivyscript.other>`
 - :doc:`ivy.ivyscript.semantic <codes/ivy.ivyscript.semantic>`
 - :doc:`ivy.ivyscript.statement <codes/ivy.ivyscript.statement>`
