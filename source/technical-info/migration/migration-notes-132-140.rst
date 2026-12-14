@@ -200,6 +200,19 @@ enable :code:`WebServer.Servlet.IvyPageServlet.MacroExpansion` in the Engine's
 affect JSP behavior. Macro expansion evaluates embedded IvyScript, so only
 enable it if needed and your content is trusted.
 
+IvyFileServlet Authentication
+*****************************
+
+|tag-ops-changed|
+
+Since Axon Ivy Engine 14.0.3, the IvyFileServlet requires authentication by
+default when downloading application files. Access to case documents is also
+restricted to users involved in the corresponding case. If you need to preserve
+anonymous access,
+set :code:`WebServer.Servlet.IvyFileServlet.RequireAuthentication` to
+:code:`false` in the Engine's :ref:`ivy-yaml` configuration. This weakens the
+security of file downloads and is not recommended.
+
 Java EE to Jakarta EE Migration
 ********************************
 
