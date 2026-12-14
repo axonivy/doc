@@ -56,7 +56,7 @@ evolution of the platform, particularly with regard to scalability.
 
      **Details**
 
-  .. container:: detail 
+  .. container:: detail
 
     However, moving versioning from the project level to the application level
     also introduces changes to several APIs:
@@ -275,6 +275,42 @@ and most projects are automatically converted to work as before.
     For a detailed list of changes see the `Jackson3 Migration guide <https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md>`_
 
 
+Ivy Date type serialization for REST services
+*********************************************************************
+
+|tag-project-changed|
+
+Since 14.0.3 we changed the serialization of the Ivy Date types for REST services.
+So if you had these on REST service resource types, or used in REST-clients,
+their compatibility needs to be verified and potentially updated.
+
+.. container:: admonition note toggle
+
+  .. container:: admonition-title header
+
+     **Details**
+
+  .. container:: detail
+
+    The following Ivy scripting types are now serialized as flat JSON strings in
+    java.time-compatible formats instead of JSON objects:
+
+    - :code:`ch.ivyteam.ivy.scripting.objects.Date`
+    - :code:`ch.ivyteam.ivy.scripting.objects.DateTime`
+    - :code:`ch.ivyteam.ivy.scripting.objects.Time`
+    - :code:`ch.ivyteam.ivy.scripting.objects.Duration`
+
+    Their OpenAPI schemas are also described as strings with the corresponding formats.
+
+    To preserve the legacy object representation, disable the new serialization
+    separately for each use:
+
+    * For REST services, set :code:`REST.Servlet.JSON.IvyDateAsJavaTime` to
+      :code:`false` in :file:`ivy.yaml` (a restart is required).
+    * For a REST client, set the client property
+      :code:`JSON.IvyDate.TypesAsJavaTime` to :code:`false` in its properties.
+
+
 Apache HTTP Client 4 and 5 REST and SOAP WebService Client Connectors
 *********************************************************************
 
@@ -329,6 +365,8 @@ prefixed with `Legacy`, but you can remove this after you have migrated all your
 
 We also deprecated the :public-api:`ivy.rest.client(UUID) </ch/ivyteam/ivy/rest/client/IRestClientContext.html#client(java.util.UUID)>` PublicAPI, 
 please use :public-api:`ivy.rest.client(String) </ch/ivyteam/ivy/rest/client/IRestClientContext.html#client(java.lang.String)>` instead.
+
+
 
 
 Removal of the :code:`.classpath` File
