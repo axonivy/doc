@@ -65,3 +65,16 @@ OpenSearch
    Prevent cyclic references and back references from lists to the
    parent object, as this can lead to huge json structures while expanding these data
    structures.
+
+Cases with Many Tasks
+---------------------
+
+Avoid process designs that create an unbounded number of tasks within a single
+case. Axon Ivy indexes tasks as nested objects in the case document. OpenSearch
+allows 10,000 nested objects per document by default
+(``index.mapping.nested_objects.limit``), counting objects across all nested
+fields. Exceeding this limit causes indexing to fail.
+
+For recurring or polling workloads, use a **Timer Start Event** to create a new
+case for each execution instead of keeping one case alive indefinitely. For
+example, avoid a process loop that creates a new system task on every iteration.
