@@ -205,7 +205,7 @@ IvyFileServlet Authentication
 
 |tag-ops-changed|
 
-Since Axon Ivy Engine 14.0.3, the IvyFileServlet requires authentication by
+Since Axon Ivy Engine 14.0.4, the IvyFileServlet requires authentication by
 default when downloading application files. Access to case documents is also
 restricted to users involved in the corresponding case. If you need to preserve
 anonymous access,
