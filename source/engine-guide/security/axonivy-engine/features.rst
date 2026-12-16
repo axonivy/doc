@@ -38,6 +38,11 @@ set in the :ref:`ivy-yaml`.
   pages. The behavior can be changed with the
   ``WebServer.Servlet.IvyContentServlet.MacroExpansion`` and
   ``WebServer.Servlet.IvyPageServlet.MacroExpansion`` settings.
+* Since Axon Ivy Engine 14.0.3, the
+  ``WebServer.Servlet.IvyFileServlet.RequireAuthentication`` setting should remain
+  set to ``true``. This requires authentication to download application files
+  and restricts case documents to users involved in the case. Setting it to
+  ``false`` allows anonymous downloads.
 * By default, all cookies (including the session cookies ``JSESSIONID`` and
   ``IVYSESSIONID``) have the ``same-site`` cookie header set to ``lax``. You
   can disable or harden XSS cookie restrictions in :ref:`context-xml`.
