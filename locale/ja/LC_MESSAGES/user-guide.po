@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Axon Ivy Platform 13.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-19 09:35+0000\n"
-"PO-Revision-Date: 2026-11-13 22:16+0000\n"
+"PO-Revision-Date: 2026-12-17 02:13+0000\n"
 "Last-Translator: LibreTranslate <noreply-mt-libretranslate@weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/axonivy/doc/ja/>\n"
 "Language: ja\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../source/designer/advanced-project-setup.rst:4
@@ -220,7 +220,7 @@ msgstr "エージェントチャットは特定のモデルやサブスクリプ
 
 #: ../../source/designer/ai-development.rst:78
 msgid "The copilot chat is the best default integrated AI harness. However, you can use any third-party harness like Claude Code or Copilot CLI. To bring the ivy development power into any third-party harness, you need to configure our `MCP <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/mcp/mcp.md>`_ for tool provisioning, and also install our `skills <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/skills/skills.md>`_."
-msgstr ""
+msgstr "Copilotチャットは、最高のデフォルトで統合されたAIハーネスです。 ただし、ClaudeコードやCopilot CLIなどのサードパーティ製のハーネスを使用できます。 任意のサードパーティのハーネスにivyの開発力をもたらすには、ツールのプロビジョニングのために `MCP <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/mcp/mcp.md>`  を設定し、また `skills <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/skills/skills.md>` をインストールする必要があります."
 
 #: ../../source/designer/commands/index.rst:4
 msgid "Commands"
@@ -1681,7 +1681,7 @@ msgstr "保存"
 
 #: ../../source/designer/installation/comprehensive-requirements.rst:55
 msgid "To use the full functionality of the Axon Ivy Designer, the system should have Maven version greater than or equal to 3.9.0 but less than 4.0.0 installed."
-msgstr ""
+msgstr "Axon Ivy Designer のフル機能を使用するには、Maven バージョンが 3.9.0 よりも大きいか、または 4.0.0 未満のものでなければなりません."
 
 #: ../../source/designer/installation/comprehensive-requirements.rst:58
 msgid "Technically speaking, the Designer works without a valid Maven installation, but will report errors on a few operations. It is therefore strictly recommended to properly set up a Maven installation. The extension will check the Maven installation at startup and warn you accordingly."
@@ -1693,7 +1693,7 @@ msgstr "システムに Maven 3.9.x がインストールされているか確�
 
 #: ../../source/designer/installation/comprehensive-requirements.rst:69
 msgid "If the command returns ``Command 'mvn' not found`` or a different version than >=3.9.0 but <4.0.0, follow the `Maven installation <https://maven.apache.org/install?utm_source=openai>`_"
-msgstr ""
+msgstr "コマンドが ``Command 'mvn' が見つからない場合、または >=3.9.0 以外のバージョンが <4.0.0 の場合、`Maven のインストール <https://maven.apache.org/install?utm_source=openai>`  に従って"
 
 #: ../../source/designer/installation/comprehensive-requirements.rst:77
 msgid "User Permissions"
@@ -1966,7 +1966,7 @@ msgstr ":ref:`Maven <designer-install-maven>`"
 
 #: ../../source/designer/installation/index.rst:53
 msgid "Maven version greater than or equal to 3.9.0 but less than 4.0.0 must be installed."
-msgstr ""
+msgstr "Maven バージョンは 3.9.0 よりも大きいが 4.0.0 以下をインストールする必要があります."
 
 #: ../../source/designer/installation/index.rst:54
 msgid ":ref:`User permissions <designer-install-user-permissions>`"
@@ -2181,7 +2181,7 @@ msgstr "コマンド: ``Output: 出力ビューにフォーカス``"
 
 #: ../../source/designer/views/index.rst:112
 msgid "The Output view is by default located in the bottom-middle panel. Use the dropdown on the right to switch between different channels. All the ``Axon Ivy`` channels provide logs for different operations and allow you to trace and understand the operations by the extension."
-msgstr ""
+msgstr "出力ビューは、一番下にあるパネルにあるデフォルトです。 異なるチャネル間で切り替える権利のドロップダウンを使用してください。 すべての ``Axon Ivy` チャネルは、異なる操作のためのログを提供し、拡張機能で操作を追跡し理解することができます."
 
 #: ../../source/designer/views/index.rst:120
 msgid "Codegen Log"
@@ -2197,7 +2197,7 @@ msgstr "Engine ログ"
 
 #: ../../source/designer/views/index.rst:125
 msgid "The Engine log contains the logs of the running engine itself, e.g. the Engine instance that is launched by the Designer upon start. There you will find any logs and errors that happened in the backend."
-msgstr ""
+msgstr "エンジンログは、起動時に Designer が起動するエンジンインスタンスなど、実行中のエンジン自体のログが含まれています。 バックエンドで発生したログやエラーが見つかったら、そこにあります."
 
 #: ../../source/designer/views/index.rst:129
 msgid "Extension Log"
@@ -2205,7 +2205,7 @@ msgstr "拡張機能ログ"
 
 #: ../../source/designer/views/index.rst:130
 msgid "The Extension log contains information about warnings and errors that pertain the extension itself."
-msgstr ""
+msgstr "エクステンションログには、エクステンション自体に関する警告とエラーに関する情報が含まれています."
 
 #: ../../source/designer/views/index.rst:135
 #: ../../source/engine-guide/monitoring/logging.rst:50
@@ -2238,15 +2238,15 @@ msgstr "Axon Ivy のスクリプト言語の詳細については、「 :ref:`iv
 
 #: ../../source/designer/vscode-basics.rst:2
 msgid "VS Code Basics"
-msgstr ""
+msgstr "VSコードの基本"
 
 #: ../../source/designer/vscode-basics.rst:4
 msgid "Before diving into the Axon Ivy-specific functionality provided by the Designer extension, this chapter introduces some fundamental VS Code concepts used by the Designer."
-msgstr ""
+msgstr "Designer 拡張機能が提供する Axon Ivy 固有の機能に潜入する前に、この章では、Designer が使用する基本的な VS コードコンセプトを紹介します."
 
 #: ../../source/designer/vscode-basics.rst:6
 msgid "VS Code itself is very well documented. For an in-depth introduction, refer to the `VS Code Documentation: Documentation <https://code.visualstudio.com/docs>`_ and for a UI overview specifically to `VS Code Documentation: UI <https://code.visualstudio.com/docs/editing/getting-started/userinterface>`_."
-msgstr ""
+msgstr "VSコード自体は非常によく文書化されています。 詳細な導入については、`VS コードドキュメンテーション: ドキュメンテーション <https://code.visualstudio.com/docs>`  および `VS コードドキュメンテーション: UI <https://code.visualstudio.com/docs/editing/getting-started/userinterface>`  に具体的に UI の概要を参照してください."
 
 #: ../../source/designer/vscode-basics.rst:12
 msgid "Workspace"
@@ -2254,19 +2254,19 @@ msgstr "ワークスペース"
 
 #: ../../source/designer/vscode-basics.rst:14
 msgid "`VS Code Documentation: Workspace <https://code.visualstudio.com/docs/editing/workspaces/workspaces>`_"
-msgstr ""
+msgstr "`VSコードドキュメント: ワークスペース <https://code.visualstudio.com/docs/editing/workspaces/workspaces>`"
 
 #: ../../source/designer/vscode-basics.rst:16
 msgid "The VS Code workspace represents the folder or set of folders that are currently open. The file explorer view on the left displays the folders and files in the workspace. Extensions can use the workspace to access project files and offer functionality that is specific to the currently open workspace."
-msgstr ""
+msgstr "VSコードワークスペースは、現在開いているフォルダまたはフォルダのセットを表しています。 左側のファイルエクスプローラビューは、ワークスペースのフォルダとファイルを表示します。 エクステンションは、ワークスペースを使用してプロジェクトファイルにアクセスし、現在開いているワークスペースに固有の機能を提供できます."
 
 #: ../../source/designer/vscode-basics.rst:21
 msgid "An Axon Ivy project is simply a folder with specific files in it and the Designer organizes those projects within a workspace."
-msgstr ""
+msgstr "Axon Ivyプロジェクトは、単に特定のファイルを持つフォルダであり、Designerはワークスペース内のプロジェクトを整理します."
 
 #: ../../source/designer/vscode-basics.rst:27
 msgid "Command and the Command Palette"
-msgstr ""
+msgstr "コマンドとコマンドパレット"
 
 #: ../../source/designer/vscode-basics.rst:29
 msgid "`VS Code Documentation: Command Palette <https://code.visualstudio.com/docs/editing/getting-started/userinterface#_command-palette>`_"
@@ -2274,15 +2274,15 @@ msgstr "コマンドパレット <https://code.visualstudio.com/docs/editing/get
 
 #: ../../source/designer/vscode-basics.rst:31
 msgid "A command is an action that can be executed by the user. Virtually everything you can do within VS Code can be achieved by running the respective commands. A rule of thumb is that everything you can click can also be accessed through a command. For example, instead of clicking ``File > Open File...``, you can achieve the exact same action by executing the command ``File: Open File...``. This will open the same file picker UI."
-msgstr ""
+msgstr "コマンドは、ユーザが実行できるアクションです。 各コマンドを実行することで、VSコード内でできることはほぼすべて達成できます。 親指のルールは、あなたがクリックできるすべてのものがコマンドを介してアクセスすることができることです。 たとえば、`File > Open File...` をクリックするのではなく、`File: Open File...` コマンドを実行することで、まったく同じアクションを実行できます。 同じファイルピッカーUIを開きます."
 
 #: ../../source/designer/vscode-basics.rst:37
 msgid "VS Code provides many built-in commands, and extensions such as the Axon Ivy Designer can contribute additional custom commands. Commands are commonly invoked through the **Command Palette**."
-msgstr ""
+msgstr "VSコードは、Axon Ivy Designer などの多くの組み込みコマンドと拡張機能により、追加のカスタムコマンドが作成できます。 コマンドは、一般的に**Command Palette**を通して呼び出されます."
 
 #: ../../source/designer/vscode-basics.rst:40
 msgid "You can open the Command Palette by pressing ``Ctrl+Shift+P`` or by clicking the top search bar and typing ``>``."
-msgstr ""
+msgstr "コマンドパレットを「Ctrl+Shift+P」を押すか、トップ検索バーをクリックし、``>` を入力することで開くことができます."
 
 #: ../../source/designer/vscode-basics.rst:43
 msgid "In the Command Palette, you can enter a search string to find matching commands. To see Axon Ivy-related commands, for example, type ``Axon Ivy:`` to display commands contributed by the Designer extension."
@@ -2303,7 +2303,7 @@ msgstr "通知とステータスバー"
 
 #: ../../source/designer/vscode-basics.rst:58
 msgid "The VS Code UI communicates progress and errors through two elements: The notifications list in the bottom-right and the status bar in the bottom-left."
-msgstr ""
+msgstr "VS コード UI は、2 つの要素を通して進捗とエラーを伝えます。 右下と左下にあるステータスバーの通知リスト."
 
 #: ../../source/designer/vscode-basics.rst:61
 msgid "When working in VS Code executing commands, it is helpful to always keep an eye on both UI elements, as they help you keep informed about the status of the extension and its operations."
@@ -2315,11 +2315,11 @@ msgstr "**通知**"
 
 #: ../../source/designer/vscode-basics.rst:65
 msgid "`VS Code Documentation: Notifications <https://code.visualstudio.com/api/ux-guidelines/notifications>`_"
-msgstr ""
+msgstr "`VSコードドキュメント:通知 <https://code.visualstudio.com/api/ux-guidelines/notifications>`"
 
 #: ../../source/designer/vscode-basics.rst:67
 msgid "The notifications are located at the bottom-right of the screen, indicated by the bell icon. This is the primary UI element that helps you understand if a command was successful or if there was an error."
-msgstr ""
+msgstr "通知は画面の右下にあり、ベルアイコンで示されています。 これは、コマンドが成功しているか、エラーがあった場合に理解するのに役立ちます主要なUI要素です."
 
 #: ../../source/designer/vscode-basics.rst:70
 msgid "Apart from error and success messages, the notification often offers additional actions like jumping to a log to see more details."
@@ -2368,11 +2368,11 @@ msgstr "VS コード設定は、レイヤー化されたシステム: ユーザ�
 
 #: ../../source/designer/vscode-basics.rst:108
 msgid "Unless you clean them up regularly, using the User settings could potentially lead to a messy configuration with unintended consequences. It is **safer to stick to Workspace settings only**. The downside is that you will have to replicate some settings when starting a fresh workspace."
-msgstr ""
+msgstr "定期的に掃除しない限り、ユーザー設定を使用して、意図しない結果で混乱の構成につながる可能性があります。 **ワークスペースの設定だけに固執する**です。 欠点は、新しいワークスペースを開始するときにいくつかの設定を複製しなければならないことです."
 
 #: ../../source/designer/vscode-basics.rst:110
 msgid "You can open the Settings UI by pressing ``Ctrl+,`` or by opening the Command Palette (``Ctrl+Shift+P``) and executing the command ``Preferences: Open Settings (UI)``. This will open the User settings by default, as visible in the :code:`User` tab."
-msgstr ""
+msgstr "コマンドパレット (`Ctrl+Shift+P`) を押し、コマンド ``Preferences: Open Settings (UI)` を実行することで、設定 UI を開くことができます。 :code:`User`タブで表示されるように、デフォルトでユーザー設定を開きます."
 
 #: ../../source/designer/vscode-basics.rst:112
 msgid "You can switch to the Workspace settings by clicking the :code:`Workspace` tab or directly by executing the command :code:`Preferences: Open Workspace Settings (UI)`"
@@ -7154,7 +7154,7 @@ msgstr "アプリケーションのシミュレーション"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:14
 msgid "**Released** - The currently released version."
-msgstr ""
+msgstr "**Released** - 現在リリースされたバージョン."
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:15
 msgid "**Deprecated** - Any deprecated versions."
@@ -7182,7 +7182,7 @@ msgstr "Axon Ivy ユーザーには以下の出力フォーマットが有用で
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:34
 msgid ":guilabel:`Activate` activates the version."
-msgstr ""
+msgstr ":guilabel:`Activate`がバージョンをアクティブにします."
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:35
 msgid ":guilabel:`Deactivate` deactivates the version."
@@ -7206,7 +7206,7 @@ msgstr ""
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:40
 msgid ":guilabel:`Delete` deletes the version and all its projects."
-msgstr ""
+msgstr ":guilabel:`Delete` バージョンとすべてのプロジェクトを削除します."
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:42
 msgid "To create a new version, use the dedicated action on this page."
@@ -7228,7 +7228,7 @@ msgstr "アプリケーションの詳細"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:58
 msgid "The **Application Version Detail** page shows all information about a specific application version, including basic information, states, and a list of all projects belonging to this version."
-msgstr ""
+msgstr "**アプリケーション・バージョン・ディテール**ページでは、本バージョンに属するすべてのプロジェクトに関する基本情報、状態、およびリストを含む特定のアプリケーション・バージョンに関するすべての情報を表示します."
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:74
 msgid "Project Detail"
@@ -8890,7 +8890,7 @@ msgstr ""
 
 #: ../../source/getting-productive/application-lifecycle/index.rst:108
 msgid "**ARCHIVED**: The application version is no longer active. No new processes can be started, and open cases can no longer be completed in this version."
-msgstr ""
+msgstr "**ARCHIVED**: アプリケーションバージョンは動作しません。 このバージョンでは、新しいプロセスが始まらず、オープンケースは完了できません."
 
 #: ../../source/getting-productive/application-lifecycle/index.rst:113
 msgid "Release State Transitions"
@@ -8990,7 +8990,7 @@ msgstr "Maven で Axon Ivy プロジェクトをビルドするには、シス�
 
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:40
 msgid "The :ref:`designer-guide-vscode` has Maven capabilities built-in, if you have the `Maven for Java <https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-maven>`__ extension installed (what should be the case if you have our extension installed)."
-msgstr ""
+msgstr ":ref:`designer-guide-vscode` には Maven の機能が組み込まれています。Java <https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-maven>`    拡張子がインストールされている場合は (拡張子がインストールされている場合はどうすればよいですか)."
 
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:44
 msgid "Open the :ref:`designer-views-maven-view`"
@@ -13961,7 +13961,7 @@ msgstr ""
 
 #: ../../source/getting-productive/workflow/documents.rst:40
 msgid "``withContentFrom`` accepts different types like simple text or other documents."
-msgstr ""
+msgstr "``withContentFrom` は、単純なテキストや他の文書のような異なるタイプを受け入れます."
 
 #: ../../source/getting-productive/workflow/documents.rst:44
 msgid "Reading documents"
@@ -13973,7 +13973,7 @@ msgstr "コンテキスト内のすべての文書をパスまたはリストす
 
 #: ../../source/getting-productive/workflow/documents.rst:62
 msgid "Moving and deleting documents"
-msgstr ""
+msgstr "文書の移動と削除"
 
 #: ../../source/getting-productive/workflow/documents.rst:64
 msgid "Move a document to a new path or delete it when it is no longer needed."
@@ -14676,11 +14676,11 @@ msgstr "**Designer**"
 
 #: ../../source/introduction/getting-started.rst:9
 msgid "The Axon Ivy Designer is the development environment where you can model, design, and implement your business processes and applications. It provides tools for creating process diagrams, forms, and business logic, and allows you to test and debug your applications locally before deploying them to the Axon Ivy Engine."
-msgstr ""
+msgstr "Axon Ivy Designerは、ビジネスプロセスやアプリケーションをモデル化、設計、実装できる開発環境です。 プロセス図、フォーム、およびビジネスロジックを作成するためのツールを提供し、Axon Ivy Engineにそれらをデプロイする前に、ローカルでアプリケーションをテストおよびデバッグすることができます."
 
 #: ../../source/introduction/getting-started.rst:14
 msgid "To install a designer, follow the instructions in the :ref:`designer installation guide <designer-installation>`."
-msgstr ""
+msgstr "デザイナーをインストールするには、 :ref:` デザイナーインストールガイド <designer-installation>` の指示に従ってください."
 
 #: ../../source/introduction/getting-started.rst:16
 msgid "**Engine**"
@@ -17063,7 +17063,7 @@ msgstr ":menuselection:`Axon Ivy:新しいオフラインダイアログ(JSF)`"
 
 #: ../../source/reference/dialog/xhtml-editor.rst:17
 msgid "The other option is to create a Faces Dialog via the context menu in the Explorer. You can create a Faces Dialog from the menu item :guilabel:`Axon Ivy New...`"
-msgstr ""
+msgstr "他のオプションは、エクスプローラのコンテキストメニューからFaces Dialogを作成することです。 メニュー項目:guilabel:`Axon Ivy New...`から顔ダイアログを作成できます"
 
 #: ../../source/reference/dialog/xhtml-editor.rst:20
 msgid "In the creation dialog you have to specify the following options:"
@@ -18654,7 +18654,7 @@ msgstr "ダークモード：ダークテーマとライトテーマを切り替
 
 #: ../../source/reference/process/process-editor/index.rst:130
 msgid "Grid: Toggle the grid mode."
-msgstr ""
+msgstr "グリッド:グリッドモードを切り替えます."
 
 #: ../../source/reference/process/process-editor/index.rst:131
 msgid "Custom Icon: Toggle between custom and default icons."
@@ -20533,11 +20533,11 @@ msgstr "プログラムがウィジェットを含むエディターを実装す
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:103
 msgid "The context also provides :code:`script()` as entry point to evaluate dynamic expressions configured on Script or Text widgets."
-msgstr ""
+msgstr "コンテキストは、:code:`script()`もスクリプトやテキストウィジェットで構成された動的表現を評価するためのエントリポイントとして提供します."
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:106
 msgid "If you change the configuration format at some point in time, you can migrate existing element configurations by implementing the :code:`ch.ivyteam.ivy.process.program.migrate.ProgramConfigMigrator` interface."
-msgstr ""
+msgstr "設定形式をいくつかの点で変更する場合は、:code:`ch.ivyteam.ivy.process.program.migrate.ProgramConfigMigrator`インターフェイスを実行することで、既存の要素構成を移行できます."
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:112
 msgid "Icon extension"
@@ -20609,7 +20609,7 @@ msgstr ":code:`IProcessStartEventBeanRuntime` を取得し、後で使用する�
 #: ../../source/reference/process/process-elements/program-start.rst:85
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:96
 msgid "define the polling interval to check for new runs"
-msgstr ""
+msgstr "ポーリング間隔を定義して、新しい実行をチェックする"
 
 #: ../../source/reference/process/process-elements/program-start.rst:86
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:97
@@ -20619,7 +20619,7 @@ msgstr ""
 #: ../../source/reference/process/process-elements/program-start.rst:88
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:99
 msgid "Implement the :code:`poll()` method:"
-msgstr ""
+msgstr ":code:`poll()`メソッドを実行します"
 
 #: ../../source/reference/process/process-elements/program-start.rst:90
 msgid "check for new runs and call the method :code:`fireProcessStartEventRequest()` of :code:`IProcessStartEventBeanRuntime` to start a new process instance"
@@ -20811,7 +20811,7 @@ msgstr "http://www.jsonschema2pojo.org/ などの Java オブジェクトソー�
 
 #: ../../source/reference/process/process-elements/rest-client-activity.rst:207
 msgid "**Map to JSON Node**:"
-msgstr ""
+msgstr "**JSON Nodeへのマップ**:"
 
 #: ../../source/reference/process/process-elements/rest-client-activity.rst:208
 msgid "Read the :ref:`result body <process-element-rest-client-activity-output-data-tab>` as :code:`tools.jackson.databind.JsonNode` object. Navigate through the object tree and read its field values manually. This option should be used if you don't want to reflect the whole object structure and only need parts from the object tree."
@@ -21726,7 +21726,7 @@ msgstr "このタブで定義されるタスクのポストコンストラクト
 
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:87
 msgid "The Program Intermediate Event consumes a Java class that implements the :code:`ch.ivyteam.ivy.process.intermediateevent.IProcessIntermediateEventBean` interface."
-msgstr ""
+msgstr "プログラムの中間イベントは、:code:`ch.ivyteam.ivy.process.intermediateevent.IProcessIntermediateEventBean`インターフェイスを実装するJavaクラスを消費します."
 
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:91
 msgid "The common way to implement a Program Intermediate Event is:"
@@ -22108,7 +22108,7 @@ msgstr "依存関係の追加"
 
 #: ../../source/reference/project/index.rst:21
 msgid "Add dependencies to the ``<dependencies>`` section of the POM. Every dependency is identified by its Maven coordinates: ``groupId``, ``artifactId`` and ``version``. The version can be omitted when it is provided by the project's parent POM or dependency management."
-msgstr ""
+msgstr "POM の ``<dependencies>` セクションに dependencies を追加します。 Maven座標の依存関係は、 ```group 「アーティファクト」 Id` と ``version` です。 プロジェクトの親 POM や dependency Management によって提供されると、バージョンを省略できます."
 
 #: ../../source/reference/project/index.rst:26
 msgid "For example, the following dependency references another Axon Ivy project. It can be in the same workspace or in a Maven repository:"
@@ -22124,7 +22124,7 @@ msgstr ""
 
 #: ../../source/reference/project/index.rst:50
 msgid "Maven libraries"
-msgstr ""
+msgstr "Mavenライブラリ"
 
 #: ../../source/reference/project/index.rst:52
 msgid "Libraries published to a Maven repository use the same coordinates. JAR dependencies normally use Maven's default type, so no ``<type>`` is needed:"
@@ -22268,7 +22268,7 @@ msgstr "説明"
 
 #: ../../source/reference/validation/codes/ivy.database.duplicate-key.rst:14
 msgid "Database connection keys identify individual connection configurations. This error appears when two or more connections in the same project use the same key, so the key cannot identify a single connection."
-msgstr ""
+msgstr "データベース接続キーは、個々の接続構成を識別します。 このエラーは、同じプロジェクトで2つ以上の接続が同じキーを使うと表示されます。そのため、キーは単一の接続を識別できません."
 
 #: ../../source/reference/validation/codes/ivy.database.duplicate-key.rst:16
 #: ../../source/reference/validation/codes/ivy.database.key-not-sanitized.rst:16
@@ -22431,7 +22431,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.dataclass.annotation-missing-at.rst:8
 #, python-brace-format
 msgid "**Message:** ${fieldPrefix}The annotation '${annotation}' does not start with '@'"
-msgstr ""
+msgstr "**メッセージ:** ${fieldPrefix}注釈 '${annotation}' は '@' で起動しません"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.annotation-not-allowed.rst:6
 msgid "ivy.dataclass.annotation-not-allowed"
@@ -22466,15 +22466,15 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.dataclass.annotation-type-invalid.rst:8
 #, python-brace-format
 msgid "**Message:** ${fieldPrefix}The type '${type}' cannot be used as an annotation"
-msgstr ""
+msgstr "**メッセージ:** ${fieldPrefix}タイプ '${type}' はアノテーションとして使用できません"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.annotation-type-invalid.rst:14
 msgid "The type name resolves to a Java type, but that type is not an annotation type. Only types declared as annotations with ``@interface`` can be used after ``@``; an ordinary class such as ``java.lang.String`` cannot be used as an annotation."
-msgstr ""
+msgstr "型名は Java 型に解決しますが、型はアノテーション型ではありません。 ``@interface` で annotations として宣言されたタイプのみを ``@`` 以降に使用できます。``java.lang のような通常のクラスです。 String` はアノテーションとして使用できません."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.annotation-type-invalid.rst:18
 msgid "Replace the type with a real annotation, for example ``@java.lang.Deprecated``, or define a custom annotation using ``@interface`` and make it available to the project. Use its fully qualified name in the :ref:`Data Class Editor <data-class-editor>`."
-msgstr ""
+msgstr "型を実際のアノテーションで置き換えます。例えば ``@java.lang. ``@interface` を使用してカスタムアノテーションを定義し、プロジェクトに利用できるようにします。 :ref:`Data Class Editor <data-class-editor>` で完全に修飾された名前を使用します."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.association-mandatory.rst:6
 msgid "ivy.dataclass.association-mandatory"
@@ -22483,15 +22483,15 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.dataclass.association-mandatory.rst:8
 #, python-brace-format
 msgid "**Message:** A cardinality is mandatory for the Attribute '${field}' of the type '${type}'"
-msgstr ""
+msgstr "**メッセージ:** 型 '${type}' の属性 '${field}' には、心不全が必須である"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.association-mandatory.rst:14
 msgid "An Attribute whose type is another Entity Class, or a collection of Entity Classes, must define an association cardinality. The cardinality describes how the entities relate."
-msgstr ""
+msgstr "別のエンティティ・クラス、またはエンティティ・クラスのコレクションであるアトリビュートは、協会のカードナリティを定義しなければなりません。 死亡率は、組織がどのように関連しているかを説明します."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.association-mandatory.rst:18
 msgid "Select the appropriate cardinality for the Attribute in the :ref:`Entity Class Editor <persistence-entity-class-editor>`. See the editor documentation for the supported One-to-One, Many-to-One, and One-to-Many relationships."
-msgstr ""
+msgstr ":ref:`Entity Class Editor <persistence-entity-class-editor>` の Attribute の適切なカード実性を選択します。 サポートされているワン・ツー・ワン、マルチ・ツー・ワン、ワン・ツー・マン・リレーションのエディタ・ドキュメントを参照してください."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.association-not-supported.rst:6
 msgid "ivy.dataclass.association-not-supported"
@@ -22508,33 +22508,33 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.association-not-supported.rst:18
 msgid "Change the Attribute type or choose a cardinality that matches it in the :ref:`Entity Class Editor <persistence-entity-class-editor>`."
-msgstr ""
+msgstr ":ref:`Entity Class Editor <persistence-entity-class-editor>` にマッチする属性タイプを変更するか、カードの形式を選択します."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-length-invalid.rst:6
 msgid "ivy.dataclass.db-field-length-invalid"
-msgstr ""
+msgstr "ivy.dataclass.db-field-length-無効"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-length-invalid.rst:8
 #, python-brace-format
 msgid "**Message:** The database field length '${fieldLength}' of the Attribute '${field}' is invalid. It must be a number from 1 to 2147483647."
-msgstr ""
+msgstr "**メッセージ:** Attribute '${field}' のデータベースフィールド長 '${fieldLength}' は無効です。 1から2147483647までの数字でなければなりません."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-length-invalid.rst:14
 msgid "The database field length is only valid for types that support a length setting, such as ``String``. The configured length must be a positive whole number."
-msgstr ""
+msgstr "データベースフィールドの長さは、`String``` などの長さ設定をサポートするタイプのみ有効です。 構成された長さは正の総数でなければなりません."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-length-invalid.rst:18
 msgid "Enter a positive integer for the field length. If the Attribute type does not use a length, clear the setting. See the :ref:`Entity Class Editor <persistence-entity-class-editor>`."
-msgstr ""
+msgstr "フィールドの長さの正の整数を入力します。 Attribute 型が長さを使用しない場合、設定をクリアします。 :ref:`Entity Class Editor <persistence-entity-class-editor>` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-name-duplicated.rst:6
 msgid "ivy.dataclass.db-field-name-duplicated"
-msgstr ""
+msgstr "ivy.dataclass.db-field-name-duplicated"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-name-duplicated.rst:8
 #, python-brace-format
 msgid "**Message:** The database field name '${dbField}' on Attribute '${field}' conflicts with '${otherDbField}' on Attribute '${otherField}'"
-msgstr ""
+msgstr "**メッセージ:** Attribute '${field}' のデータベースフィールド名 '${otherDbField}' と Attribute '${otherField}' の競合"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-name-duplicated.rst:14
 msgid "Two Attributes in the same Entity Class use the same database field name. Database columns must have unique names; names that differ only by letter case are also treated as duplicates."
@@ -22542,16 +22542,16 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-name-duplicated.rst:18
 msgid "Give each persistent Attribute a unique database field name in the :ref:`Entity Class Editor <persistence-entity-class-editor>`."
-msgstr ""
+msgstr ":ref:`Entity Class Editor <persistence-entity-class-editor>` にある一意のデータベースフィールド名をそれぞれアトリビュートします."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-name-invalid.rst:6
 msgid "ivy.dataclass.db-field-name-invalid"
-msgstr ""
+msgstr "ivy.dataclass.dbフィールド名無効"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-name-invalid.rst:8
 #, python-brace-format
 msgid "**Message:** The database field name '${dbField}' of the Attribute '${field}' is invalid"
-msgstr ""
+msgstr "**メッセージ:** Attribute '${field}' のデータベースフィールド名は無効です"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-name-invalid.rst:14
 msgid "Database field names are used as database column names. The Entity Class Editor allows uppercase letters ``A-Z``, digits ``0-9``, and underscores to avoid names that require database-specific quoting."
@@ -22559,11 +22559,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-name-invalid.rst:18
 msgid "Rename the database field using only uppercase letters, digits, and underscores. See the :ref:`Entity Class Editor <persistence-entity-class-editor>`."
-msgstr ""
+msgstr "上部文字、数字、アンダースコアのみでデータベースフィールドの名前を変更します。 :ref:`Entity Class Editor <persistence-entity-class-editor>` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-precision-scale-invalid.rst:6
 msgid "ivy.dataclass.db-field-precision-scale-invalid"
-msgstr ""
+msgstr "ivy.dataclass.db-field 精密スケール無効"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.db-field-precision-scale-invalid.rst:8
 #, python-brace-format
@@ -22584,11 +22584,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.entity-collection-list-unsupported.rst:8
 msgid "**Message:** An Entity Class must not have more than one Attribute which represents a Collection (e.g. 'List'). You can replace the types of the affected Attributes with 'Set'."
-msgstr ""
+msgstr "**メッセージ:**エンティティティクラスは、コレクションを表すアトリビュートを1つ以上持っていない(例えば「リスト」)。 影響を受ける属性の型を 'Set' に置き換えることができます."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.entity-collection-list-unsupported.rst:14
 msgid "An Entity Class cannot combine a ``List`` Attribute with another collection Attribute. A single ``List`` can be used, and multiple collection Attributes are supported when they all use ``Set``."
-msgstr ""
+msgstr "Entity クラスは、`List`` の属性を別のコレクション属性と組み合わせることはできません。 単一の ``List` を使うことができ、`Set` を使うと複数のコレクション属性がサポートされます."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.entity-collection-list-unsupported.rst:18
 msgid "If the Entity Class has multiple collection Attributes, change them to ``Set`` or remove the extra collection Attributes."
@@ -22600,7 +22600,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.entity-id-missing.rst:8
 msgid "**Message:** An Entity Class must have exactly one Attribute with the database field property 'ID'"
-msgstr ""
+msgstr "**メッセージ:** Entity クラスは、データベースフィールドプロパティ 'ID' で正確に 1 つの属性を持つ必要があります"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.entity-id-missing.rst:14
 msgid "Every Entity Class must have a persistent Attribute marked with the ``ID`` property. This Attribute is used as the entity's primary key in the database."
@@ -22621,11 +22621,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.field-name-duplicated.rst:14
 msgid "Data Class Attribute names must be unique, ignoring letter case. For example, ``customer`` and ``Customer`` are considered duplicates."
-msgstr ""
+msgstr "データクラスの属性名は、文字ケースを無視する、ユニークでなければなりません。 たとえば ``customer` と ``Customer` は重複と見なされます."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.field-name-duplicated.rst:18
 msgid "Rename one of the Attributes so its name differs from all other Attribute names, including differences in capitalization."
-msgstr ""
+msgstr "Attributes の 1 つの名前を変更すると、その名前は、資本化の差を含む、他の Attribute のすべての名前と異なる."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.field-name-invalid.rst:6
 msgid "ivy.dataclass.field-name-invalid"
@@ -22634,20 +22634,20 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.dataclass.field-name-invalid.rst:8
 #, python-brace-format
 msgid "**Message:** The name '${field}' contains an invalid character: ${reason}"
-msgstr ""
+msgstr "**メッセージ:** 名前 '${field}' に無効な文字が含まれて: ${reason}"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.field-name-prefix.rst:6
 msgid "ivy.dataclass.field-name-prefix"
-msgstr ""
+msgstr "フィールド名プレフィックス"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.field-name-prefix.rst:8
 #, python-brace-format
 msgid "**Message:** The name '${field}' does not follow the Data Class Attribute naming convention"
-msgstr ""
+msgstr "**メッセージ:** '${field}' という名前は、データクラスの属性ネーミング条約に従わない"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.field-name-prefix.rst:14
 msgid "Data Class Attribute names follow a naming convention: they start with a lowercase letter or underscore, and the second character must not be uppercase. A name consisting of only an underscore is not accepted."
-msgstr ""
+msgstr "データクラス属性名は命名規則に従います。小文字またはアンダースコアで始まり、2番目の文字は大文字ではありません。 アンダースコアのみの名称は受け付けておりません."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.field-name-prefix.rst:18
 msgid "Rename the Attribute to follow the convention, for example use ``firstName`` instead of ``FirstName`` or ``aName``."
@@ -22660,15 +22660,15 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.dataclass.id-multiple-times.rst:8
 #, python-brace-format
 msgid "**Message:** Attributes '${field}' and '${otherField}' in Entity Class '${className}' are both marked as 'ID'"
-msgstr ""
+msgstr "**メッセージ:** Entity Class '${className}' と '${otherField} の属性 '${className}' は両方とも 'ID' とマークされます"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.id-multiple-times.rst:14
 msgid "An Entity Class must have exactly one primary key, represented by an Attribute marked with the ``ID`` property."
-msgstr ""
+msgstr "Entity クラスは、 ``ID`` プロパティでマークされた Attribute によって表される、正確に 1 つの主キーを持つ必要があります."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.id-multiple-times.rst:18
 msgid "Keep the ``ID`` property on one persistent Attribute and remove it from the other Attributes. See the :ref:`Entity Class Editor <persistence-entity-class-editor>`."
-msgstr ""
+msgstr "1つの永続的属性に ``ID` プロパティを保持し、他の属性から削除します。 :ref:`Entity Class Editor <persistence-entity-class-editor>` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-duplicated.rst:6
 msgid "ivy.dataclass.mapped-by-duplicated"
@@ -22677,15 +22677,15 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-duplicated.rst:8
 #, python-brace-format
 msgid "**Message:** Attributes '${field}' and '${otherField}' both refer to the 'Mapped by' target '${mappedBy}'"
-msgstr ""
+msgstr "**Message:** Attributes '${field}' と '${otherField}' の両方が 'Mapped by' ターゲット '${mappedBy}' を参照"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-duplicated.rst:14
 msgid "The same Attribute in the referenced Entity Class is used by more than one ``Mapped by`` definition. A relationship field can be the inverse target of only one association from the current Entity Class."
-msgstr ""
+msgstr "参照されたEntityクラスと同じAttributeは、`````` 定義によってマッピングされた1つ以上で使用されます。 関係フィールドは、現在のエンティティティクラスから1つの関連付けのみの逆の対象となります."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-duplicated.rst:18
 msgid "Review the related Entity Class Attributes and assign each ``Mapped by`` definition to the correct owning relationship. Ensure the same referenced Attribute is not used more than once."
-msgstr ""
+msgstr "関連するEntity Class Attributesを見直し、各``Mapped by````の定義を正しい所有権に割り当てます。 参照されている Attribute が何度も使用されていないことを確認してください."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-invalid.rst:6
 msgid "ivy.dataclass.mapped-by-invalid"
@@ -22694,15 +22694,15 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-invalid.rst:8
 #, python-brace-format
 msgid "**Message:** The 'Mapped by' definition of Attribute '${field}' in Entity Class '${className}' is invalid: ${detail}"
-msgstr ""
+msgstr "**メッセージ:** Entity Class '${className}' の Attribute '${field}' の定義は無効です: ${detail}"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-invalid.rst:14
 msgid "The ``Mapped by`` value must name an Attribute in the referenced Entity Class. That Attribute must point back to the current Entity Class and use the inverse cardinality required by the association."
-msgstr ""
+msgstr "```` によってマッピングされた値は、参照されたエンティティティクラスで Attribute を名前付ける必要があります。 その属性は、現在のエンティティティクラスに戻り、協会が要求する不利な心機能を使用する必要があります."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-invalid.rst:18
 msgid "Check the validation details to see why the referenced Attribute is invalid. Correct its name, type, or cardinality, or select the correct owning Attribute in the :ref:`Entity Class Editor <persistence-entity-class-editor>`."
-msgstr ""
+msgstr "参照されているAttributeが無効である理由は、検証の詳細を確認してください。 名前、種類、または心身を補正するか、 :ref:`Entity Class Editor <persistence-entity-class-editor>` で Attribute を正しいものにするかを選択します."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-mandatory.rst:6
 msgid "ivy.dataclass.mapped-by-mandatory"
@@ -22715,15 +22715,15 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-mandatory.rst:14
 msgid "A One-to-Many association is the inverse side of a Many-to-One relationship and must point to the Attribute that owns the relationship in the referenced Entity Class."
-msgstr ""
+msgstr "One-to-Manyの協会は、多くの対1の関係の反対側であり、参照されたエンティティ・クラスにおける関係を所有しているアトリビュートを指す必要があります."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-mandatory.rst:18
 msgid "Set ``Mapped by`` to the name of the corresponding Many-to-One Attribute in the referenced Entity Class. See the :ref:`Entity Class Editor <persistence-entity-class-editor>`."
-msgstr ""
+msgstr "参照されたEntityクラスで、対応する多くのto-One Attributeの名前に`Mapped` を設定します。 :ref:`Entity Class Editor <persistence-entity-class-editor>` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-not-supported.rst:6
 msgid "ivy.dataclass.mapped-by-not-supported"
-msgstr ""
+msgstr "ivy.dataclass.mapped-by-not-サポート"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-not-supported.rst:8
 #: ../../source/reference/validation/codes/ivy.process.duplicate-display-name.rst:8
@@ -22741,11 +22741,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-not-supported.rst:14
 msgid "``Mapped by`` is only valid on the inverse side of a supported bidirectional association. It is not supported when no cardinality is selected or for a Many-to-One association."
-msgstr ""
+msgstr "````` によってマッピングされるのは、サポートされている二方向性の関連付けの反対側にのみ有効です。 受精が選択されていない場合や、多対一の協会の場合にはサポートされません."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.mapped-by-not-supported.rst:18
 msgid "Remove the ``Mapped by`` value, or configure a supported inverse association and point it to the owning Attribute in the referenced Entity Class."
-msgstr ""
+msgstr "``Mapped を ``` 値から削除するか、サポートされた inverse 関連付けを設定し、参照された Entity クラスで Attribute を独自に指す."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.modifier-not-supported.rst:6
 msgid "ivy.dataclass.modifier-not-supported"
@@ -22754,28 +22754,28 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.dataclass.modifier-not-supported.rst:8
 #, python-brace-format
 msgid "**Message:** The ${propertyLabel} '${properties}' ${verb} not supported for the type '${type}' or in combination with other properties on the Attribute '${field}'"
-msgstr ""
+msgstr "**メッセージ:** ${propertyLabel} '${properties}' ${verb} は、タイプ '${type}' でサポートされていない、または Attribute '${field}'の他のプロパティと組み合わせて、"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.modifier-not-supported.rst:14
 msgid "Entity Class Attribute properties depend on the Attribute type and on which other properties are selected. For example, ``ID`` requires a ``String``, ``Integer``, or ``Long`` type; ``Version`` requires ``Short``, ``Integer``, ``Long``, or ``java.sql.Timestamp``. ``ID`` and ``Version`` cannot be combined, and ``Generated`` requires a supported ``ID`` property."
-msgstr ""
+msgstr "Entity Class Attribute プロパティは Attribute のタイプに依存し、その他のプロパティが選択されます。 たとえば ``ID` は ``String``、````Integer`````、または``Long` の型を必要とします。`Version` は ``Short`、`Integer`、```Long``、````java.sql が必要です。 タイムスタンプ`。 ``ID` と ``Version` は結合できません。``Generated```` は、``ID`````` プロパティをサポートしている必要があります."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.modifier-not-supported.rst:18
 msgid "Remove the unsupported property or combination, or change the Attribute type to one supported by that property. See the :ref:`Entity Class Editor <persistence-entity-class-editor>` for the available properties."
-msgstr ""
+msgstr "サポートされていないプロパティやコンビネーションを削除したり、そのプロパティでサポートされている Attribute タイプを 1 つに変更します。 利用可能なプロパティの :ref:`Entity Class Editor <persistence-entity-class-editor>` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.namespace-invalid.rst:6
 msgid "ivy.dataclass.namespace-invalid"
-msgstr ""
+msgstr "ivy.dataclass.namespace 無効"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.namespace-invalid.rst:8
 #, python-brace-format
 msgid "**Message:** The namespace '${namespace}' does not match the directory of the Data Class"
-msgstr ""
+msgstr "**メッセージ:** 名前空間 '${namespace}' は、データクラスのディレクトリに一致しません"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.namespace-invalid.rst:14
 msgid "A Data Class namespace must match the directory structure in which the Data Class is stored. The namespace determines the Data Class's package and must stay in sync with its location in the project."
-msgstr ""
+msgstr "データクラスの名前空間は、データクラスが保存されているディレクトリ構造と一致しなければなりません。 名前空間は、データクラスのパッケージを決定し、プロジェクトの場所と同期して滞在しなければなりません."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.namespace-invalid.rst:18
 msgid "Update the namespace or move the Data Class so that its namespace matches its directory. You can edit the namespace in the :ref:`Data Class Editor <data-class-editor>`."
@@ -22783,7 +22783,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persist-not-supported.rst:6
 msgid "ivy.dataclass.persist-not-supported"
-msgstr ""
+msgstr "ivy.dataclass.persist-not-サポート"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persist-not-supported.rst:8
 #, python-brace-format
@@ -22792,20 +22792,20 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persist-not-supported.rst:14
 msgid "Entity Class persistence supports specific basic Java and Axon Ivy types, other Entity Classes, and collections of Entity Classes. Other types cannot be stored as persistent Entity Class Attributes."
-msgstr ""
+msgstr "Entity Class の永続性は、特定の基本 Java と Axon Ivy タイプ、その他のEntity クラス、Entity Classes のコレクションをサポートしています。 永続性エンティティクラス属性として保存することはできません."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persist-not-supported.rst:18
 msgid "Use a supported type, or model the value as an Entity Class and configure the appropriate association. See the :ref:`Entity Class Editor <persistence-entity-class-editor>` for persistence properties and associations."
-msgstr ""
+msgstr "サポートされているタイプを使用して、またはエンティティティクラスとして値をモデル化し、適切な関連付けを設定します。 持続的なプロパティと関連付けの :ref:`Entity Class Editor <persistence-entity-class-editor>` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-blacklisted.rst:6
 msgid "ivy.dataclass.persistent-type-blacklisted"
-msgstr ""
+msgstr "ivy.dataclass.persistent型ブラックリスト"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-blacklisted.rst:8
 #, python-brace-format
 msgid "**Message:** The type '${type}' of the Attribute '${field}' is unsuitable for persistence"
-msgstr ""
+msgstr "**メッセージ:** Attribute '${field}' の型 '${type}' は永続性のために不適しています"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-blacklisted.rst:14
 msgid "The type matches one of these blacklisted package prefixes:"
@@ -22817,11 +22817,11 @@ msgstr "``javafx``"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-blacklisted.rst:17
 msgid "``ch.ivyteam``"
-msgstr ""
+msgstr "「ch.ivy」チーム"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-blacklisted.rst:18
 msgid "``org.apache.commons``"
-msgstr ""
+msgstr "'org.apache.commons`` の"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-blacklisted.rst:20
 msgid "Types in these packages are considered unsuitable for persistence because their internal representation is not intended as a stable persistence contract. Changes in Axon Ivy or the library may cause previously stored data to fail to deserialize or be restored incorrectly."
@@ -22829,7 +22829,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-blacklisted.rst:22
 msgid "The persistence whitelist takes precedence, so some types under these prefixes may still be accepted. For example, types in ``ch.ivyteam.ivy.scripting.objects``, types annotated with :public-api:`@IvyPersistable </ch/ivyteam/ivy/scripting/objects/persistable/IvyPersistable.html>`, and subclasses of :public-api:`CompositeObject </ch/ivyteam/ivy/scripting/objects/CompositeObject.html>` are accepted when all types used by the Attribute are whitelisted. See :ref:`validation-code-ivy.dataclass.persistent-type-not-whitelisted` for details."
-msgstr ""
+msgstr "永続ホワイトリストは優先されますので、これらのプレフィックスの下にいくつかのタイプはまだ受け入れられます。 たとえば、``ch.ivyteam.ivy.scripting.objects` の型は、:public-api:`@IvyPersistable </ch/ivyteam/ivy/scripting/objects/persistable/IvyPersistable.html>`、および :public-api:`CompositeObject </ch/ivyteam/ivy/scripting/objects/CompositeObject.html>` のサブクラスは、Attribute がホワイトリストされているすべてのタイプで受け入れられます。 詳細は:ref:`validation-code-ivy.dataclass.persistent-type-not-whitelisted`をご覧ください."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-blacklisted.rst:26
 msgid "Prefer a suitable type from the persistence whitelist."
@@ -22859,12 +22859,12 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-not-whitelisted.rst:6
 msgid "ivy.dataclass.persistent-type-not-whitelisted"
-msgstr ""
+msgstr "ivy.dataclass.persistent型非ホワイトリスト"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-not-whitelisted.rst:8
 #, python-brace-format
 msgid "**Message:** The stability of the type '${type}' of the Attribute '${field}' for persistence is not guaranteed"
-msgstr ""
+msgstr "**メッセージ:** 永続性に対する属性 '${type}' の型の安定性は保証されません"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-not-whitelisted.rst:14
 msgid "The type is not on Axon Ivy's persistence whitelist. The whitelist includes types from packages whose names start with these prefixes:"
@@ -22888,7 +22888,7 @@ msgstr "``ch.ivyteam.ivy.scripting.objects``"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-not-whitelisted.rst:21
 msgid "The whitelist also includes :public-api:`CompositeObject </ch/ivyteam/ivy/scripting/objects/CompositeObject.html>` and Java types annotated with :public-api:`@IvyPersistable </ch/ivyteam/ivy/scripting/objects/persistable/IvyPersistable.html>`."
-msgstr ""
+msgstr "ホワイトリストには、 :public-api:`CompositeObject </ch/ivyteam/ivy/scripting/objects/CompositeObject.html>` と :public-api:`@IvyPersistable </ch/ivyteam/ivy/scripting/objects/persistable/IvyPersistable.html>` で注釈付けされた Java 型も含まれます."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-not-whitelisted.rst:23
 msgid "Types outside the whitelist are not necessarily unsafe, but Axon Ivy cannot guarantee that their persisted representation remains compatible across application upgrades. Changes such as renaming or moving a class, removing or renaming fields, or changing field types can make previously stored data fail to deserialize or restore incorrectly. Only persist a type if you can maintain compatibility for as long as data using it may remain stored."
@@ -22896,11 +22896,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-not-whitelisted.rst:27
 msgid "Prefer a suitable type from one of the whitelisted packages."
-msgstr ""
+msgstr "ホワイトリストされたパッケージの1つから適切なタイプを優先します."
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-not-whitelisted.rst:29
 msgid "If you need to keep it as a Java type and you can maintain its compatibility, mark it as persistable with :public-api:`@IvyPersistable </ch/ivyteam/ivy/scripting/objects/persistable/IvyPersistable.html>`:"
-msgstr ""
+msgstr "Java 型として保持する必要がある場合は、その互換性を維持することができます。 :public-api:`@IvyPersistable </ch/ivyteam/ivy/scripting/objects/persistable/IvyPersistable.html>`で永続的にマークしてください"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.persistent-type-not-whitelisted.rst:42
 msgid "``@SuppressWarnings(\"ivy.dataclass.persistent-type-not-whitelisted\")``"
@@ -22926,7 +22926,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.dataclass.type-not-public.rst:8
 #, python-brace-format
 msgid "**Message:** The type '${type}' of the Attribute '${field}' is not public"
-msgstr ""
+msgstr "**メッセージ:** Attribute '${field}' の型は公開されていない"
 
 #: ../../source/reference/validation/codes/ivy.dataclass.type-unknown.rst:6
 msgid "ivy.dataclass.type-unknown"
@@ -22952,33 +22952,33 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.dataclass.version-multiple-times.rst:18
 msgid "Keep the ``Version`` property on one supported Attribute and remove it from the others. See the :ref:`Entity Class Editor <persistence-entity-class-editor>`."
-msgstr ""
+msgstr "``Version` プロパティを 1 つのサポートされた Attribute に保存し、他の人から削除します。 :ref:`Entity Class Editor <persistence-entity-class-editor>` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.form.button.action-empty.rst:6
 msgid "ivy.form.button.action-empty"
-msgstr ""
+msgstr "ivy.form.button.action-empty (アイビー)"
 
 #: ../../source/reference/validation/codes/ivy.form.button.action-empty.rst:8
 msgid "**Message:** Button action cannot be empty"
-msgstr ""
+msgstr "**メッセージ:** ボタン操作は空にできません"
 
 #: ../../source/reference/validation/codes/ivy.form.combobox.item-label-empty.rst:6
 msgid "ivy.form.combobox.item-label-empty"
-msgstr ""
+msgstr "ivy.form.combobox.item ラベル空"
 
 #: ../../source/reference/validation/codes/ivy.form.combobox.item-label-empty.rst:8
 #, python-brace-format
 msgid "**Message:** Item label must not be empty. Use 'item' in the EL expression (e.g. #{item} or #{item.<property>}) to access the selected item."
-msgstr ""
+msgstr "**メッセージ:** 項目ラベルは空にしてはならない。 EL式(例:#{item}または#{item.<property>})の 'item' を使用して、選択した項目にアクセスします."
 
 #: ../../source/reference/validation/codes/ivy.form.combobox.item-value-empty.rst:6
 msgid "ivy.form.combobox.item-value-empty"
-msgstr ""
+msgstr "ivy.form.combobox.item-value-empty は、"
 
 #: ../../source/reference/validation/codes/ivy.form.combobox.item-value-empty.rst:8
 #, python-brace-format
 msgid "**Message:** Item value must not be empty. Specify an EL expression to reference the item (e.g. #{item} or #{item.<property>})."
-msgstr ""
+msgstr "**メッセージ:** アイテムの値は空にはなりません。 EL式を指定すると、項目(例:#{item}、#{item.<property>})を参照します."
 
 #: ../../source/reference/validation/codes/ivy.form.combobox.value-empty.rst:6
 msgid "ivy.form.combobox.value-empty"
@@ -23004,11 +23004,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.form.component-cid-duplicated.rst:14
 msgid "The same internal component identifier (``cid``) is assigned to more than one component in the form. Axon Ivy uses CIDs to look up components, and also uses them as rendered component IDs when no explicit form ID is set. A duplicate can therefore make component lookups ambiguous or produce duplicate rendered IDs."
-msgstr ""
+msgstr "同じ内部コンポーネント識別子 (`cid``) は、フォーム内の複数のコンポーネントに割り当てられます。 Axon Ivy は CID を使用してコンポーネントを調べ、 明示的なフォーム ID が設定されていないときにレンダーされたコンポーネント ID として使用しています。 重複はコンポーネントのルックアップを曖昧にしたり、重複したレンダリングされたIDを生成したりすることができます."
 
 #: ../../source/reference/validation/codes/ivy.form.component-cid-duplicated.rst:18
 msgid "Make every component's ``cid`` unique across the whole form, including nested components. Correct the duplicate in the Form Editor or, if you maintain the form definition directly, assign one of the components a new unique ``cid``."
-msgstr ""
+msgstr "ネストされたコンポーネントを含む全てのコンポーネントの ``cid` をフォーム全体に一意に作成します。 フォームエディタで重複を修正するか、フォーム定義を直接維持する場合は、コンポーネントの1つを新しい一意の``````` に割り当てます."
 
 #: ../../source/reference/validation/codes/ivy.form.composite.not-defined.rst:6
 msgid "ivy.form.composite.not-defined"
@@ -23025,16 +23025,16 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.form.composite.start-method-unknown.rst:8
 #, python-brace-format
 msgid "**Message:** Unknown composite start method '${method}'"
-msgstr ""
+msgstr "**メッセージ:** 未知の複合開始方法 '${method}'"
 
 #: ../../source/reference/validation/codes/ivy.form.composite.unknown.rst:6
 msgid "ivy.form.composite.unknown"
-msgstr ""
+msgstr "ivy.form.composite 不明"
 
 #: ../../source/reference/validation/codes/ivy.form.composite.unknown.rst:8
 #, python-brace-format
 msgid "**Message:** Unknown composite '${name}'"
-msgstr ""
+msgstr "**メッセージ:** 不明なコンポジット '${name}'"
 
 #: ../../source/reference/validation/codes/ivy.form.composite.unknown.rst:14
 msgid "The configured name does not resolve to an Ivy Component available through the project's User Dialog configuration. A regular HTML Dialog page or dialog that is not declared as an Ivy Component cannot be used as a form composite."
@@ -23046,21 +23046,21 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.form.data-table.column-value-empty.rst:6
 msgid "ivy.form.data-table.column-value-empty"
-msgstr ""
+msgstr "ivy.form.data-table.column値空"
 
 #: ../../source/reference/validation/codes/ivy.form.data-table.column-value-empty.rst:8
 #, python-brace-format
 msgid "**Message:** Column value must not be empty. Use 'currentRow' in the EL expression (e.g. #{currentRow} or #{currentRow.<property>}) to access the row object."
-msgstr ""
+msgstr "**メッセージ:** 列の値が空にならない。 EL 式 (例: #{currentRow} または #{currentRow.<property>}) の 'currentRow' を使用して、行オブジェクトにアクセスします."
 
 #: ../../source/reference/validation/codes/ivy.form.data-table.column-value-empty.rst:14
 msgid "Each non-action Data Table column needs a value expression to display a value from the current row. The expression can use ``currentRow``, which represents the row being rendered."
-msgstr ""
+msgstr "各非action Data Table カラムは、現在の行から値を表示する値式を必要とします。 式は ``currentRow` を使うことができます。これはレンダリングされる行を表します."
 
 #: ../../source/reference/validation/codes/ivy.form.data-table.column-value-empty.rst:18
 #, python-brace-format
 msgid "Set the column's Value to an expression for a property on the row object. For example, if each row has a ``customerName`` property, use ``#{currentRow.customerName}``; use ``#{currentRow}`` when the row itself is the value to display."
-msgstr ""
+msgstr "列の値を行オブジェクトのプロパティの式にします。 例えば、各行が `customerName` プロパティを持っている場合は ``#{currentRow.customerName}` を使用します。行自体が表示する値であるとき ``#{currentRow}` を使用します."
 
 #: ../../source/reference/validation/codes/ivy.form.data-table.columns-empty.rst:6
 msgid "ivy.form.data-table.columns-empty"
@@ -23076,15 +23076,15 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.form.date-picker.date-pattern-missing.rst:8
 msgid "**Message:** Date pattern is not defined"
-msgstr ""
+msgstr "**メッセージ:** 日付パターンは定義されていません"
 
 #: ../../source/reference/validation/codes/ivy.form.date-picker.time-pattern-missing.rst:6
 msgid "ivy.form.date-picker.time-pattern-missing"
-msgstr ""
+msgstr "ivy.form.date-picker.time-pattern-missing は、"
 
 #: ../../source/reference/validation/codes/ivy.form.date-picker.time-pattern-missing.rst:8
 msgid "**Message:** Time pattern is not defined"
-msgstr ""
+msgstr "**メッセージ:** タイムパターンを定義しない"
 
 #: ../../source/reference/validation/codes/ivy.form.date-picker.value-empty.rst:6
 msgid "ivy.form.date-picker.value-empty"
@@ -23097,24 +23097,24 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.form.generic-props.span-unknown.rst:8
 #, python-brace-format
 msgid "**Message:** Unknown span value '${span}'"
-msgstr ""
+msgstr "**メッセージ:** 不明なスパン値 '${span}'"
 
 #: ../../source/reference/validation/codes/ivy.form.id-duplicated.rst:6
 msgid "ivy.form.id-duplicated"
-msgstr ""
+msgstr "ivy.form.id の重複"
 
 #: ../../source/reference/validation/codes/ivy.form.id-duplicated.rst:8
 #, python-brace-format
 msgid "**Message:** Form ID '${id}' is used more than once; it is also used by component '${otherCid}'"
-msgstr ""
+msgstr "**メッセージ:** フォーム ID '${id}' は一度以上使われます。コンポーネント '${otherCid}' で使用されます"
 
 #: ../../source/reference/validation/codes/ivy.form.id-duplicated.rst:14
 msgid "The same form ID is assigned to more than one component. Form IDs are used as rendered component IDs, so duplicates can make component lookup and client-side targeting ambiguous."
-msgstr ""
+msgstr "同一のフォーム ID は複数のコンポーネントに割り当てられます。 フォーム ID はレンダーされたコンポーネント ID として使用されます。そのため、重複はコンポーネントのルックアップとクライアント側のターゲティングを曖昧にすることができます."
 
 #: ../../source/reference/validation/codes/ivy.form.id-duplicated.rst:18
 msgid "Give each component a unique form ID. If other components or scripts refer to an ID, update those references when renaming it. See the :ref:`Form Editor <form-editor>` guide."
-msgstr ""
+msgstr "各コンポーネントに固有のフォーム ID を付与します。 他のコンポーネントやスクリプトが ID を参照する場合、名前変更時にそれらの参照を更新します。 :ref:`Form Editor <form-editor>` ガイドを参照してください."
 
 #: ../../source/reference/validation/codes/ivy.form.id-invalid-whitespace.rst:6
 msgid "ivy.form.id-invalid-whitespace"
@@ -23143,7 +23143,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.form.structure.empty.rst:8
 msgid "**Message:** Structure has no child components"
-msgstr ""
+msgstr "**メッセージ:** 構造は子供の部品を持っていません"
 
 #: ../../source/reference/validation/codes/ivy.form.structure.empty.rst:14
 msgid "A Structure is a container for child components. With no children, it contains no controls or other form content and has no purpose in the form layout."
@@ -23151,15 +23151,15 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.form.structure.empty.rst:18
 msgid "Add the components that the Structure is intended to contain, or remove the empty Structure from the form. See the :ref:`Form Editor <form-editor>` guide for adding and organizing components."
-msgstr ""
+msgstr "構造体が含まれているか、またはフォームから空の構造を削除するために意図されているコンポーネントを追加します。 :ref:`Form Editor <form-editor>` コンポーネントを追加および整理するためのガイドを参照してください."
 
 #: ../../source/reference/validation/codes/ivy.form.textarea.value-empty.rst:6
 msgid "ivy.form.textarea.value-empty"
-msgstr ""
+msgstr "ivy.form.textarea.value-empty(イビー)"
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.deprecation.rst:6
 msgid "ivy.ivyscript.deprecation"
-msgstr ""
+msgstr "ivy.ivyscript.deprecation(アイビーアイビーアイビー)"
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.deprecation.rst:8
 #, python-brace-format
@@ -23205,73 +23205,73 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.other.rst:6
 msgid "ivy.ivyscript.other"
-msgstr ""
+msgstr "ivy.ivyscript.otherの"
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.other.rst:8
 #: ../../source/reference/validation/codes/ivy.ivyscript.semantic.rst:8
 #: ../../source/reference/validation/codes/ivy.ivyscript.syntax.rst:8
 #, python-brace-format
 msgid "**Message:** ${msg}"
-msgstr ""
+msgstr "**メッセージ:** ${msg}"
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.semantic.rst:6
 msgid "ivy.ivyscript.semantic"
-msgstr ""
+msgstr "ivy.ivyscript.semantic(アイビーアイビー)"
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.statement.rst:6
 msgid "ivy.ivyscript.statement"
-msgstr ""
+msgstr "ivy.ivyscript.statement(アイビーアイビー)"
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.statement.rst:8
 msgid "**Message:** A statement is expected, not an expression (maybe missing semicolon)"
-msgstr ""
+msgstr "**メッセージ:** ステートメントは、式ではなく(メイブがセミコロンを欠いている)"
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.syntax.rst:6
 msgid "ivy.ivyscript.syntax"
-msgstr ""
+msgstr "ivy.ivyscript.syntax(アイビーアイビー)"
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.variable-type-inaccessible.rst:6
 msgid "ivy.ivyscript.variable-type-inaccessible"
-msgstr ""
+msgstr "ivy.ivyscript.variable型アクセス可能"
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.variable-type-inaccessible.rst:8
 #, python-brace-format
 msgid "**Message:** Type of variable '${variable}' is not accessible"
-msgstr ""
+msgstr "**メッセージ:** 変数 '${variable}' のタイプはアクセスできません"
 
 #: ../../source/reference/validation/codes/ivy.java-index.duplicate-component-id.rst:6
 msgid "ivy.java-index.duplicate-component-id"
-msgstr ""
+msgstr "ivy.java-index.duplicate-component-id は、"
 
 #: ../../source/reference/validation/codes/ivy.java-index.duplicate-component-id.rst:8
 #, python-brace-format
 msgid "**Message:** Duplicate ${type} ID '${id}' found: ${duplicates}"
-msgstr ""
+msgstr "**メッセージ:** 重複 ${type} ID '${id}' が見つかりました: ${duplicates}"
 
 #: ../../source/reference/validation/codes/ivy.java-index.duplicate-component-id.rst:14
 msgid "Managed Beans, Faces Converters, and Faces Validators are registered by their annotation IDs. An ID that is used by more than one class cannot identify a single component reliably."
-msgstr ""
+msgstr "マネージド・ビーンズ、Faces Converter、Faces Validatorsは、アノテーションIDによって登録されます。 複数のクラスで利用する ID は、単一のコンポーネントを確実に識別できません."
 
 #: ../../source/reference/validation/codes/ivy.java-index.duplicate-component-id.rst:18
 msgid "Give each component a unique annotation ID. Check both the current project and its required project dependencies for duplicate IDs."
-msgstr ""
+msgstr "各コンポーネントに固有のアノテーションIDを指定します。 現在のプロジェクトと、IDを重複させるために必要なプロジェクト依存関係の両方を確認します."
 
 #: ../../source/reference/validation/codes/ivy.java-index.managed-property-missing.rst:6
 msgid "ivy.java-index.managed-property-missing"
-msgstr ""
+msgstr "ivy.java-index.managed-property-missing - ライセンス取得"
 
 #: ../../source/reference/validation/codes/ivy.java-index.managed-property-missing.rst:8
 #, python-brace-format
 msgid "**Message:** ${type} '${id}' is missing the required property 'managed = true'"
-msgstr ""
+msgstr "**メッセージ:** ${type} '${id}' は必須プロパティ'managed = true' を欠落しています"
 
 #: ../../source/reference/validation/codes/ivy.java-index.managed-property-missing.rst:14
 msgid "The ``@FacesConverter`` or ``@FacesValidator`` annotation does not enable managed creation. Without ``managed = true``, the component is not created as a CDI-managed object, so CDI injection and other managed behavior are unavailable."
-msgstr ""
+msgstr "``@FacesConverter` または ``@FacesValidator`` のアノテーションは、管理された作成を有効にしません。 ``managed = true` がなければ、コンポーネントは CDI-managed オブジェクトとして作成されていないため、CDI 注射や他の管理された動作は利用できません."
 
 #: ../../source/reference/validation/codes/ivy.java-index.managed-property-missing.rst:18
 msgid "Add ``managed = true`` to the component's annotation, for example ``@FacesConverter(value = \"myConverter\", managed = true)``."
-msgstr ""
+msgstr "``managed = true` をコンポーネントのアノテーションに追加します。例えば ``@FacesConverter(value = \"myConverter\", マネージド = true)` です."
 
 #: ../../source/reference/validation/codes/ivy.java-index.public-instance-field.rst:6
 msgid "ivy.java-index.public-instance-field"
@@ -23280,19 +23280,19 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.java-index.public-instance-field.rst:8
 #, python-brace-format
 msgid "**Message:** Field '${field}' on ManagedBean '${bean}' is public and non-static, which is not allowed"
-msgstr ""
+msgstr "**メッセージ:** フィールド '${field}' で マネージドデシアン '${bean}' はパブリックで非静的です"
 
 #: ../../source/reference/validation/codes/ivy.java-index.public-instance-field.rst:14
 msgid "Managed Beans must not expose public, non-static instance fields. Public fields bypass the bean's accessors and make its state directly mutable."
-msgstr ""
+msgstr "マネージド・ビーンズは、パブリック、非静的なインスタンス・フィールドを公開してはならない。 パブリックフィールドは、ビーンのアクセサを迂回し、その状態を直接ミュータブルにする."
 
 #: ../../source/reference/validation/codes/ivy.java-index.public-instance-field.rst:18
 msgid "Make the field private and expose it through the appropriate getter and setter if it needs to be accessed by the view."
-msgstr ""
+msgstr "フィールドをプライベートにし、ビューでアクセスする必要がある場合は、適切なゲッタとセッターを通してそれを露出させます."
 
 #: ../../source/reference/validation/codes/ivy.java-index.scope-missing.rst:6
 msgid "ivy.java-index.scope-missing"
-msgstr ""
+msgstr "ivy.java-index.scope-missing は、"
 
 #: ../../source/reference/validation/codes/ivy.java-index.scope-missing.rst:8
 #, python-brace-format
@@ -23301,7 +23301,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.java-index.scope-missing.rst:14
 msgid "Faces Converters and Faces Validators must have a CDI scope so the container knows how to manage their lifecycle. Supported scopes are listed in the validation message."
-msgstr ""
+msgstr "Faces ConverterとFaces ValidatorsはCDIスコープを持っている必要がありますので、コンテナはライフサイクルを管理する方法を知っています。 サポートされているスコープは、検証メッセージにリストされています."
 
 #: ../../source/reference/validation/codes/ivy.java-index.scope-missing.rst:18
 msgid "Add the scope annotation that matches the component's lifecycle, such as ``@RequestScoped`` or ``@ApplicationScoped``."
@@ -23309,7 +23309,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.java-index.serializable-required.rst:6
 msgid "ivy.java-index.serializable-required"
-msgstr ""
+msgstr "ivy.java-index.serializable-required"
 
 #: ../../source/reference/validation/codes/ivy.java-index.serializable-required.rst:8
 #, python-brace-format
@@ -23318,7 +23318,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.java-index.serializable-required.rst:14
 msgid "Managed Beans, Faces Converters, and Faces Validators using ``@ViewScoped`` or ``@SessionScoped`` must be serializable so their state can be preserved across requests and session passivation."
-msgstr ""
+msgstr "マネージド・ビーンズ、Faces Converter、Faces Validators は ``@ViewScoped` または ``@SessionScoped` を使用してシリアライズ可能で、リクエストとセッションのパッシベーションを介した状態を維持できます."
 
 #: ../../source/reference/validation/codes/ivy.java-index.serializable-required.rst:18
 msgid "Implement ``java.io.Serializable`` on the class and make sure any state that must be preserved can also be serialized."
@@ -23326,16 +23326,16 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.alternative-condition-connector-missing.rst:6
 msgid "ivy.process.alternative-condition-connector-missing"
-msgstr ""
+msgstr "ivy.process.alternative-condition-connector-missing"
 
 #: ../../source/reference/validation/codes/ivy.process.alternative-condition-connector-missing.rst:8
 #, python-brace-format
 msgid "**Message:** Condition #${conditionNumber} references a connector that no longer exists: ${fieldIds}"
-msgstr ""
+msgstr "**メッセージ:** 条件 #${conditionNumber} は、もはや存在しないコネクタを参照します: ${fieldIds}"
 
 #: ../../source/reference/validation/codes/ivy.process.alternative-condition-connector-missing.rst:14
 msgid "The Alternative Gateway still has a condition for a connector that is no longer present among its outgoing sequence flows. The condition therefore has no connected path to execute."
-msgstr ""
+msgstr "オルタナティブ・ゲートウェイは、外出中のシーケンス・フローの中で、もはや存在しないコネクタのコンディションを持っています。 したがって、条件は接続されたパスが実行されていない."
 
 #: ../../source/reference/validation/codes/ivy.process.alternative-condition-connector-missing.rst:18
 msgid "Reconnect or recreate the outgoing sequence flow, or remove the condition if that path is no longer needed."
@@ -23352,19 +23352,19 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.alternative-condition-empty.rst:14
 msgid "Conditions on an Alternative Gateway are evaluated in order. An empty condition evaluates to ``true``, so any later conditions are never checked. The final alternative can intentionally be left empty as the default path."
-msgstr ""
+msgstr "代替ゲートウェイの条件は、注文で評価されます。 空の条件は ``true` に評価されますので、後続の条件はチェックされません。 最終的な代替は、意図的にデフォルトパスとして空の残すことができます."
 
 #: ../../source/reference/validation/codes/ivy.process.alternative-condition-empty.rst:18
 msgid "Add a valid Boolean expression or remove the empty alternative. If it is intended as the default path, keep it as the final alternative."
-msgstr ""
+msgstr "有効なブール式を追加したり、空の代替を削除したりします。 デフォルトパスとして意図されている場合は、最終的な代替として保持します."
 
 #: ../../source/reference/validation/codes/ivy.process.boundary-event-not-bound.rst:6
 msgid "ivy.process.boundary-event-not-bound"
-msgstr ""
+msgstr "ivy.process.boundary-event-not-bound(アイビー)"
 
 #: ../../source/reference/validation/codes/ivy.process.boundary-event-not-bound.rst:8
 msgid "**Message:** Boundary event is not bound to an element"
-msgstr ""
+msgstr "**メッセージ:** 境界イベントは要素に縛られません"
 
 #: ../../source/reference/validation/codes/ivy.process.boundary-event-not-bound.rst:14
 msgid "A Boundary Event must be linked to an Activity that it can interrupt or otherwise handle. Without a binding, the process does not know which Activity the event belongs to."
@@ -23381,7 +23381,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.boundary-event-not-overlaying.rst:8
 #, python-brace-format
 msgid "**Message:** Boundary event is bound to element '${activityNameOrPid}' but does not overlay it"
-msgstr ""
+msgstr "**メッセージ:** バウンダリーイベントは要素 '${activityNameOrPid}' にバインドされますが、オーバーレイしません"
 
 #: ../../source/reference/validation/codes/ivy.process.boundary-event-not-overlaying.rst:14
 msgid "A Boundary Event is linked to an Activity, but its diagram shape does not overlap that Activity. The visual position and the configured target do not match."
@@ -23402,11 +23402,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.boundary-event-overlays-wrong-element.rst:14
 msgid "A Boundary Event is configured for one Activity but visually overlaps a different element. This can make the process diagram misleading about which Activity the event handles."
-msgstr ""
+msgstr "境界イベントは1つの活動のために構成されますが、視覚的に異なる要素を重ねます。 これにより、イベントが処理するアクティビティについて、プロセス図を誤解させることができます."
 
 #: ../../source/reference/validation/codes/ivy.process.boundary-event-overlays-wrong-element.rst:18
 msgid "Move the Boundary Event onto the configured Activity, or update its binding to the Activity it visually overlaps."
-msgstr ""
+msgstr "境界イベントを構成されたアクティビティに移動するか、そのバインディングを視覚的に重複させるアクティビティに更新します."
 
 #: ../../source/reference/validation/codes/ivy.process.boundary-event-target-not-found.rst:6
 msgid "ivy.process.boundary-event-target-not-found"
@@ -23419,11 +23419,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.boundary-event-target-not-found.rst:14
 msgid "The Boundary Event refers to an Activity identifier that no longer exists in the process. This can happen when the target Activity is removed or replaced."
-msgstr ""
+msgstr "境界イベントは、プロセスに存在しない活動識別子を指します。 ターゲットアクティビティが削除または置換されたときに発生します."
 
 #: ../../source/reference/validation/codes/ivy.process.boundary-event-target-not-found.rst:18
 msgid "Bind the Boundary Event to an existing Activity, or remove the event if it is no longer needed."
-msgstr ""
+msgstr "境界イベントを既存の活動に結合したり、不要になった場合はイベントを削除したりします."
 
 #: ../../source/reference/validation/codes/ivy.process.cache-entry-fixed-time-empty.rst:6
 msgid "ivy.process.cache-entry-fixed-time-empty"
@@ -23444,15 +23444,15 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.cache-entry-lifetime-empty.rst:6
 msgid "ivy.process.cache-entry-lifetime-empty"
-msgstr ""
+msgstr "ivy.process.cache-entry-lifetime-empty(アイビー)"
 
 #: ../../source/reference/validation/codes/ivy.process.cache-entry-lifetime-empty.rst:8
 msgid "**Message:** Data cache entry invalidation lifetime must not be empty"
-msgstr ""
+msgstr "**メッセージ:** データのキャッシュエントリの無効化の寿命は空でなければなりません"
 
 #: ../../source/reference/validation/codes/ivy.process.cache-entry-lifetime-empty.rst:14
 msgid "The cache entry is configured to expire after a period, but no period is defined. Without the intended expiration, the cached value may remain available longer than expected."
-msgstr ""
+msgstr "キャッシュエントリは、期間後に期限が切れるように設定されますが、期間は定義されません。 意図した有効期限がなければ、キャッシュされた値は期待よりも長いままになるかもしれません."
 
 #: ../../source/reference/validation/codes/ivy.process.cache-entry-lifetime-empty.rst:18
 msgid "Set a numeric IvyScript expression for the entry's lifetime in seconds (for example, ``3600`` for one hour), or choose a different invalidation strategy. See :ref:`process-element-tab-data-cache` for the available strategies."
@@ -23480,7 +23480,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.cache-group-fixed-time-empty.rst:8
 msgid "**Message:** Data cache group invalidation fixed time must not be empty"
-msgstr ""
+msgstr "**メッセージ:** データのキャッシュグループ 無効化の固定時間は空でなければなりません"
 
 #: ../../source/reference/validation/codes/ivy.process.cache-group-fixed-time-empty.rst:14
 msgid "The cache group is configured to expire at a fixed time of day, but no time is defined. Group expiration removes all entries in the group at that time."
@@ -23516,11 +23516,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.cache-group-name-empty.rst:18
 msgid "Enter a stable group name. Use the same name on steps that should share a group or be invalidated together. See :ref:`process-element-tab-data-cache` for how cache groups work."
-msgstr ""
+msgstr "安定したグループ名を入力してください。 グループを共有するか、一緒に無効にするべきステップの同じ名前を使用して下さい。 キャッシュグループがどのように機能するかについては、:ref:`process-element-tab-data-cache`を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.process.content-object-page-not-found.rst:6
 msgid "ivy.process.content-object-page-not-found"
-msgstr ""
+msgstr "ivy.process.content-object-page-not-found の"
 
 #: ../../source/reference/validation/codes/ivy.process.content-object-page-not-found.rst:8
 #, python-brace-format
@@ -23572,15 +23572,15 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.database-condition-invalid.rst:14
 msgid "The condition configured for the Database Activity is not valid. For queries that read, update, or delete rows, the condition determines which rows are affected; an invalid condition can prevent the query from being built or executed as intended."
-msgstr ""
+msgstr "データベースのアクティビティに設定された条件は有効ではありません。 行を読み、更新、または削除するクエリでは、条件はどの行が影響を受けるかを判断します。無効な条件は、クエリが意図どおりにビルドまたは実行されるのを防ぐことができます."
 
 #: ../../source/reference/validation/codes/ivy.process.database-condition-invalid.rst:18
 msgid "Review the condition in the Database Activity and correct the reported syntax or expression problem. Make sure the condition uses columns from the selected table and values of compatible types. See :ref:`process-element-db-activity` for the query options."
-msgstr ""
+msgstr "データベースアクティビティ内の条件を確認し、報告された構文や式の問題を修正します。 条件は、選択したテーブルと互換性のあるタイプの値から列を使用することを確認してください。 クエリオプションの :ref:`process-element-db-activity` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.process.database-not-found.rst:6
 msgid "ivy.process.database-not-found"
-msgstr ""
+msgstr "ivy.process.database-not-found の使い方"
 
 #: ../../source/reference/validation/codes/ivy.process.database-not-found.rst:8
 #, python-brace-format
@@ -23589,11 +23589,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.database-not-found.rst:14
 msgid "The Database Activity refers to a database connection that is not defined in the project. This can happen when the connection was renamed or removed, or when the process was copied without its database configuration."
-msgstr ""
+msgstr "データベースアクティビティとは、プロジェクトで定義されていないデータベース接続を指します。 接続の名前を変更または削除されたり、データベースの設定なしでプロセスがコピーされたとき、これは起こります."
 
 #: ../../source/reference/validation/codes/ivy.process.database-not-found.rst:18
 msgid "Choose an existing connection in the Database Activity, or add the required connection in the :ref:`Database Editor <database-configuration>`."
-msgstr ""
+msgstr "データベースアクティビティの既存の接続を選択するか、 :ref:`データベースエディタ <database-configuration>`の必要な接続を追加します."
 
 #: ../../source/reference/validation/codes/ivy.process.database-not-selected.rst:6
 msgid "ivy.process.database-not-selected"
@@ -23605,20 +23605,20 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.database-table-not-found.rst:6
 msgid "ivy.process.database-table-not-found"
-msgstr ""
+msgstr "ivy.process.database-table-not-found の"
 
 #: ../../source/reference/validation/codes/ivy.process.database-table-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Table '${table}' is unknown"
-msgstr ""
+msgstr "**メッセージ:** テーブル '${table}' は不明"
 
 #: ../../source/reference/validation/codes/ivy.process.database-table-not-found.rst:14
 msgid "The selected table is not present in the table list for the configured database. The database schema may have changed, or the process may be using a different connection than intended."
-msgstr ""
+msgstr "選択したテーブルは、設定されたデータベースの表に表示されません。 データベースのスキーマは変更されるか、意図したよりも異なる接続を使用する場合があります."
 
 #: ../../source/reference/validation/codes/ivy.process.database-table-not-found.rst:18
 msgid "Confirm the selected database and schema, then select the current table in the Database Activity. If the table was renamed or removed, update the query and its column mappings to match the current schema."
-msgstr ""
+msgstr "選択したデータベースとスキーマを確認し、データベースアクティビティの現在のテーブルを選択します。 テーブルの名前を変更または削除した場合は、クエリとその列マッピングを更新して、現在のスキーマと一致します."
 
 #: ../../source/reference/validation/codes/ivy.process.database-table-not-selected.rst:6
 msgid "ivy.process.database-table-not-selected"
@@ -23635,11 +23635,11 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.database-tables-not-loaded.rst:8
 #, python-brace-format
 msgid "**Message:** Could not load tables for database '${databaseName}'. Check that the database connection is available."
-msgstr ""
+msgstr "**メッセージ:** データベース '${databaseName}' の表を読み込むことができません。 データベース接続が利用可能であることをご確認ください."
 
 #: ../../source/reference/validation/codes/ivy.process.database-tables-not-loaded.rst:14
 msgid "The Designer could not obtain a table list for the selected database connection. It therefore cannot check the selected table against the database schema, and schema-based assistance such as choosing tables and columns may be unavailable. This warning does not by itself mean that the database or the selected table does not exist."
-msgstr ""
+msgstr "Designer は、選択したデータベース接続の表リストを取得できません。 そのため、選択したテーブルをデータベーススキーマから確認できず、テーブルや列を選択するなどのスキーマベースのサポートは利用できなくなる場合があります。 この警告は、データベースや選択したテーブルが存在しないことを意味します."
 
 #: ../../source/reference/validation/codes/ivy.process.database-tables-not-loaded.rst:18
 msgid "Check that the connection is configured and available, then reopen or refresh the Database Activity. See :ref:`database-configuration` for configuring connections and :ref:`process-element-db-activity` for using them in a process."
@@ -23686,7 +23686,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.duplicate-error-start-code.rst:14
 msgid "Multiple Error Start Events in the same process handle the same error code. When that error occurs, the matching start event cannot be selected reliably because the handling order is undefined."
-msgstr ""
+msgstr "同じプロセスで複数のエラー開始イベントが同じエラーコードを処理する。 そのエラーが発生した場合は、処理順序が未定義であるため、マッチング開始イベントは確実に選択できません."
 
 #: ../../source/reference/validation/codes/ivy.process.duplicate-error-start-code.rst:18
 msgid "Assign a distinct error code to each Error Start Event, or remove or combine events that are intended to handle the same error."
@@ -23699,11 +23699,11 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.duplicate-process-id.rst:8
 #, python-brace-format
 msgid "**Message:** This process and '${otherPath}' have the same process identifier '${processId}'"
-msgstr ""
+msgstr "**メッセージ:** このプロセスと '${otherPath}' は同じプロセス識別子 '${processId}' を持っています"
 
 #: ../../source/reference/validation/codes/ivy.process.duplicate-process-id.rst:14
 msgid "Two processes in the same project have the same process identifier. Process identifiers are used to distinguish process definitions, so duplicates make the project configuration ambiguous."
-msgstr ""
+msgstr "同じプロジェクトで2つのプロセスは同じプロセス識別子を持っています。 プロセス識別子はプロセス定義を区別するために使用され、重複はプロジェクト構成をあいまいにします."
 
 #: ../../source/reference/validation/codes/ivy.process.duplicate-process-id.rst:18
 msgid "Ensure that each process has a unique identifier. If a process was copied, use the Designer's supported process operations to give it a distinct identity."
@@ -23728,12 +23728,12 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.error-code-missing.rst:6
 msgid "ivy.process.error-code-missing"
-msgstr ""
+msgstr "ivy.process.error-code-missing は、"
 
 #: ../../source/reference/validation/codes/ivy.process.error-code-missing.rst:8
 #, python-brace-format
 msgid "**Message:** No custom error code is specified on the Error End element. '${errorCode}' will be used."
-msgstr ""
+msgstr "**メッセージ:** エラー終了要素にカスタムエラーコードが指定されていません。 '${errorCode}' が使用されます."
 
 #: ../../source/reference/validation/codes/ivy.process.error-code-missing.rst:14
 msgid "The Error End has no custom error code, so it will throw the default code shown in the message. An Error Start or Error Boundary Event that expects a different, business-specific code may not catch this error."
@@ -23753,7 +23753,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.error-code-or-cause-missing.rst:14
 msgid "An Error End must specify either an error code or an error cause. Without either, it has no error to throw, so the exceptional path is incomplete."
-msgstr ""
+msgstr "エラー終了は、エラーコードまたはエラー原因のいずれかを指定する必要があります。 どちらの場合でも、投げるのにエラーがないため、例外的なパスは不完全です."
 
 #: ../../source/reference/validation/codes/ivy.process.error-code-or-cause-missing.rst:18
 msgid "Set an error code for the error being raised, or provide an error cause when the code should be determined dynamically. See :ref:`error-handling` for examples of defining and handling errors."
@@ -23774,7 +23774,7 @@ msgstr "ivy.process.intermediate-event-id-missing"
 
 #: ../../source/reference/validation/codes/ivy.process.intermediate-event-id-missing.rst:8
 msgid "**Message:** The intermediate event has no event ID"
-msgstr ""
+msgstr "**メッセージ:** 中間イベントにイベントIDがない"
 
 #: ../../source/reference/validation/codes/ivy.process.invalid-display-name-character.rst:6
 msgid "ivy.process.invalid-display-name-character"
@@ -23826,7 +23826,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.java-bean-class-not-defined.rst:6
 msgid "ivy.process.java-bean-class-not-defined"
-msgstr ""
+msgstr "ivy.process.java-beanクラス定義"
 
 #: ../../source/reference/validation/codes/ivy.process.java-bean-class-not-defined.rst:8
 #, python-brace-format
@@ -23835,7 +23835,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.java-bean-class-not-found.rst:6
 msgid "ivy.process.java-bean-class-not-found"
-msgstr ""
+msgstr "ivy.process.java-bean-class-not-found リファレンス"
 
 #: ../../source/reference/validation/codes/ivy.process.java-bean-class-not-found.rst:8
 #, python-brace-format
@@ -23849,7 +23849,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.java-bean-default-constructor-missing.rst:8
 #, python-brace-format
 msgid "**Message:** '${className}' must declare a public default constructor"
-msgstr ""
+msgstr "**メッセージ:** '${className}' はパブリックデフォルトコンストラクタを宣言しなければなりません"
 
 #: ../../source/reference/validation/codes/ivy.process.java-bean-default-constructor-missing.rst:14
 msgid "The configured process Java Bean must have a public constructor with no parameters so the process element can create it without constructor arguments. A class that only has constructors with parameters does not meet this requirement."
@@ -23870,7 +23870,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.java-bean-deprecated.rst:8
 #, python-brace-format
 msgid "**Message:** '${className}' is deprecated"
-msgstr ""
+msgstr "**メッセージ:** '${className}' は非推奨"
 
 #: ../../source/reference/validation/codes/ivy.process.java-bean-interface-mismatch.rst:6
 msgid "ivy.process.java-bean-interface-mismatch"
@@ -23879,65 +23879,65 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.java-bean-interface-mismatch.rst:8
 #, python-brace-format
 msgid "**Message:** '${className}' must implement the interface '${interfaceName}' to be used here"
-msgstr ""
+msgstr "**メッセージ:** '${className}' は、ここで使用するインターフェイス '${interfaceName}' を実装しなければなりません"
 
 #: ../../source/reference/validation/codes/ivy.process.java-bean-interface-mismatch.rst:14
 msgid "The class exists, but it does not implement the interface required by the process element. The required interface depends on the element type, so a bean intended for one kind of element cannot automatically be used by another."
-msgstr ""
+msgstr "クラスは存在しますが、プロセス要素で必要なインターフェイスは実装しません。 必要なインターフェイスは要素タイプに依存します。そのため、一つの要素を意図したビーンは別の要素で自動的に使用できません."
 
 #: ../../source/reference/validation/codes/ivy.process.java-bean-interface-mismatch.rst:18
 msgid "Implement the interface named in the validation message or select a class that already implements it. For example, a :ref:`Program Interface Activity <process-element-pi>` expects ``ProgramExecutor``, while a :ref:`Program Start <process-element-program-start>` expects ``IProcessStartEventBean``. See the corresponding process element documentation for the required Java Bean interface."
-msgstr ""
+msgstr "バリデーションメッセージに名前を付けたインターフェイスを実装するか、既に実装しているクラスを選択します。 例えば、:ref:`Program Interface Activity <process-element-pi>` は、 :ref:`Program Start <process-element-program-start>` が ``ProgramExecutor`` を期待しています。 必要なJava Beanインターフェイスの対応するプロセス要素のドキュメントを参照してください."
 
 #: ../../source/reference/validation/codes/ivy.process.not-allowed-in-process.rst:6
 msgid "ivy.process.not-allowed-in-process"
-msgstr ""
+msgstr "ivy.process.not-allowed-inプロセス"
 
 #: ../../source/reference/validation/codes/ivy.process.notification-template-not-found.rst:6
 msgid "ivy.process.notification-template-not-found"
-msgstr ""
+msgstr "ivy.process.notification-template-not-found の"
 
 #: ../../source/reference/validation/codes/ivy.process.notification-template-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Template '${template}' does not exist"
-msgstr ""
+msgstr "**メッセージ:** テンプレート '${template}' は存在しません"
 
 #: ../../source/reference/validation/codes/ivy.process.notification-template-not-found.rst:14
 msgid "The task's notification configuration refers to a template name that is not available in the project's CMS under ``/Notification/new-task/Templates/[template]``. The template name must match the folder name beneath ``Templates``. If the intended template cannot be resolved when the notification is sent, Axon Ivy falls back to the default templates and then the Engine fallback. The notification may therefore use generic content instead of the intended customized text."
-msgstr ""
+msgstr "タスクの通知設定は、`/Notification/new-task/Templates/[template]` の下の CMS で利用できないテンプレート名を指します。 テンプレート名は ``Templates```` の下のフォルダー名に一致しなければなりません。 通知が送信されたときに意図したテンプレートが解決できない場合、Axon Ivy はデフォルトのテンプレートに戻り、エンジンのフォールバックに戻ります。 そのため、意図したカスタマイズされたテキストの代わりに、一般的なコンテンツを使用する可能性があります."
 
 #: ../../source/reference/validation/codes/ivy.process.notification-template-not-found.rst:16
 msgid "The validator checks templates in the project CMS and always accepts ``Default``. At runtime, Axon Ivy also checks the system CMS for the selected template before trying the default templates. See :ref:`notification-templating` for the resolution order and CMS structure."
-msgstr ""
+msgstr "バリデータは、プロジェクト CMS でテンプレートをチェックし、常に ``デフォルト``` を受け付けます。 実行時に、Axon Ivy は、デフォルトテンプレートを試す前に、選択したテンプレートのシステム CMS もチェックします。 解像度の注文とCMS構造の:ref:`notification-templating`を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.process.notification-template-not-found.rst:20
 msgid "Select ``Default`` or a template available in the project's CMS. To add a custom template, create its channel-specific ``Subject`` and/or ``Content`` under ``/Notification/new-task/Templates/[template]/[channel]``. For example, the mail subject for a template named ``my-template`` belongs at ``/Notification/new-task/Templates/my-template/mail/Subject``. See :ref:`process-element-tab-task-notification` for where to select the template."
-msgstr ""
+msgstr "プロジェクトの CMS で利用できる ``Default` またはテンプレートを選択します。 カスタムテンプレートを追加するには、チャンネル固有の ``Subject` および/または ``Content````````````````/Notification/new-task/Templates/[template]/[channel]` でチャンネル固有の `````` および/または````Content``````````````````` を作成します。 例えば、`my-template` という名前のテンプレートのメールの件名は ``/Notification/new-task/Templates/my-template/mail/Subject` に所属しています。 テンプレートを選択する場所は :ref:`process-element-tab-task-notification` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.process.notification-template-not-found.rst:22
 msgid "If the template is intentionally maintained only in the system CMS, ensure it exists there at the same path; it can be resolved at runtime, although the project validator will still report that it is not present in the project CMS."
-msgstr ""
+msgstr "テンプレートがシステムCMSでのみ意図的に維持されている場合は、同じパスに存在することを確認してください。 実行時に解決できますが、プロジェクトバリデータはまだプロジェクトCMSに存在していないと報告します."
 
 #: ../../source/reference/validation/codes/ivy.process.override-component-missing-method.rst:6
 msgid "ivy.process.override-component-missing-method"
-msgstr ""
+msgstr "ivy.process.override-component-missing-method"
 
 #: ../../source/reference/validation/codes/ivy.process.override-component-missing-method.rst:8
 #, python-brace-format
 msgid "**Message:** Overriding component does not implement start method: '${call}'"
-msgstr ""
+msgstr "**メッセージ:** オーバーライドコンポーネントは、 '${call}' を実行しません"
 
 #: ../../source/reference/validation/codes/ivy.process.override-component-missing-method.rst:14
 msgid "The overriding process does not provide a start method that exists in the original process. The original start method is therefore not available through the override."
-msgstr ""
+msgstr "オーバーライドプロセスは、元のプロセスに存在する開始方法を提供しません。 オリジナルのスタート方法は上書きで利用できません."
 
 #: ../../source/reference/validation/codes/ivy.process.override-component-missing-method.rst:18
 msgid "Add the missing start method to the overriding component, or update the override configuration if that start method is no longer required."
-msgstr ""
+msgstr "行方不明の start メソッドをオーバーライドコンポーネントに追加するか、 開始メソッドが不要になった場合、オーバーライド設定を更新します."
 
 #: ../../source/reference/validation/codes/ivy.process.override-method-signature-mismatch.rst:6
 msgid "ivy.process.override-method-signature-mismatch"
-msgstr ""
+msgstr "ivy.process.override-method-signature-mismatch(アイビー)"
 
 #: ../../source/reference/validation/codes/ivy.process.override-method-signature-mismatch.rst:8
 #, python-brace-format
@@ -23954,7 +23954,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.page-not-specified.rst:6
 msgid "ivy.process.page-not-specified"
-msgstr ""
+msgstr "ivy.process.page-not-specified(アイビー)"
 
 #: ../../source/reference/validation/codes/ivy.process.page-not-specified.rst:8
 msgid "**Message:** No page is specified"
@@ -23962,18 +23962,18 @@ msgstr "**メッセージ:** ページが指定されていません"
 
 #: ../../source/reference/validation/codes/ivy.process.parameter-type-not-found.rst:6
 msgid "ivy.process.parameter-type-not-found"
-msgstr ""
+msgstr "ivy.process.parameter型-not-found"
 
 #: ../../source/reference/validation/codes/ivy.process.parameter-type-not-found.rst:8
 #: ../../source/reference/validation/codes/ivy.process.result-type-not-found.rst:8
 #: ../../source/reference/validation/codes/ivy.xhtml.type.not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Type '${type}' was not found"
-msgstr ""
+msgstr "**メッセージ:** タイプ '${type}' が見つかりませんでした"
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-start-deprecated.rst:6
 msgid "ivy.process.process-call-start-deprecated"
-msgstr ""
+msgstr "ivy.process.process-call-start-deprecated"
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-start-deprecated.rst:8
 #, python-brace-format
@@ -23982,28 +23982,28 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-start-deprecated.rst:14
 msgid "The process call uses a deprecated start method on the target process. The method is still available but should not be used for new or updated process calls."
-msgstr ""
+msgstr "プロセスコールは、ターゲットプロセスの非推奨のスタートメソッドを使用します。 メソッドは引き続き利用できますが、新規または更新されたプロセスコールでは使用しないでください."
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-start-deprecated.rst:18
 msgid "Use a supported replacement start method if one is available, and update the process call accordingly."
-msgstr ""
+msgstr "使用可能な場合は、サポートされた置換の開始方法を使用して、それに応じてプロセスコールを更新します."
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-start-not-found.rst:6
 msgid "ivy.process.process-call-start-not-found"
-msgstr ""
+msgstr "ivy.process.process-call-start-not-found の"
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-start-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** ${elementName} target is invalid because start '${startMethod}' was not found on process '${processName}'"
-msgstr ""
+msgstr "**メッセージ:** ${elementName} は、'${startMethod}' がプロセスに見つかりませんでしたので、ターゲットは無効です"
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-start-not-found.rst:14
 msgid "The process call refers to a start method that is not available on the target process. The start method may have been removed or renamed."
-msgstr ""
+msgstr "プロセスコールは、対象プロセスで利用できない開始方法を指します。 startメソッドは削除されたり名前を変更したりすることができます."
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-start-not-found.rst:18
 msgid "Select an existing start method on the target process, or restore the referenced start method."
-msgstr ""
+msgstr "対象となるプロセスで既存のスタートメソッドを選択するか、参照されたスタートメソッドを復元します."
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-target-no-start.rst:6
 msgid "ivy.process.process-call-target-no-start"
@@ -24012,15 +24012,15 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.process-call-target-no-start.rst:8
 #, python-brace-format
 msgid "**Message:** ${elementName} target is invalid because process '${processName}' has no start"
-msgstr ""
+msgstr "**メッセージ:** ${elementName} 処理 '${processName}' が起動しないため、ターゲットは無効です"
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-target-no-start.rst:14
 msgid "The target process exists but has no start event that the process call can invoke."
-msgstr ""
+msgstr "対象プロセスは存在しますが、プロセスコールが呼び出せる開始イベントはありません."
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-target-no-start.rst:18
 msgid "Add a callable start event to the target process, or select a process that has one."
-msgstr ""
+msgstr "対象となるプロセスにコール可能な開始イベントを追加したり、あるプロセスを選択します."
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-target-not-defined.rst:6
 msgid "ivy.process.process-call-target-not-defined"
@@ -24029,15 +24029,15 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.process-call-target-not-defined.rst:8
 #, python-brace-format
 msgid "**Message:** ${elementName} target is not defined"
-msgstr ""
+msgstr "**メッセージ:** ${elementName} 対象は定義されていません"
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-target-not-defined.rst:14
 msgid "A process call has no target process configured, so it cannot invoke another process."
-msgstr ""
+msgstr "プロセスコールには、ターゲットプロセスが構成されていないため、別のプロセスを呼び出すことはできません."
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-target-not-defined.rst:18
 msgid "Select the process that this process call should invoke."
-msgstr ""
+msgstr "このプロセスコールが呼び出されるプロセスを選択します."
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-target-process-not-found.rst:6
 msgid "ivy.process.process-call-target-process-not-found"
@@ -24050,29 +24050,29 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-target-process-not-found.rst:14
 msgid "The process call refers to a target process that does not exist in the project. The target may have been removed or renamed."
-msgstr ""
+msgstr "プロセスコールとは、プロジェクトに存在しないターゲットプロセスを指します。 ターゲットは削除または名前を変更することができます."
 
 #: ../../source/reference/validation/codes/ivy.process.process-call-target-process-not-found.rst:18
 msgid "Select an existing target process or restore the referenced process."
-msgstr ""
+msgstr "既存の対象プロセスを選択するか、参照されたプロセスを復元します."
 
 #: ../../source/reference/validation/codes/ivy.process.process-data-class-not-found.rst:6
 msgid "ivy.process.process-data-class-not-found"
-msgstr ""
+msgstr "ivy.process.process-data-class-not-found の"
 
 #: ../../source/reference/validation/codes/ivy.process.process-data-class-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Process data class '${dataType}' does not exist"
-msgstr ""
+msgstr "**メッセージ:** プロセスデータクラス '${dataType}' は存在しません"
 
 #: ../../source/reference/validation/codes/ivy.process.process-data-class-wrong-type.rst:6
 msgid "ivy.process.process-data-class-wrong-type"
-msgstr ""
+msgstr "ivy.process.process-data-class-wrong-type-type の使い方"
 
 #: ../../source/reference/validation/codes/ivy.process.process-data-class-wrong-type.rst:8
 #, python-brace-format
 msgid "**Message:** Process data class '${dataType}' must be of type '${expectedType}'"
-msgstr ""
+msgstr "**メッセージ:** 処理データクラス '${dataType}' は '${expectedType}' の型でなければなりません"
 
 #: ../../source/reference/validation/codes/ivy.process.process-version-mismatch.rst:6
 msgid "ivy.process.process-version-mismatch"
@@ -24081,20 +24081,20 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.process-version-mismatch.rst:8
 #, python-brace-format
 msgid "**Message:** The process version does not match the Designer version: expected '${expected}' but found '${actual}'"
-msgstr ""
+msgstr "**メッセージ:** プロセスバージョンは、 '${expected}' が '${actual}' と一致していません"
 
 #: ../../source/reference/validation/codes/ivy.process.referenced-error-start-event-not-found.rst:6
 msgid "ivy.process.referenced-error-start-event-not-found"
-msgstr ""
+msgstr "ivy.process.referenced-error-start-event-not-found の"
 
 #: ../../source/reference/validation/codes/ivy.process.referenced-error-start-event-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Referenced Error Start Event '${target}' was not found"
-msgstr ""
+msgstr "**メッセージ:** 参照されたエラー開始イベント '${target}' が見つかりませんでした"
 
 #: ../../source/reference/validation/codes/ivy.process.request-custom-field-name-empty.rst:6
 msgid "ivy.process.request-custom-field-name-empty"
-msgstr ""
+msgstr "ivy.process.requestカスタムフィールド名空"
 
 #: ../../source/reference/validation/codes/ivy.process.request-custom-field-name-empty.rst:8
 msgid "**Message:** Request start custom field name must not be empty"
@@ -24107,7 +24107,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.responsible-role-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Responsible role '${roleName}' does not exist"
-msgstr ""
+msgstr "**メッセージ:** 責任ある役割 '${roleName}' は存在しません"
 
 #: ../../source/reference/validation/codes/ivy.process.rest-body-attribute-required.rst:6
 msgid "ivy.process.rest-body-attribute-required"
@@ -24116,15 +24116,15 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.rest-body-attribute-required.rst:8
 #, python-brace-format
 msgid "**Message:** Body attribute '${attributePath}' is required but not set"
-msgstr ""
+msgstr "**Message:** Body 属性 '${attributePath}' が必要ですが、設定されていない"
 
 #: ../../source/reference/validation/codes/ivy.process.rest-body-attribute-required.rst:14
 msgid "The API definition requires this attribute in the request body, but the activity does not map a value to it. The remote service may reject a body that omits a required field."
-msgstr ""
+msgstr "API 定義は、この属性をリクエストボディで要求しますが、アクティビティは値をマップしません。 リモートサービスは、必要なフィールドを省略する身体を拒否することができます."
 
 #: ../../source/reference/validation/codes/ivy.process.rest-body-attribute-required.rst:18
 msgid "In the REST Client Activity's request body mapping, assign the required attribute from process data or another appropriate expression. Check the attribute path and expected type against the API definition. See :ref:`process-element-rest-client-activity`."
-msgstr ""
+msgstr "REST Client アクティビティのボディマッピングをリクエストするには、プロセスデータから必要な属性を割り当てるか、または別の適切な式を割り当てます。 属性パスと期待されるタイプを API の定義にチェックします。 :ref:`process-element-rest-client-activity` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.process.rest-client-not-found.rst:6
 msgid "ivy.process.rest-client-not-found"
@@ -24133,7 +24133,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.rest-client-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** REST client with ID '${clientId}' does not exist"
-msgstr ""
+msgstr "**メッセージ:** REST クライアント ID '${clientId}' は存在しません"
 
 #: ../../source/reference/validation/codes/ivy.process.rest-client-not-selected.rst:6
 msgid "ivy.process.rest-client-not-selected"
@@ -24141,45 +24141,45 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.rest-client-not-selected.rst:8
 msgid "**Message:** Select a REST client or create one"
-msgstr ""
+msgstr "**メッセージ:** REST クライアントを選択するか、または 1 つを作成する"
 
 #: ../../source/reference/validation/codes/ivy.process.rest-parameter-required.rst:6
 msgid "ivy.process.rest-parameter-required"
-msgstr ""
+msgstr "ivy.process.rest-parameter-required (必須)"
 
 #: ../../source/reference/validation/codes/ivy.process.rest-parameter-required.rst:8
 #, python-brace-format
 msgid "**Message:** ${parameterType} '${parameter}' is required but not set"
-msgstr ""
+msgstr "**メッセージ:** ${parameterType} '${parameter}' が必要ですが、設定されていない"
 
 #: ../../source/reference/validation/codes/ivy.process.rest-parameter-required.rst:14
 msgid "The API definition marks this request parameter as required, but the activity does not assign it a value. The request will be incomplete and the remote service may reject it."
-msgstr ""
+msgstr "API 定義は、このリクエストパラメータを必要に応じてマークしますが、アクティビティは値を割り当てません。 不備を申し立て、リモートサービスは拒否する場合があります."
 
 #: ../../source/reference/validation/codes/ivy.process.rest-parameter-required.rst:18
 msgid "In the REST Client Activity's Parameters table, map the required parameter to a process value or another appropriate expression. Check the parameter name and type against the API definition. See :ref:`process-element-rest-client-activity`."
-msgstr ""
+msgstr "REST Client Activity のパラメータテーブルでは、必須パラメータをプロセス値または他の適切な式にマップします。 パラメータ名を確認し、API の定義に対してタイプします。 :ref:`process-element-rest-client-activity` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.process.rest-path-parameter-unused.rst:6
 msgid "ivy.process.rest-path-parameter-unused"
-msgstr ""
+msgstr "ivy.process.rest-path-parameter未使用"
 
 #: ../../source/reference/validation/codes/ivy.process.rest-path-parameter-unused.rst:8
 msgid "**Message:** Path parameter '${parameter}' is unused. Remove it or reference it in the path as {${parameter}}."
-msgstr ""
+msgstr "**Message:** Path パラメータ '${parameter}' は未使用です。 それを削除するか、または {${parameter}} としてパスで参照してください."
 
 #: ../../source/reference/validation/codes/ivy.process.rest-resource-not-specified.rst:6
 msgid "ivy.process.rest-resource-not-specified"
-msgstr ""
+msgstr "ivy.process.rest-resource-not-specified(アイビー)"
 
 #: ../../source/reference/validation/codes/ivy.process.rest-resource-not-specified.rst:8
 #, python-brace-format
 msgid "**Message:** Resource '${resource}' is not specified by the client"
-msgstr ""
+msgstr "**メッセージ:** リソース '${resource}' はクライアントで指定されていません"
 
 #: ../../source/reference/validation/codes/ivy.process.rest-resource-not-specified.rst:14
 msgid "The REST Client Activity's method and path do not resolve to a resource defined by the selected client. Without a matching resource specification, the Designer cannot validate the request against the API definition or provide its resource-specific assistance."
-msgstr ""
+msgstr "REST Client Activity のメソッドとパスは、選択したクライアントが定義するリソースに解決しません。 マッチングリソースの仕様がなければ、Designer は API の定義に対するリクエストを検証したり、リソース固有のサポートを提供したりできません."
 
 #: ../../source/reference/validation/codes/ivy.process.rest-resource-not-specified.rst:18
 msgid "Check that the correct client and path are selected. If the client is based on an OpenAPI definition, update or regenerate that definition and select the resource using the API Browser. See :ref:`process-element-rest-client-activity` and :ref:`rest-clients-configuration`."
@@ -24187,15 +24187,15 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.rest-response-validation.rst:6
 msgid "ivy.process.rest-response-validation"
-msgstr ""
+msgstr "ivy.process.rest応答評価"
 
 #: ../../source/reference/validation/codes/ivy.process.rest-response-validation.rst:14
 msgid "The configured error code for an unsuccessful REST response has a validation problem. This concerns the process's error handling configuration, not necessarily the response body or the remote service's response."
-msgstr ""
+msgstr "意図しない REST 応答の構成されたエラーコードは、検証問題があります。 これは、プロセスのエラー処理の設定を懸念します。, 必ずしも応答本体やリモートサービスの応答."
 
 #: ../../source/reference/validation/codes/ivy.process.rest-response-validation.rst:18
 msgid "Read the validation details and correct the error code in the REST Client Activity's response/error settings. See :ref:`process-element-rest-client-activity` for the response and error tabs, and :ref:`error-handling` for valid error-code usage."
-msgstr ""
+msgstr "バリデーションの詳細を読んで、REST Client Activity のレスポンス/エラー設定でエラーコードを修正します。 応答とエラータブの :ref:`process-element-rest-client-activity` と :ref:`error-handling` を参照して、有効なエラーコードの使用状況を確認します."
 
 #: ../../source/reference/validation/codes/ivy.process.result-type-not-found.rst:6
 msgid "ivy.process.result-type-not-found"
@@ -24208,7 +24208,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.role-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Permitted role '${role}' does not exist"
-msgstr ""
+msgstr "**メッセージ:** 許可されたロール '${role}' は存在しません"
 
 #: ../../source/reference/validation/codes/ivy.process.signal-code-invalid.rst:6
 msgid "ivy.process.signal-code-invalid"
@@ -24216,19 +24216,19 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.signal-code-macro-not-supported.rst:6
 msgid "ivy.process.signal-code-macro-not-supported"
-msgstr ""
+msgstr "ivy.process.signal-code-macro-not-サポート"
 
 #: ../../source/reference/validation/codes/ivy.process.signal-code-macro-not-supported.rst:8
 msgid "**Message:** Signal code must not have any macro expressions"
-msgstr ""
+msgstr "**メッセージ:** シグナルコードにはマクロの式がない"
 
 #: ../../source/reference/validation/codes/ivy.process.signal-code-macro-not-supported.rst:14
 msgid "This Signal Start Event requires a literal signal code; macro expressions are not supported in its code. A macro therefore cannot create a runtime-dependent listening code here."
-msgstr ""
+msgstr "このシグナル・スタート・イベントでは、リテラル・シグナル・コードが必要です。マクロ式はコードではサポートされていません。 そのため、マクロはランタイム依存のリスニングコードを作成することができません."
 
 #: ../../source/reference/validation/codes/ivy.process.signal-code-macro-not-supported.rst:18
 msgid "Use a static code or supported signal pattern. If a value must vary at runtime, use a common code and handle the varying value as signal data after the process starts. See :ref:`signal-receive-patterns` for matching patterns and :ref:`adaptive-case-management` for signal data."
-msgstr ""
+msgstr "静的コードまたはサポートされている信号パターンを使用します。 実行時に値が異なる場合は、共通コードを使用し、プロセスが開始した後に異なる値がシグナルデータとして処理されます。 シグナルデータのマッチングパターンと:ref:`adaptive-case-management`の:ref:`signal-receive-patterns`を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.process.signal-code-too-many-parts.rst:6
 msgid "ivy.process.signal-code-too-many-parts"
@@ -24237,15 +24237,15 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.signal-code-too-many-parts.rst:8
 #, python-brace-format
 msgid "**Message:** ${signalCode} has more than five parts, which may affect performance"
-msgstr ""
+msgstr "**メッセージ:** ${signalCode}は、パフォーマンスに影響を与える5つの部分以上を持っています"
 
 #: ../../source/reference/validation/codes/ivy.process.signal-code-too-many-parts.rst:14
 msgid "The signal code has more than five colon-separated parts. The code remains valid, but very deep codes can make signal matching less efficient. Signal codes are commonly used to describe an event hierarchy, while optional signal data can carry additional details."
-msgstr ""
+msgstr "シグナルコードには、コロンセパレート部分が5つ以上あります。 コードは有効ですが、非常に深いコードは信号の一致をより少ない有効作ることができます。 シグナルコードはイベント階層を記述するために一般的に使われますが、オプションの信号データは追加の詳細を運ぶことができます."
 
 #: ../../source/reference/validation/codes/ivy.process.signal-code-too-many-parts.rst:18
 msgid "Keep the code hierarchy concise and move extra identifiers or payload details into signal data where appropriate. For example, use ``order:canceled`` as the code and send the order ID as data. See :ref:`signal-receive-patterns` for code matching and :ref:`adaptive-case-management` for sending signals."
-msgstr ""
+msgstr "コード階層構造を保ち、追加の識別子やペイロードの詳細を適切な信号データに移動します。 例えば ``order:canceled` をコードとして使用し、注文 ID をデータとして送信します。 信号を送信するには、コードマッチングと:ref:`adaptive-case-management`の:ref:`signal-receive-patterns`を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.process.signature-too-long.rst:6
 msgid "ivy.process.signature-too-long"
@@ -24258,7 +24258,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.task-exception-start-not-found.rst:6
 msgid "ivy.process.task-exception-start-not-found"
-msgstr ""
+msgstr "ivy.process.task-exception-start-not-found の"
 
 #: ../../source/reference/validation/codes/ivy.process.task-exception-start-not-found.rst:8
 #, python-brace-format
@@ -24289,7 +24289,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.user-dialog-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** User Dialog '${userDialogId}' was not found"
-msgstr ""
+msgstr "**メッセージ:** ユーザーダイアログ '${userDialogId}' が見つかりませんでした"
 
 #: ../../source/reference/validation/codes/ivy.process.user-dialog-not-selected.rst:6
 msgid "ivy.process.user-dialog-not-selected"
@@ -24297,7 +24297,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.user-dialog-not-selected.rst:8
 msgid "**Message:** No User Dialog is specified; an automatic dialog will be shown"
-msgstr ""
+msgstr "**メッセージ:** ユーザーダイアログは指定されません。自動ダイアログが表示されます"
 
 #: ../../source/reference/validation/codes/ivy.process.user-dialog-start-method-name-missing.rst:6
 msgid "ivy.process.user-dialog-start-method-name-missing"
@@ -24309,30 +24309,30 @@ msgstr "**メッセージ:** ユーザーダイアログ開始要素に開始メ
 
 #: ../../source/reference/validation/codes/ivy.process.user-dialog-start-not-found.rst:6
 msgid "ivy.process.user-dialog-start-not-found"
-msgstr ""
+msgstr "ivy.process.user-dialog-start-not-found の"
 
 #: ../../source/reference/validation/codes/ivy.process.user-dialog-start-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Start '${callSignature}' not found"
-msgstr ""
+msgstr "**メッセージ:** '${callSignature}' が見つかりません"
 
 #: ../../source/reference/validation/codes/ivy.process.web-content-page-not-found.rst:6
 msgid "ivy.process.web-content-page-not-found"
-msgstr ""
+msgstr "ivy.process.web-content-page-not-found の使い方"
 
 #: ../../source/reference/validation/codes/ivy.process.web-content-page-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Page '${path}' in webContent does not exist"
-msgstr ""
+msgstr "**メッセージ:** Webコンテンツの「${path}」のページは存在しません"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-not-found.rst:6
 msgid "ivy.process.web-service-not-found"
-msgstr ""
+msgstr "ivy.process.web-service-not-found の使い方"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Web service '${configId}' does not exist"
-msgstr ""
+msgstr "**メッセージ:** Webサービス '${configId}' は存在しません"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-not-selected.rst:6
 msgid "ivy.process.web-service-not-selected"
@@ -24340,7 +24340,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-not-selected.rst:8
 msgid "**Message:** Select a web service or create one"
-msgstr ""
+msgstr "**メッセージ:** ウェブサービスを選択するか、または 1 つを作成する"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-operation-empty.rst:6
 msgid "ivy.process.web-service-operation-empty"
@@ -24352,25 +24352,25 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-operation-not-found.rst:6
 msgid "ivy.process.web-service-operation-not-found"
-msgstr ""
+msgstr "ivy.process.web-service-operation-not-found の"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-operation-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Web service operation '${operationName}' does not exist"
-msgstr ""
+msgstr "**メッセージ:** Webサービス運用 '${operationName}' は存在しません"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-parameter-type-invalid.rst:6
 msgid "ivy.process.web-service-parameter-type-invalid"
-msgstr ""
+msgstr "ivy.process.webサービスパラメータ型無効"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-parameter-type-invalid.rst:8
 #, python-brace-format
 msgid "**Message:** ${readableIdentifier} has type ${invalidType}, which cannot be used as a web service parameter. ${hint}"
-msgstr ""
+msgstr "**メッセージ:** ${readableIdentifier} は web サービスパラメーターとして使用できない ${invalidType} をタイプします。 ${hint}"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-parameter-type-invalid.rst:14
 msgid "This validation applies to Web Service Process Start input parameters and to fields in their Data Classes. The validator checks nested Data Class fields as well, so the unsupported type may be in an attribute rather than the top-level parameter."
-msgstr ""
+msgstr "この検証は、Web Service Process Start 入力パラメータとデータクラス内のフィールドに適用されます。 バリデータはネストされたData Classフィールドもチェックします。そのため、未サポートタイプはトップレベルのパラメータではなく属性にすることができます."
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-parameter-type-invalid.rst:18
 msgid "Follow the replacement suggested in the validation message. See :ref:`Web Service Process Start <process-element-web-service-process-start>` for the supported input parameter types and examples."
@@ -24378,7 +24378,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-port-empty.rst:6
 msgid "ivy.process.web-service-port-empty"
-msgstr ""
+msgstr "ivy.process.webサービス-port-empty"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-port-empty.rst:8
 msgid "**Message:** The web service port definition is empty"
@@ -24386,12 +24386,12 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-port-not-found.rst:6
 msgid "ivy.process.web-service-port-not-found"
-msgstr ""
+msgstr "ivy.process.web-service-port-not-found の"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-port-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Web service port '${portName}' does not exist"
-msgstr ""
+msgstr "**メッセージ:** Webサービスポート '${portName}' は存在しません"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-process-implementation-info.rst:6
 msgid "ivy.process.web-service-process-implementation-info"
@@ -24399,7 +24399,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-process-implementation-info.rst:8
 msgid "**Message:** This web service process is implemented by a custom Java file in the src folder, which is maintained by the developer"
-msgstr ""
+msgstr "**メッセージ:** このWebサービスプロセスは、srcフォルダ内のカスタムJavaファイルによって実装され、開発者によって維持されます"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-process-name-invalid.rst:6
 msgid "ivy.process.web-service-process-name-invalid"
@@ -24408,24 +24408,24 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.process.web-service-process-name-invalid.rst:8
 #, python-brace-format
 msgid "**Message:** The fully qualified web service name '${webServiceName}' is not a valid Java class name, (e.g. ch.ivy.team.WebservieName)"
-msgstr ""
+msgstr "**メッセージ:** 完全修飾されたウェブサービス名 '${webServiceName}' は、有効な Java クラス名ではなく、(例えば ch.ivy.team です。 サイトマップ"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-process-name-not-defined.rst:6
 msgid "ivy.process.web-service-process-name-not-defined"
-msgstr ""
+msgstr "ivy.process.web-service-process-name-not-defined(未定義)"
 
 #: ../../source/reference/validation/codes/ivy.process.web-service-process-name-not-defined.rst:8
 msgid "**Message:** The fully qualified web service name must be defined (e.g. ch.ivy.team.WebservieName)"
-msgstr ""
+msgstr "**メッセージ:** 完全修飾されたWebサービス名は、(例:ch.ivy.team) を定義する必要があります。 サイトマップ"
 
 #: ../../source/reference/validation/codes/ivy.restclient.duplicate-key-in-project.rst:6
 msgid "ivy.restclient.duplicate-key-in-project"
-msgstr ""
+msgstr "ivy.restclient.duplicate-key-inプロジェクト"
 
 #: ../../source/reference/validation/codes/ivy.restclient.duplicate-key-in-project.rst:8
 #, python-brace-format
 msgid "**Message:** The REST client key '${key}' is duplicated in project '${project}'"
-msgstr ""
+msgstr "**メッセージ:** REST クライアントキー '${key}' は、プロジェクト '${project}' で複製されます"
 
 #: ../../source/reference/validation/codes/ivy.restclient.duplicate-key-in-project.rst:14
 msgid "REST client keys identify the client configuration used by a process. More than one client in the same project has the same key, so references to that key may be ambiguous."
@@ -24446,11 +24446,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.restclient.duplicate-key-in-unrelated-project.rst:14
 msgid "The same REST client key is defined in another project that is not related by project dependencies. In related projects, the dependency hierarchy determines which project configuration takes precedence, so the key has a clear result. Unrelated projects have no such precedence order, so Axon Ivy cannot determine which client configuration will be used at runtime."
-msgstr ""
+msgstr "同じ REST クライアント キーは、プロジェクト依存関係に関係しない別のプロジェクトで定義されます。 関連するプロジェクトでは、依存性階層は、プロジェクト構成が優先されるかを決定します。そのため、キーには明確な結果があります。 非関連プロジェクトではこのような優先順位がないので、Axon Ivyは実行時にどのクライアントの設定が使用されるかを判断できません."
 
 #: ../../source/reference/validation/codes/ivy.restclient.duplicate-key-in-unrelated-project.rst:18
 msgid "Give the REST clients unique keys across unrelated projects. If one project is intended to override another, establish the appropriate project dependency so precedence is defined. If you change a key, update any process configuration that refers to it."
-msgstr ""
+msgstr "REST クライアントに関連のないプロジェクトを横断する独自のキーを与えます。 1つのプロジェクトが別のプロジェクトを上書きするように意図されている場合は、適切なプロジェクト依存性を確立するので、優先順位が定義されます。 キーを変更した場合は、参照するプロセス設定を更新します."
 
 #: ../../source/reference/validation/codes/ivy.restclient.feature.class-not-accessible.rst:6
 msgid "ivy.restclient.feature.class-not-accessible"
@@ -24459,11 +24459,11 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.restclient.feature.class-not-accessible.rst:8
 #, python-brace-format
 msgid "**Message:** REST client feature class '${className}' is not accessible"
-msgstr ""
+msgstr "**メッセージ:** REST クライアント機能クラス '${className}' はアクセスできません"
 
 #: ../../source/reference/validation/codes/ivy.restclient.feature.class-not-accessible.rst:14
 msgid "The configured REST client feature class is not available to the project Java index. The REST client cannot register this extension, so its functionality will not be applied to calls using this client."
-msgstr ""
+msgstr "設定された REST クライアント機能クラスは、プロジェクト Java インデックスでは利用できません。 REST クライアントは、この拡張機能を登録することはできません。そのため、このクライアントを使用してコールする機能は適用されません."
 
 #: ../../source/reference/validation/codes/ivy.restclient.feature.class-not-accessible.rst:18
 msgid "Check the configured fully qualified class name and ensure the class is available on the project's classpath, for example in the project source or a referenced library. See :ref:`rest-clients-configuration` for the REST client's Features section."
@@ -24476,15 +24476,15 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.restclient.feature.default-constructor-missing.rst:8
 #, python-brace-format
 msgid "**Message:** REST client feature '${className}' has no accessible default constructor"
-msgstr ""
+msgstr "**Message:** REST クライアント機能 '${className}' がアクセス可能なデフォルトコンストラクタがない"
 
 #: ../../source/reference/validation/codes/ivy.restclient.feature.default-constructor-missing.rst:14
 msgid "Axon Ivy creates the configured REST client feature when it registers the feature with the client. The class therefore needs an accessible default (no-argument) constructor."
-msgstr ""
+msgstr "Axon Ivy は、クライアントで機能を登録する際に設定された REST クライアント機能を作成します。 したがって、クラスはアクセス可能なデフォルト(引数なし)コンストラクタを必要とします."
 
 #: ../../source/reference/validation/codes/ivy.restclient.feature.default-constructor-missing.rst:18
 msgid "Add an accessible no-argument constructor, or select a feature class that provides one. See :ref:`rest-clients-configuration` for the feature requirements."
-msgstr ""
+msgstr "アクセシブルなno-argumentコンストラクタを追加、または1つの機能クラスを選択します。 機能要件の :ref:`rest-clients-configuration` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.restclient.feature.not-jax-rs-component.rst:6
 msgid "ivy.restclient.feature.not-jax-rs-component"
@@ -24497,24 +24497,24 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.restclient.feature.not-jax-rs-component.rst:14
 msgid "REST client features are registered as JAX-RS components. A class that does not implement a supported JAX-RS contract cannot be registered, so its feature behavior will not be available to REST calls."
-msgstr ""
+msgstr "REST クライアント機能は、JAX-RS コンポーネントとして登録されています。 サポートされているJAX-RS契約を実装していないクラスは登録できませんので、その機能はREST呼び出しでは利用できません."
 
 #: ../../source/reference/validation/codes/ivy.restclient.feature.not-jax-rs-component.rst:18
 msgid "Implement a supported JAX-RS extension interface, such as ``jakarta.ws.rs.core.Feature``, and select that class in the REST client's Features section. See :ref:`rest-clients-configuration` for the supported interfaces."
-msgstr ""
+msgstr "``jakarta.ws.rs.core など、サポートされている JAX-RS 拡張インタフェースを実装します。 Feature`` は、REST クライアントの機能セクションでそのクラスを選択します。 サポートされているインタフェースの :ref:`rest-clients-configuration` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.restclient.key-not-sanitized.rst:6
 msgid "ivy.restclient.key-not-sanitized"
-msgstr ""
+msgstr "ivy.restclient.key非sanitized"
 
 #: ../../source/reference/validation/codes/ivy.restclient.key-not-sanitized.rst:8
 #, python-brace-format
 msgid "**Message:** The REST client key '${key}' is not sanitized. Use '${sanitizedKey}' instead to avoid potential issues."
-msgstr ""
+msgstr "**メッセージ:** REST クライアントキー '${key}' は sanitized ではありません。 潜在的な問題を避ける代わりに '${sanitizedKey}' を使用します."
 
 #: ../../source/reference/validation/codes/ivy.restclient.key-not-sanitized.rst:14
 msgid "REST client keys are used to identify clients in configuration and should contain only letters, numbers, hyphens, or underscores. Spaces are converted to hyphens, accented letters are normalized, and other characters are removed during sanitization. The suggested key shows the sanitized result."
-msgstr ""
+msgstr "REST クライアントキーは、クライアントの構成を識別するために使用され、文字、数字、ハイフン、またはアンダースコアのみを含む必要があります。 スペースはハイフンに変換され、アクセント付き文字は正規化され、サニタイズ時に他の文字は削除されます。 提案されたキーはsanitizedの結果を示します."
 
 #: ../../source/reference/validation/codes/ivy.restclient.key-not-sanitized.rst:18
 msgid "Change the REST client key to the suggested sanitized value. If you change the key, update any process configuration that refers to it."
@@ -24527,7 +24527,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.restclient.uri-invalid.rst:8
 #, python-brace-format
 msgid "**Message:** The REST client URI '${uri}' is invalid. Syntax error at position '${position}'."
-msgstr ""
+msgstr "**メッセージ:** REST クライアント URI '${uri}' は無効です。 '${position}' の位置の構文エラー."
 
 #: ../../source/reference/validation/codes/ivy.role.member-not-found.rst:6
 msgid "ivy.role.member-not-found"
@@ -24545,11 +24545,11 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.role.parent-mismatch-across-projects.rst:8
 #, python-brace-format
 msgid "**Message:** Role '${role}' is defined in multiple projects with different parent roles. Use '${otherParent}' instead of '${parent}' to make the definitions consistent."
-msgstr ""
+msgstr "**メッセージ:** ロール '${role}' は、異なる親ロールを持つ複数のプロジェクトで定義されます。 '${parent} の代わりに '${otherParent}' を使用して、定義を一貫性のあるものにします."
 
 #: ../../source/reference/validation/codes/ivy.role.parent-mismatch-across-projects.rst:14
 msgid "The same Role is defined in multiple projects with different parent Roles. This creates inconsistent role hierarchies and can lead to different inheritance behavior depending on which definition is used."
-msgstr ""
+msgstr "同じロールは、異なる親ロールで複数のプロジェクトで定義されます。 これは、矛盾するロール階層を作成し、どの定義が使用されるかに応じて異なる相続行動につながることができます."
 
 #: ../../source/reference/validation/codes/ivy.role.parent-mismatch-across-projects.rst:18
 msgid "Use the same parent Role for this Role in every project where it is defined."
@@ -24562,7 +24562,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.role.parent-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Role '${role}' has an unknown parent '${parent}'"
-msgstr ""
+msgstr "**メッセージ:** ロール '${role}' は未知の親 '${parent}' を持っています"
 
 #: ../../source/reference/validation/codes/ivy.user.role-not-defined.rst:6
 msgid "ivy.user.role-not-defined"
@@ -24575,7 +24575,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.user.user-defined-in-other-project.rst:6
 msgid "ivy.user.user-defined-in-other-project"
-msgstr ""
+msgstr "ivy.user.user-defined-in-otherプロジェクト"
 
 #: ../../source/reference/validation/codes/ivy.user.user-defined-in-other-project.rst:8
 #, python-brace-format
@@ -24584,11 +24584,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.user.user-defined-in-other-project.rst:14
 msgid "The same login name is configured as a user in another project. These project user definitions are test users for Designer simulation, not engine accounts, but duplicate definitions can become confusing if their passwords, roles, or properties differ."
-msgstr ""
+msgstr "同じログイン名は、別のプロジェクトでユーザーとして設定されます。 これらのプロジェクトユーザー定義は、開発者のシミュレーション、エンジンアカウントではなく、重複定義は、パスワード、ロール、プロパティが異なる場合に混乱する可能性があります."
 
 #: ../../source/reference/validation/codes/ivy.user.user-defined-in-other-project.rst:18
 msgid "Use distinct usernames for different test users, or remove a redundant definition. If the same test user is intentionally configured in multiple projects, check that each definition has the intended roles and properties; this is a warning about project test-user configuration, not a deployed Engine user conflict. See the :ref:`Test User Editor <test-user-editor>` documentation."
-msgstr ""
+msgstr "異なるテストユーザの異なるユーザー名を使用して、または冗長定義を削除します。 同じテストユーザが複数のプロジェクトで意図的に設定されている場合は、各定義に意図したロールとプロパティがあることを確認してください。これは、デプロイされたエンジンユーザーコンフリクトではなく、プロジェクトテストユーザー構成に関する警告です。 :ref:`Test User Editor <test-user-editor>` のドキュメントを参照してください."
 
 #: ../../source/reference/validation/codes/ivy.variable.duplicate-key.rst:6
 msgid "ivy.variable.duplicate-key"
@@ -24597,15 +24597,15 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.variable.duplicate-key.rst:8
 #, python-brace-format
 msgid "**Message:** Variable '${variable}' is defined multiple times in variables.yaml"
-msgstr ""
+msgstr "**メッセージ:** 変数 '${variable}' は変数の複数の回定義されます。 ログイン"
 
 #: ../../source/reference/validation/codes/ivy.variable.duplicate-key.rst:14
 msgid "Variable keys in the same ``variables.yaml`` file must be unique, ignoring letter case. For example, ``databaseUrl`` and ``DATABASEURL`` are treated as the same key."
-msgstr ""
+msgstr "同じ`variables.yaml` の変数キーは、文字ケースを無視して、ユニークでなければなりません。 たとえば ``databaseUrl` と ``DATABASEURL`` は同じキーとして扱われます."
 
 #: ../../source/reference/validation/codes/ivy.variable.duplicate-key.rst:18
 msgid "Remove the duplicate definition or rename one Variable so its key is unique, including when compared without regard to capitalization."
-msgstr ""
+msgstr "重複定義を削除したり、変数の名前を変更したりするので、そのキーは、資本化に関しても比較するときに、ユニークです."
 
 #: ../../source/reference/validation/codes/ivy.variable.duplicate-key-in-unrelated-project.rst:6
 msgid "ivy.variable.duplicate-key-in-unrelated-project"
@@ -24618,11 +24618,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.variable.duplicate-key-in-unrelated-project.rst:14
 msgid "The same Variable key is defined in this project and in another project that is not related by project dependencies. In related projects, the dependency hierarchy determines which project's variable configuration takes precedence, so the lookup has a clear result. Unrelated projects have no such precedence order, so Ivy cannot determine which variable value will be used at runtime."
-msgstr ""
+msgstr "同じ変数キーは、このプロジェクトで定義され、プロジェクト依存関係に関係しない別のプロジェクトで定義されます。 関連するプロジェクトでは、依存関係の階層は、プロジェクトの変数構成が優先されるかを決定します。そのため、ルックアップには明確な結果があります。 非関連プロジェクトではこのような優先順位がないので、Ivyはランタイムでどの変数値を使うかを判断できません."
 
 #: ../../source/reference/validation/codes/ivy.variable.duplicate-key-in-unrelated-project.rst:18
 msgid "Give variables unique keys across unrelated projects. If one project is intended to override another, establish the appropriate project dependency so precedence is defined."
-msgstr ""
+msgstr "関係のないプロジェクトを渡る変数に独特なキーを与えます。 1つのプロジェクトが別のプロジェクトを上書きするように意図されている場合は、適切なプロジェクト依存性を確立するので、優先順位が定義されます."
 
 #: ../../source/reference/validation/codes/ivy.variable.empty-value.rst:6
 msgid "ivy.variable.empty-value"
@@ -24631,7 +24631,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.variable.empty-value.rst:8
 #, python-brace-format
 msgid "**Message:** Variable '${variable}' has no value. Initialize it with a default value."
-msgstr ""
+msgstr "**メッセージ:** 変数 '${variable}' は値がありません。 デフォルト値で初期化します."
 
 #: ../../source/reference/validation/codes/ivy.variable.invalid-key-info.rst:6
 msgid "ivy.variable.invalid-key-info"
@@ -24641,7 +24641,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.variable.invalid-key-warning.rst:8
 #, python-brace-format
 msgid "**Message:** Variable '${variable}' contains a character that makes it unable to be accessed using \"ivy.var.<variable>\": ${details}"
-msgstr ""
+msgstr "**メッセージ:** 変数 '${variable}' には \"ivy.var.<variable>\" を使用してアクセスできない文字が含まれています: ${details}"
 
 #: ../../source/reference/validation/codes/ivy.variable.invalid-key-info.rst:14
 msgid "A hyphen is allowed in a Variable key, but it is not valid in the ``ivy.var.<variable>`` dot-property syntax."
@@ -24649,19 +24649,19 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.variable.invalid-key-info.rst:18
 msgid "Replace the hyphen with an underscore if the Variable must be accessed using ``ivy.var.<variable>``."
-msgstr ""
+msgstr "変数が ``ivy.var.<variable>` を使用してアクセスする必要がある場合、ハイフンをアンダースコアで置換します."
 
 #: ../../source/reference/validation/codes/ivy.variable.invalid-key-warning.rst:6
 msgid "ivy.variable.invalid-key-warning"
-msgstr ""
+msgstr "ivy.variable.invalidキー警告"
 
 #: ../../source/reference/validation/codes/ivy.variable.invalid-key-warning.rst:14
 msgid "The Variable key contains characters outside the supported key format or is a reserved Java keyword. It cannot be accessed reliably using the ``ivy.var.<variable>`` syntax."
-msgstr ""
+msgstr "変数キーは、サポートされているキーフォーマットの外にある文字や、予約済みJavaキーワードです。 ``ivy.var.<variable>` 構文を使用して確実にアクセスできません."
 
 #: ../../source/reference/validation/codes/ivy.variable.invalid-key-warning.rst:18
 msgid "Rename the key to begin with a letter and use only letters, digits, or underscores. Do not use a Java keyword as the key."
-msgstr ""
+msgstr "文字で始まるキーの名前を変更し、文字、数字、またはアンダースコアのみを使用します。 Java キーワードをキーとして使用しないでください."
 
 #: ../../source/reference/validation/codes/ivy.variable.namespace-conflict.rst:6
 msgid "ivy.variable.namespace-conflict"
@@ -24670,7 +24670,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.variable.namespace-conflict.rst:8
 #, python-brace-format
 msgid "**Message:** Variable '${key}' conflicts with namespaced variable '${namespaceKey}'. Both resolve to the same access path (ivy.var.${key}), causing ambiguous resolution."
-msgstr ""
+msgstr "**メッセージ:** 変数 '${key}' は、名前空間変数 '${namespaceKey}' と衝突します。 両方とも同じアクセスパス(ivy.var.${key})に解決し、あいまいな解像度を引き起こします."
 
 #: ../../source/reference/validation/codes/ivy.variable.namespace-conflict.rst:14
 msgid "An underscore in a Variable key is interpreted as a namespace separator. For example, ``mail_server`` and ``mail.server`` resolve to the same access path, so using both makes Variable lookup ambiguous."
@@ -24678,7 +24678,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.variable.namespace-conflict.rst:18
 msgid "Rename one of the Variables so replacing underscores with namespace separators does not produce another Variable's key."
-msgstr ""
+msgstr "変数の1つの名前を変更し、名前空間区切り文字でアンダースコアを置き換えると、別の変数のキーは生成されません."
 
 #: ../../source/reference/validation/codes/ivy.variable.namespace-conflict-in-other-project.rst:6
 msgid "ivy.variable.namespace-conflict-in-other-project"
@@ -24687,50 +24687,50 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.variable.namespace-conflict-in-other-project.rst:8
 #, python-brace-format
 msgid "**Message:** Variable '${key}' conflicts with namespaced variable '${namespaceKey}' in project '${project}'. Both resolve to the same access path (ivy.var.${key}), causing ambiguous resolution."
-msgstr ""
+msgstr "**メッセージ:** 変数 '${key}' は、プロジェクト '${namespaceKey}' で名前空間変数 '${namespaceKey}' と衝突します。 両方とも同じアクセスパス(ivy.var.${key})に解決し、あいまいな解像度を引き起こします."
 
 #: ../../source/reference/validation/codes/ivy.variable.namespace-conflict-in-other-project.rst:14
 msgid "An underscore-based Variable key in this project resolves to the same access path as a dot-separated key in another project. Runtime lookup can therefore be ambiguous across the projects."
-msgstr ""
+msgstr "このプロジェクトのアンダースコアベース変数キーは、別のプロジェクトで同じアクセスパスとして解決します。 したがって、ランタイムルックアップはプロジェクト全体であいまいです."
 
 #: ../../source/reference/validation/codes/ivy.variable.namespace-conflict-in-other-project.rst:18
 msgid "Rename one of the conflicting Variables. Check related and unrelated projects for keys that differ only by underscores versus namespace separators."
-msgstr ""
+msgstr "競合変数の1つの名前を変更します。 アンダースコアと名前空間の分離器と異なるキーの関連および関連しないプロジェクトを確認してください."
 
 #: ../../source/reference/validation/codes/ivy.variable.unencrypted-password.rst:6
 msgid "ivy.variable.unencrypted-password"
-msgstr ""
+msgstr "ivy.variable.unencryptedパスワード"
 
 #: ../../source/reference/validation/codes/ivy.variable.unencrypted-password.rst:8
 #, python-brace-format
 msgid "**Message:** Variable '${variable}' is a password but its value is not encrypted. Use \"${encryptionSyntax}\" to encrypt it."
-msgstr ""
+msgstr "**メッセージ:** 変数 '${variable}' はパスワードですが、その値は暗号化されません。 \"${encryptionSyntax}\" を使用して暗号化します."
 
 #: ../../source/reference/validation/codes/ivy.variable.unencrypted-password.rst:14
 msgid "The Variable is marked as a password, but its configured value is plain text. Anyone who can read the project configuration or its source-control history may be able to see the password."
-msgstr ""
+msgstr "変数はパスワードとしてマークされますが、その設定された値はプレーンテキストです。 プロジェクトの構成やソース制御履歴が読み取れる方は、パスワードが確認できます."
 
 #: ../../source/reference/validation/codes/ivy.variable.unencrypted-password.rst:18
 #, python-brace-format
 msgid "Encrypt the value using the ``${encrypt:<value>}`` syntax shown in the message. Keep the Variable's password metadata enabled."
-msgstr ""
+msgstr "メッセージに示す ``${encrypt:<value>}` の構文を使用して値を暗号化します。 変数のパスワードメタデータを有効にします."
 
 #: ../../source/reference/validation/codes/ivy.webserviceclient.duplicate-key-in-project.rst:6
 msgid "ivy.webserviceclient.duplicate-key-in-project"
-msgstr ""
+msgstr "ivy.webserviceclient.duplicate-key-inプロジェクト"
 
 #: ../../source/reference/validation/codes/ivy.webserviceclient.duplicate-key-in-project.rst:8
 #, python-brace-format
 msgid "**Message:** The web service client key '${key}' is duplicated in project '${project}'"
-msgstr ""
+msgstr "**メッセージ:** ウェブサービスクライアントキー '${key}' は、プロジェクト '${project}' で複製されます"
 
 #: ../../source/reference/validation/codes/ivy.webserviceclient.duplicate-key-in-project.rst:14
 msgid "Web service client keys identify client configurations used by processes. More than one client in the same project has the same key, so references to that key may be ambiguous."
-msgstr ""
+msgstr "Web サービス クライアント キーは、プロセスで使用されるクライアント構成を識別します。 同じプロジェクトで複数のクライアントが同じキーを持っているので、そのキーを参照することはあいまいかもしれません."
 
 #: ../../source/reference/validation/codes/ivy.webserviceclient.duplicate-key-in-project.rst:18
 msgid "Give each web service client in the project a unique key. Update any process configuration that refers to a key you changed."
-msgstr ""
+msgstr "プロジェクト内の各Webサービスクライアントに一意のキーを付与します。 変更したキーを参照するプロセス設定を更新します."
 
 #: ../../source/reference/validation/codes/ivy.webserviceclient.duplicate-key-in-unrelated-project.rst:6
 msgid "ivy.webserviceclient.duplicate-key-in-unrelated-project"
@@ -24739,32 +24739,32 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.webserviceclient.duplicate-key-in-unrelated-project.rst:8
 #, python-brace-format
 msgid "**Message:** The web service client key '${key}' is also defined in a not dependent project '${project}'. It is not defined which client is used at runtime."
-msgstr ""
+msgstr "**メッセージ:** ウェブサービスクライアントキー '${key}' も依存しないプロジェクト '${project}' で定義されます。 実行時に使用しているクライアントは定義されません."
 
 #: ../../source/reference/validation/codes/ivy.webserviceclient.duplicate-key-in-unrelated-project.rst:14
 msgid "The same web service client key is defined in another project that is not related by project dependencies. Axon Ivy checks these projects too because both definitions may become visible together when projects are used or connected."
-msgstr ""
+msgstr "同じWebサービスクライアントキーは、プロジェクト依存関係に関係しない別のプロジェクトで定義されます。 Axon Ivyは、プロジェクトが使用または接続したときに両方の定義が一緒に表示される可能性があるため、これらのプロジェクトもチェックします."
 
 #: ../../source/reference/validation/codes/ivy.webserviceclient.duplicate-key-in-unrelated-project.rst:18
 msgid "Choose a unique key for one of the web service clients. If you change a key, update any process configuration that refers to it."
-msgstr ""
+msgstr "ウェブサービスクライアントの1つのユニークなキーを選択します。 キーを変更した場合は、参照するプロセス設定を更新します."
 
 #: ../../source/reference/validation/codes/ivy.webserviceclient.key-not-sanitized.rst:6
 msgid "ivy.webserviceclient.key-not-sanitized"
-msgstr ""
+msgstr "ivy.webserviceclient.key-not-sanitized(アイビー)"
 
 #: ../../source/reference/validation/codes/ivy.webserviceclient.key-not-sanitized.rst:8
 #, python-brace-format
 msgid "**Message:** The web service client key '${key}' is not sanitized. Use '${sanitizedKey}' instead to avoid potential issues"
-msgstr ""
+msgstr "**メッセージ:** Webサービスクライアントキー'${key}'は、許可されていません。 潜在的な問題を回避する代わりに '${sanitizedKey}' を使用します"
 
 #: ../../source/reference/validation/codes/ivy.webserviceclient.key-not-sanitized.rst:14
 msgid "Web service client keys are used to identify clients in configuration and should contain only letters, numbers, hyphens, or underscores. Spaces are converted to hyphens, accented letters are normalized, and other characters are removed during sanitization. The suggested key shows the sanitized result."
-msgstr ""
+msgstr "Webサービスクライアントキーは、クライアントの構成を識別するために使用され、文字、数字、ハイフン、またはアンダースコアのみを含む必要があります。 スペースはハイフンに変換され、アクセント付き文字は正規化され、サニタイズ時に他の文字は削除されます。 提案されたキーはsanitizedの結果を示します."
 
 #: ../../source/reference/validation/codes/ivy.webserviceclient.key-not-sanitized.rst:18
 msgid "Change the web service client key to the suggested sanitized value. If you change the key, update any process configuration that refers to it."
-msgstr ""
+msgstr "Web サービスのクライアント キーを、提案された sanitized 値に変更します。 キーを変更した場合は、参照するプロセス設定を更新します."
 
 #: ../../source/reference/validation/codes/ivy.xhtml.boolean.invalid-value.rst:6
 msgid "ivy.xhtml.boolean.invalid-value"
@@ -24773,7 +24773,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.boolean.invalid-value.rst:8
 #, python-brace-format
 msgid "**Message:** Invalid value '${value}' for boolean attribute; expected 'true' or 'false'"
-msgstr ""
+msgstr "**メッセージ:** boolean 属性の無効値 '${value}'; 期待される 'true' または 'false'"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.converter-id.missing-scope.rst:6
 msgid "ivy.xhtml.converter-id.missing-scope"
@@ -24786,12 +24786,12 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.converter-id.missing-scope.rst:14
 msgid "The converter has no CDI scope, so the container cannot manage its lifecycle as a CDI bean. This is required for a managed converter."
-msgstr ""
+msgstr "コンバーターは CDI スコープを持たないため、コンテナは CDI ビーンとしてライフサイクルを管理できません。 管理されたコンバーターに必要です."
 
 #: ../../source/reference/validation/codes/ivy.xhtml.converter-id.missing-scope.rst:18
 #: ../../source/reference/validation/codes/ivy.xhtml.validator-id.missing-scope.rst:18
 msgid "Add a suitable scope annotation, such as ``@RequestScoped`` or ``@ApplicationScoped``. See :ref:`validation-code-ivy.java-index.scope-missing` and :ref:`html-dialog-managed-beans`."
-msgstr ""
+msgstr "``@RequestScoped`` や ``@ApplicationScoped`` など、適切なスコープアノテーションを追加します。 :ref:`validation-code-ivy.java-index.scope-missing` と :ref:`html-dialog-managed-beans` を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.xhtml.converter-id.not-found.rst:6
 msgid "ivy.xhtml.converter-id.not-found"
@@ -24804,15 +24804,15 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.converter-id.not-found.rst:14
 msgid "The converter ID used in the XHTML page does not identify a converter available to the application. The value cannot be converted as configured, which can prevent a form value from being processed correctly."
-msgstr ""
+msgstr "XHTMLページで使用されるコンバータIDは、アプリケーションに利用可能なコンバータを識別しません。 フォームの値が正しく処理されるのを防ぐことができます."
 
 #: ../../source/reference/validation/codes/ivy.xhtml.converter-id.not-found.rst:18
 msgid "Check the converter ID in the page against the ID declared by the converter, and make sure its class is available to the project. If you intended to use a built-in converter, use the appropriate JSF converter ID."
-msgstr ""
+msgstr "コンバーターが宣言したIDに対してページ内のコンバーター ID をチェックし、そのクラスがプロジェクトに利用できることを確認してください。 組み込みコンバーターを使用する場合は、適切なJSFコンバーター ID を使用します."
 
 #: ../../source/reference/validation/codes/ivy.xhtml.converter-id.not-managed.rst:6
 msgid "ivy.xhtml.converter-id.not-managed"
-msgstr ""
+msgstr "ivy.xhtml.converter-id.not-managed"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.converter-id.not-managed.rst:8
 #, python-brace-format
@@ -24821,11 +24821,11 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.converter-id.not-managed.rst:14
 msgid "The converter is not configured for CDI-managed creation. Without managed creation, CDI injection and other managed behavior in the converter are not available."
-msgstr ""
+msgstr "コンバーターは CDI 管理された作成のために構成されません。 管理された作成なしで、CDIの注入およびコンバーターの他の管理された行動は利用できません."
 
 #: ../../source/reference/validation/codes/ivy.xhtml.converter-id.not-managed.rst:18
 msgid "Set ``managed = true`` on the converter's ``@FacesConverter`` annotation. See :ref:`validation-code-ivy.java-index.managed-property-missing` for an example."
-msgstr ""
+msgstr "コンバーターの ``@FacesConverter`` アノテーションで ``managed = true` を設定します。 例の:ref:`validation-code-ivy.java-index.managed-property-missing`を参照してください."
 
 #: ../../source/reference/validation/codes/ivy.xhtml.define.invalid-parameter.rst:6
 msgid "ivy.xhtml.define.invalid-parameter"
@@ -24834,11 +24834,11 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.define.invalid-parameter.rst:8
 #, python-brace-format
 msgid "**Message:** No corresponding insert tag was found for '${value}'"
-msgstr ""
+msgstr "**メッセージ:** '${value}' で対応するインサートタグが見つかりませんでした"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.define.missing-template.rst:6
 msgid "ivy.xhtml.define.missing-template"
-msgstr ""
+msgstr "ivy.xhtml.define.missingテンプレート"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.define.missing-template.rst:8
 msgid "**Message:** No template was found"
@@ -24851,24 +24851,24 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.define.template-not-found.rst:8
 #, python-brace-format
 msgid "**Message:** Could not resolve template '${path}'"
-msgstr ""
+msgstr "**メッセージ:**テンプレート'${path}'を解決できません"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.duplicate-param.detected.rst:6
 msgid "ivy.xhtml.duplicate-param.detected"
-msgstr ""
+msgstr "ivy.xhtml.duplicate-param.detected ディレクティブ"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.duplicate-param.detected.rst:8
 #, python-brace-format
 msgid "**Message:** Duplicate parameter '${value}'"
-msgstr ""
+msgstr "**メッセージ:** 重複パラメータ '${value}'"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.co-uri-argument-empty.rst:6
 msgid "ivy.xhtml.el.co-uri-argument-empty"
-msgstr ""
+msgstr "ivy.xhtml.el.co-uri-argument-empty(イビー)"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.co-uri-argument-empty.rst:8
 msgid "**Message:** The URI parameter of method co(...) must not be empty"
-msgstr ""
+msgstr "**メッセージ:** メソッドco(...)の URI パラメータは空でなければなりません"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.co-uri-argument-not-string.rst:6
 msgid "ivy.xhtml.el.co-uri-argument-not-string"
@@ -24876,7 +24876,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.co-uri-argument-not-string.rst:8
 msgid "**Message:** The URI parameter of method co(...) must be a String"
-msgstr ""
+msgstr "**メッセージ:**メソッドco(...)のURIパラメータは文字列でなければなりません"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.co-uri-argument-null.rst:6
 msgid "ivy.xhtml.el.co-uri-argument-null"
@@ -24884,16 +24884,16 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.co-uri-argument-null.rst:8
 msgid "**Message:** The URI parameter of method co(...) must not be null"
-msgstr ""
+msgstr "**メッセージ:**メソッドco(...)の URI パラメータは null ではない"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.deprecated.rst:6
 msgid "ivy.xhtml.el.deprecated"
-msgstr ""
+msgstr "ivy.xhtml.el.deprecated"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.deprecated.rst:8
 #, python-brace-format
 msgid "**Message:** Managed bean '${name}' is deprecated"
-msgstr ""
+msgstr "**メッセージ:** 管理された豆 '${name}' は非推奨です"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.internal-error.rst:6
 msgid "ivy.xhtml.el.internal-error"
@@ -24902,11 +24902,11 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.el.internal-error.rst:8
 #, python-brace-format
 msgid "**Message:** Internal error while analyzing this expression: ${details}"
-msgstr ""
+msgstr "**メッセージ:**この表現を分析しながら内部エラー:${details}"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-any-type.rst:6
 msgid "ivy.xhtml.el.invalid-any-type"
-msgstr ""
+msgstr "ivy.xhtml.el.invalid-any型"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-any-type.rst:8
 #, python-brace-format
@@ -24920,7 +24920,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-arithmetic-left-argument.rst:8
 #, python-brace-format
 msgid "**Message:** Left argument of operator '${operator}' must be numeric, but has type '${actualType}'"
-msgstr ""
+msgstr "**メッセージ:** 演算子 '${operator}' の左引数は数値である必要がありますが、 '${actualType}' をタイプします"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-arithmetic-right-argument.rst:6
 msgid "ivy.xhtml.el.invalid-arithmetic-right-argument"
@@ -24929,7 +24929,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-arithmetic-right-argument.rst:8
 #, python-brace-format
 msgid "**Message:** Right argument of operator '${operator}' must be numeric, but has type '${actualType}'"
-msgstr ""
+msgstr "**メッセージ:** 演算子の右引数 '${operator}' は数値である必要がありますが、'${actualType}' をタイプします"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-assignment-type.rst:6
 msgid "ivy.xhtml.el.invalid-assignment-type"
@@ -24938,7 +24938,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-assignment-type.rst:8
 #, python-brace-format
 msgid "**Message:** Cannot assign a value of type '${actualType}' to a variable of type '${expectedType}'"
-msgstr ""
+msgstr "**メッセージ:**型 '${actualType}' の値を '${expectedType} の変数に代入できません"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-boolean-operator-argument.rst:6
 msgid "ivy.xhtml.el.invalid-boolean-operator-argument"
@@ -24947,11 +24947,11 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-boolean-operator-argument.rst:8
 #, python-brace-format
 msgid "**Message:** ${argumentLabel} of operator '${operator}' must have type 'boolean', but has type '${actualType}'"
-msgstr ""
+msgstr "**メッセージ:** ${argumentLabel} 演算子 '${operator}' は 'boolean' 型を持っている必要がありますが、'${actualType} 型を持っている"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-conditional-argument.rst:6
 msgid "ivy.xhtml.el.invalid-conditional-argument"
-msgstr ""
+msgstr "ivy.xhtml.el.invalid 条件引数"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-conditional-argument.rst:8
 #, python-brace-format
@@ -24965,7 +24965,7 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-empty-operator-argument.rst:8
 #, python-brace-format
 msgid "**Message:** Argument of operator '${operator}' must have type 'String', 'Collection', 'Map', or an array, but has type '${actualType}'"
-msgstr ""
+msgstr "**メッセージ:** 演算子の引数 '${operator}' は、'String', 'Collection', 'Map', または配列をタイプする必要がありますが、'${actualType}' をタイプしています"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-method-arguments.rst:6
 msgid "ivy.xhtml.el.invalid-method-arguments"
@@ -24986,7 +24986,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-operator-argument-types.rst:6
 msgid "ivy.xhtml.el.invalid-operator-argument-types"
-msgstr ""
+msgstr "ivy.xhtml.el.invalid-operator-argumentタイプ"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-operator-argument-types.rst:8
 #, python-brace-format
@@ -25009,11 +25009,11 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.el.invalid-type.rst:8
 #, python-brace-format
 msgid "**Message:** Expected type '${expectedType}', but found '${actualType}'"
-msgstr ""
+msgstr "**メッセージ:** 期待型 '${expectedType}', '${actualType}' が見つかりませんでした"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.local-var-circular-dependency.rst:6
 msgid "ivy.xhtml.el.local-var-circular-dependency"
-msgstr ""
+msgstr "ivy.xhtml.el.local-var-circular-dependency は、"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.local-var-circular-dependency.rst:8
 #, python-brace-format
@@ -25022,15 +25022,15 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.local-var-circular-dependency.rst:14
 msgid "While analyzing an expression, the validator tried to determine a local variable's type and found that resolving its expression leads back to the same variable, either directly or through other local variables. The validator cannot determine the type, so further type checks involving that variable may be incomplete; this warning alone does not establish that the page will fail at runtime."
-msgstr ""
+msgstr "式を分析する一方で、バリデータはローカル変数の型を決定し、その式を解決すると、直接または他のローカル変数を介して同じ変数に戻ってくることがわかりました。 バリデータは型を決定することができませんので、変数が不完全である可能性があることをさらに型チェックします。この警告だけでは、ページがランタイムで失敗するというわけではありません."
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.local-var-circular-dependency.rst:18
 msgid "Break the dependency cycle by changing one of the local-variable expressions so it depends on an independent value or on a variable that does not ultimately refer back to it."
-msgstr ""
+msgstr "依存性サイクルをローカル変数式のいずれかを変更することで、独立した値や、最終的には参照しない変数に依存します."
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.missing-bean-variable.rst:6
 msgid "ivy.xhtml.el.missing-bean-variable"
-msgstr ""
+msgstr "ivy.xhtml.el.missing-bean-variable"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.missing-bean-variable.rst:8
 #, python-brace-format
@@ -25039,7 +25039,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.missing-content.rst:6
 msgid "ivy.xhtml.el.missing-content"
-msgstr ""
+msgstr "ivy.xhtml.el.missingコンテンツ"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.missing-content.rst:8
 #, python-brace-format
@@ -25048,7 +25048,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.missing-function.rst:6
 msgid "ivy.xhtml.el.missing-function"
-msgstr ""
+msgstr "ivy.xhtml.el.missing機能"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.missing-function.rst:8
 #, python-brace-format
@@ -25071,20 +25071,20 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.el.missing-property.rst:8
 #, python-brace-format
 msgid "**Message:** Attribute or method '${name}' not found${details}"
-msgstr ""
+msgstr "**メッセージ:** 属性または方法 '${name}' が見つかりません ${details}"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.syntax-error.rst:6
 msgid "ivy.xhtml.el.syntax-error"
-msgstr ""
+msgstr "ivy.xhtml.el.syntax エラー"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.unscoped-bean.rst:6
 msgid "ivy.xhtml.el.unscoped-bean"
-msgstr ""
+msgstr "ivy.xhtml.el.unscoped 豆"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.unscoped-bean.rst:8
 #, python-brace-format
 msgid "**Message:** Managed bean '${name}' is not scoped and will not be found by JSF"
-msgstr ""
+msgstr "**メッセージ:** マネージドビーン '${name}' はスコープ対象外で、JSF によって見つかりません"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.el.unscoped-bean.rst:14
 msgid "The XHTML expression refers to a managed bean that has no CDI scope. JSF cannot discover the bean reliably, so the expression may not resolve when the page is rendered or submitted."
@@ -25096,15 +25096,15 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.empty-attribute.value-empty.rst:6
 msgid "ivy.xhtml.empty-attribute.value-empty"
-msgstr ""
+msgstr "ivy.xhtml.empty-attribute.value-empty ディレクティブ"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.empty-attribute.value-empty.rst:8
 msgid "**Message:** Attribute cannot be empty"
-msgstr ""
+msgstr "**メッセージ:** 属性は空にすることはできません"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.escape.false.rst:6
 msgid "ivy.xhtml.escape.false"
-msgstr ""
+msgstr "ivy.xhtml.escape.false ディレクティブ"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.escape.false.rst:8
 msgid "**Message:** Setting 'escape' to false may introduce an XSS vulnerability"
@@ -25112,57 +25112,57 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.escape.false.rst:14
 msgid "Disabling escaping allows the rendered value to be interpreted as HTML rather than displayed as text. If that value contains user-controlled content, an attacker may be able to inject markup or script into the page (cross-site scripting, or XSS)."
-msgstr ""
+msgstr "エスケープを無効にすると、レンダリングされた値をテキストとして表示するのではなく、HTMLとして解釈することができます。 その値がユーザー管理のコンテンツを含んでいる場合、攻撃者はマークアップやスクリプトをページ(クロスサイトスクリプト、またはXSS)に注入することができます."
 
 #: ../../source/reference/validation/codes/ivy.xhtml.escape.false.rst:18
 #, python-brace-format
 msgid "Keep escaping enabled for user-controlled or external values. Disable it only when rendering trusted markup that your application controls. For example, ``<h:outputText value=\"#{data.comment}\" escape=\"true\" />`` renders the value as text instead of interpreting it as HTML."
-msgstr ""
+msgstr "ユーザ制御や外部値のエスケープを有効にします。 アプリケーションが制御する信頼できるマークアップをレンダリングするときにのみ無効にします。 例えば、``<h:outputText value=\"#{data.comment}\"エスケープ=\"true\" />` は、HTML として解釈する代わりに、値をテキストとしてレンダリングします."
 
 #: ../../source/reference/validation/codes/ivy.xhtml.execute-render.invalid-keyword.rst:6
 msgid "ivy.xhtml.execute-render.invalid-keyword"
-msgstr ""
+msgstr "ivy.xhtml.execute-render.invalid-keyword"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.execute-render.invalid-keyword.rst:8
 #: ../../source/reference/validation/codes/ivy.xhtml.search-expression.invalid-keyword.rst:8
 #, python-brace-format
 msgid "**Message:** Invalid keyword '${keyword}'"
-msgstr ""
+msgstr "**メッセージ:** 無効なキーワード '${keyword}'"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.id.unknown.rst:6
 msgid "ivy.xhtml.id.unknown"
-msgstr ""
+msgstr "ivy.xhtml.id.unknown(未知)"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.id.unknown.rst:8
 #, python-brace-format
 msgid "**Message:** ID '${value}' is unknown"
-msgstr ""
+msgstr "**メッセージ:** ID '${value}' は不明"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.ivy-component.type-required.rst:6
 msgid "ivy.xhtml.ivy-component.type-required"
-msgstr ""
+msgstr "ivy.xhtml.ivy-component.type-required"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.ivy-component.type-required.rst:8
 msgid "**Message:** Ivy Component must define componentType=\"IvyComponent\" on the <cc:interface> element"
-msgstr ""
+msgstr "**メッセージ:** Ivy Component は <cc:interface> 要素の componentType=\"IvyComponent\" を定義しなければなりません"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.method-signature.invalid.rst:6
 msgid "ivy.xhtml.method-signature.invalid"
-msgstr ""
+msgstr "ivy.xhtml.method-signature.invalid ディレクティブ"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.method-signature.invalid.rst:8
 #, python-brace-format
 msgid "**Message:** Invalid method signature '${signature}'"
-msgstr ""
+msgstr "**メッセージ:** Invalidメソッドシグネチャ'${signature}'"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.missing-composite-attribute-type.rst:6
 msgid "ivy.xhtml.missing-composite-attribute-type"
-msgstr ""
+msgstr "ivy.xhtml.missing-composite-attributeタイプ"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.missing-composite-attribute-type.rst:8
 #, python-brace-format
 msgid "**Message:** Composite component attribute '${attribute}' has no type defined. Add either a type=\"...\" or method-signature=\"...\" definition so the validator knows the attribute's type. Without one, validation of usages is skipped and related errors may go undetected."
-msgstr ""
+msgstr "**Message:**コンポジットコンポーネントの属性 '${attribute}' はタイプを定義していません。 type=\"...\" または method-signature=\"...\" の定義のいずれかを追加します。そのため、バリデータは属性の型を知っています。 1つがなければ、使用の検証はスキップされ、関連するエラーが検出されないことがあります."
 
 #: ../../source/reference/validation/codes/ivy.xhtml.namespace.deprecated.rst:6
 msgid "ivy.xhtml.namespace.deprecated"
@@ -25171,28 +25171,28 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.namespace.deprecated.rst:8
 #, python-brace-format
 msgid "**Message:** Namespace '${namespace}' is deprecated"
-msgstr ""
+msgstr "**メッセージ:** 名前空間 '${namespace}' は非推奨"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.namespace.unknown.rst:6
 msgid "ivy.xhtml.namespace.unknown"
-msgstr ""
+msgstr "ivy.xhtml.namespace.unknown(未知)"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.namespace.unknown.rst:8
 #, python-brace-format
 msgid "**Message:** Unknown namespace '${namespace}'"
-msgstr ""
+msgstr "**メッセージ:** 不明な名前空間 '${namespace}'"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.parse-error.rst:6
 msgid "ivy.xhtml.parse-error"
-msgstr ""
+msgstr "ivy.xhtml.parse エラー"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.search-expression.invalid-keyword.rst:6
 msgid "ivy.xhtml.search-expression.invalid-keyword"
-msgstr ""
+msgstr "ivy.xhtml.search-expression.invalid-keyword"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.search-expression.invalid-parameter.rst:6
 msgid "ivy.xhtml.search-expression.invalid-parameter"
-msgstr ""
+msgstr "ivy.xhtml.search-expression.invalidパラメータ"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.search-expression.invalid-parameter.rst:8
 #, python-brace-format
@@ -25201,7 +25201,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.search-expression.invalid-pfs.rst:6
 msgid "ivy.xhtml.search-expression.invalid-pfs"
-msgstr ""
+msgstr "ivy.xhtml.search-expression.invalid-pfs"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.search-expression.invalid-pfs.rst:8
 #, python-brace-format
@@ -25215,11 +25215,11 @@ msgstr ""
 #: ../../source/reference/validation/codes/ivy.xhtml.search-expression.missing-parameter.rst:8
 #, python-brace-format
 msgid "**Message:** Missing parameter for '${expression}'"
-msgstr ""
+msgstr "**メッセージ:** '${expression}' の欠損パラメータ"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.type.invalid.rst:6
 msgid "ivy.xhtml.type.invalid"
-msgstr ""
+msgstr "ivy.xhtml.type.invalidの"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.type.invalid.rst:8
 #, python-brace-format
@@ -25228,29 +25228,29 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.type.not-found.rst:6
 msgid "ivy.xhtml.type.not-found"
-msgstr ""
+msgstr "ivy.xhtml.type.not-found ディレクティブ"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.unique-id.duplicate.rst:6
 msgid "ivy.xhtml.unique-id.duplicate"
-msgstr ""
+msgstr "ivy.xhtml.unique-id.duplicate ディレクティブ"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.unique-id.duplicate.rst:8
 #, python-brace-format
 msgid "**Message:** ID '${value}' is not unique in its naming container"
-msgstr ""
+msgstr "**メッセージ:** ID '${value}' は、そのネーミングコンテナにはユニークではありません"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.unknown-attribute.rst:6
 msgid "ivy.xhtml.unknown-attribute"
-msgstr ""
+msgstr "ivy.xhtml.unknown 属性"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.unknown-attribute.rst:8
 #, python-brace-format
 msgid "**Message:** Attribute '${attribute}' is not allowed in element '${element}'"
-msgstr ""
+msgstr "**メッセージ:**属性 '${attribute}' は要素 '${element}' で許可されていません"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.unknown-element.rst:6
 msgid "ivy.xhtml.unknown-element"
-msgstr ""
+msgstr "ivy.xhtml.unknown エレメント"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.unknown-element.rst:8
 #, python-brace-format
@@ -25259,7 +25259,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.validation-failed.rst:6
 msgid "ivy.xhtml.validation-failed"
-msgstr ""
+msgstr "ivy.xhtml.validation-failed - 日本語"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.validation-failed.rst:8
 #, python-brace-format
@@ -25281,7 +25281,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.validator-id.not-found.rst:6
 msgid "ivy.xhtml.validator-id.not-found"
-msgstr ""
+msgstr "ivy.xhtml.validator-id.not-foundの"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.validator-id.not-found.rst:8
 #, python-brace-format
@@ -25298,7 +25298,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.validator-id.not-managed.rst:6
 msgid "ivy.xhtml.validator-id.not-managed"
-msgstr ""
+msgstr "ivy.xhtml.validator-id.not-managed"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.validator-id.not-managed.rst:8
 #, python-brace-format
@@ -25315,7 +25315,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.xhtml-path.not-found.rst:6
 msgid "ivy.xhtml.xhtml-path.not-found"
-msgstr ""
+msgstr "ivy.xhtml.xhtml-path.not-found ディレクティブ"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.xhtml-path.not-found.rst:8
 #, python-brace-format
@@ -25324,7 +25324,7 @@ msgstr ""
 
 #: ../../source/reference/validation/codes/ivy.xhtml.xhtml-path.not-xhtml.rst:6
 msgid "ivy.xhtml.xhtml-path.not-xhtml"
-msgstr ""
+msgstr "ivy.xhtml.xhtml-path.not-xhtml のファイル"
 
 #: ../../source/reference/validation/codes/ivy.xhtml.xhtml-path.not-xhtml.rst:8
 #, python-brace-format
@@ -25957,7 +25957,7 @@ msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:167
 msgid ":doc:`ivy.process.web-service-parameter-type-invalid <codes/ivy.process.web-service-parameter-type-invalid>`"
-msgstr ""
+msgstr ":doc:`ivy.process.web-service-parameter-type-invalid <codes/ivy.process.web-service-parameter-type-invalid>`"
 
 #: ../../source/reference/validation/_overview.rst:168
 msgid ":doc:`ivy.process.web-service-port-empty <codes/ivy.process.web-service-port-empty>`"
@@ -25973,7 +25973,7 @@ msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:171
 msgid ":doc:`ivy.process.web-service-process-name-invalid <codes/ivy.process.web-service-process-name-invalid>`"
-msgstr ""
+msgstr ":doc:`ivy.process.web-service-process-name-invalid <codes/ivy.process.web-service-process-name-invalid>`"
 
 #: ../../source/reference/validation/_overview.rst:172
 msgid ":doc:`ivy.process.web-service-process-name-not-defined <codes/ivy.process.web-service-process-name-not-defined>`"
@@ -26908,7 +26908,7 @@ msgstr ""
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:16
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:16
 msgid "Only Process Model Versions in state :code:`RELEASED` will be migrated. This means you need to finish all Cases in Process Model Versions with state :code:`DEPRECATED` you care about."
-msgstr ""
+msgstr "状態の :code:`RELEASED` のモデルバージョンのみを移行します。 これは、あなたが気にしている状態:code:`DEPRECATED`でプロセスモデルバージョンのすべてのケースを終了する必要があることを意味します."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:23
 msgid "Engine Changes"
@@ -26927,12 +26927,12 @@ msgstr "Java 25"
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:37
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:349
 msgid "We updated Java to version 25:"
-msgstr ""
+msgstr "バージョン25にJavaをアップデートしました"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:39
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:356
 msgid "Use an `Adoptium / Eclipse Temurin JDK or JRE <https://adoptium.net/temurin/releases?version=25>`_ to run Axon Ivy on Linux or macOS."
-msgstr ""
+msgstr "「Adoptium / Eclipse Temurin JDK または JRE <https://adoptium.net/temurin/releases?version=25>`  を使用して、Linux または macOS で Axon Ivy を実行します."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:44
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:29
@@ -26957,7 +26957,7 @@ msgstr ""
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:63
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:48
 msgid "By versioning the application as a whole, the platform provides a much more consistent and deterministic runtime environment. At the same time, this architectural change establishes an important foundation for the long-term evolution of the platform, particularly with regard to scalability."
-msgstr ""
+msgstr "アプリケーションを全体としてバージョンアップすることにより、プラットフォームはより一貫性のある決定的なランタイム環境を提供します。 同時に、このアーキテクチャは、特にスケーラビリティに関して、プラットフォームの長期進化のための重要な基盤を確立します."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:72
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:509
@@ -27311,7 +27311,7 @@ msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:365
 msgid "We have updated our platform from Java EE (:code:`javax`) to Jakarta EE (:code:`jakarta`) API's and implementation libraries."
-msgstr ""
+msgstr "Java EE (:code:`javax`) から ジャカルタ EE (:code:`jakarta`) までのプラットフォームをアップデートしました."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:369
 msgid "Package Name Changes"
@@ -27409,7 +27409,7 @@ msgstr "REST および SOAP WebService クライアントは、デフォルト�
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:446
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:334
 msgid "For REST clients, the Apache HTTP Client 4 based connector was removed."
-msgstr ""
+msgstr "REST クライアントでは、Apache HTTP クライアント 4 ベースのコネクタが削除されました."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:448
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:336
@@ -27453,7 +27453,7 @@ msgstr ""
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:497
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:262
 msgid "Jackson 3"
-msgstr ""
+msgstr "ジャクソン 3"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:501
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:266
@@ -27557,7 +27557,7 @@ msgstr "移行後14にエラーをコンパイルしている場合は、拡張�
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:598
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:431
 msgid "Project Structure Improvements"
-msgstr ""
+msgstr "プロジェクト構造の改善"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:602
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:435
@@ -27597,7 +27597,7 @@ msgstr ""
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:620
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:453
 msgid ":code:`libs/mvn-deps`"
-msgstr ""
+msgstr ":code:`libs/mvn-deps`"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:621
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:454
@@ -27637,7 +27637,7 @@ msgstr "また、:public-api:`ivy.rest.client(UUID) </ch/ivyteam/ivy/rest/client
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:678
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:386
 msgid "Removal of the :code:`.classpath` File"
-msgstr ""
+msgstr ":code:`.classpath`の削除 ファイル"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:682
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:390
@@ -27672,7 +27672,7 @@ msgstr ""
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:734
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:488
 msgid "If you have used `IBpmnElementExtension` elements in your project, the project-migration tool will automatically convert occurrences of these elements into the new Program Element infrastructure. However, the execution behavior of these elements is not converted automatically. You need to implement the new Program Element interface and configure it on the corresponding element."
-msgstr ""
+msgstr "プロジェクトの `IBpmnElementExtension` 要素を使用した場合、プロジェクトマイグレーションツールは、これらの要素の発生を新しいプログラム要素インフラストラクチャに自動的に変換します。 しかし、これらの要素の実行動作は自動的に変換されません。 新しいプログラム要素インターフェイスを実装し、対応する要素で設定する必要があります."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:741
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:493
@@ -27689,7 +27689,7 @@ msgstr "Eclipse ベースの Axon Ivy Designer の削除"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:755
 msgid "The Axon Ivy Designer is now available as a `VS Code extension <https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-14>`_."
-msgstr ""
+msgstr "Axon Ivy Designer は `VS コード拡張子 <https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-14>`  として利用できます."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:769
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:357
@@ -27699,7 +27699,7 @@ msgstr "REST および SOAP Web サービス クライアント コネクタの 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:773
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:361
 msgid "NTLM Authentication for REST and SOAP Web Service clients is deprecated and will be removed in a future version. This is because NTLM support in the library Apache HTTP Client 5 was also deprecated and is no longer actively maintained. Microsoft recommends using more modern and secure authentication methods such as Basic or Digest Authentication combined with TLS."
-msgstr ""
+msgstr "REST および SOAP Web Service クライアントの NTLM 認証は非推奨であり、将来のバージョンで削除されます。 これは、ライブラリApache HTTP Client 5でNTLMサポートも非推奨であり、もはや積極的に維持されていないためです。 Microsoft は、基本認証や Digest Authentication などのよりモダンで安全な認証方法を TLS と組み合わせて使用することをお勧めします."
 
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:4
 msgid "Migrating from 13.1 to 13.2"
