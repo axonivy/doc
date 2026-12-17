@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Axon Ivy Platform 13.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-19 09:35+0000\n"
-"PO-Revision-Date: 2026-12-17 02:13+0000\n"
+"PO-Revision-Date: 2026-12-17 03:10+0000\n"
 "Last-Translator: LibreTranslate <noreply-mt-libretranslate@weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/axonivy/doc/ja/>\n"
 "Language: ja\n"
@@ -8637,11 +8637,11 @@ msgstr "ログイン後にセッション ID が更新されるように、``Ses
 
 #: ../../source/engine-guide/security/axonivy-engine/features.rst:36
 msgid "Since Axon Ivy 14.0.3, macro expansion is disabled by default in the ``IvyContentServlet`` and ``IvyPageServlet``. This does not affect JSP end pages. The behavior can be changed with the ``WebServer.Servlet.IvyContentServlet.MacroExpansion`` and ``WebServer.Servlet.IvyPageServlet.MacroExpansion`` settings."
-msgstr ""
+msgstr "Axon Ivy 14.0.3 以降、デフォルトでは ``IvyContentServlet` と ``IvyPageServlet` でマクロの拡張が無効になっています。 これはJSPエンドページには影響しません。 ``WebServer で動作を変更できます。 サーブレット。 IvyContentServlet.MacroExpansion`と`WebServer.Servlet.IvyPageServlet.MacroExpansion`の設定."
 
 #: ../../source/engine-guide/security/axonivy-engine/features.rst:41
 msgid "Since Axon Ivy Engine 14.0.3, the ``WebServer.Servlet.IvyFileServlet.RequireAuthentication`` setting should remain set to ``true``. This requires authentication to download application files and restricts case documents to users involved in the case. Setting it to ``false`` allows anonymous downloads."
-msgstr ""
+msgstr "Axon Ivy Engine 14.0.3 以降、 ``WebServer.Servlet.IvyFileServlet.RequireAuthentication` の設定は ``true`` に設定されるべきです。 アプリケーションファイルをダウンロードし、ケースのドキュメントをケースに制限する認証が必要です。 ``false` に設定すると、匿名のダウンロードが可能になります."
 
 #: ../../source/engine-guide/security/axonivy-engine/features.rst:46
 msgid "By default, all cookies (including the session cookies ``JSESSIONID`` and ``IVYSESSIONID``) have the ``same-site`` cookie header set to ``lax``. You can disable or harden XSS cookie restrictions in :ref:`context-xml`."
@@ -10118,7 +10118,7 @@ msgstr ""
 
 #: ../../source/getting-productive/data-modeling/business-data/customization.rst:39
 msgid "For a Data Class, select the attribute in the editor and add the annotation in the **Annotations** section. Enter ``@com.fasterxml.jackson.annotation.JsonIgnore`` under **Annotations**. The annotation is added to the generated Java source."
-msgstr ""
+msgstr "データクラスでは、エディタの属性を選択し、**Annotations**セクションのアノテーションを追加します。 '@com.fasterxml.jackson.annotation.JsonIgnore` を **Annotations** の下に入力します。 生成されたJavaソースにアノテーションを追加しました."
 
 #: ../../source/getting-productive/data-modeling/business-data/customization.rst:44
 msgid "The ObjectMapper will only store fields as JSON which are accessible ``public``, either by getter methods or its field visibility. The recreation of such a field will fail if no setter is accessible ``public``. Via annotations, either the serialization of this field can be avoided or the recreation can be enabled."
@@ -10243,11 +10243,11 @@ msgstr "タスク数の多いケース"
 
 #: ../../source/getting-productive/data-modeling/business-data/limitations.rst:72
 msgid "Avoid process designs that create an unbounded number of tasks within a single case. Axon Ivy indexes tasks as nested objects in the case document. OpenSearch allows 10,000 nested objects per document by default (``index.mapping.nested_objects.limit``), counting objects across all nested fields. Exceeding this limit causes indexing to fail."
-msgstr ""
+msgstr "単一のケース内で、タスクの無数を作成するプロセス設計を避けます。 Axon Ivy は、ケースドキュメントのネストされたオブジェクトとしてタスクをインデックス化します。 OpenSearch は、デフォルト (````index.mapping.nested objects.limit``) で、すべてのネストされたフィールドにオブジェクトをカウントする 1 個のドキュメントごとに 1 個のネストされたオブジェクトを 1 個にすることができます。 この制限を回避すると、インデックス化が失敗します."
 
 #: ../../source/getting-productive/data-modeling/business-data/limitations.rst:78
 msgid "For recurring or polling workloads, use a **Timer Start Event** to create a new case for each execution instead of keeping one case alive indefinitely. For example, avoid a process loop that creates a new system task on every iteration."
-msgstr ""
+msgstr "再発またはポーリングのワークロードのために、**Timer Start Event**を使用して、1つのケースを無期限に生きたままに保つ代わりに、各実行の新しいケースを作成します。 例えば、すべての反復で新しいシステムタスクを作成するプロセスループを避けます."
 
 #: ../../source/getting-productive/data-modeling/business-data/usage.rst:2
 msgid "Business Data Usage"
@@ -20521,7 +20521,7 @@ msgstr "Multi-Select：リストから複数の値を選択します。"
 
 #: ../../source/reference/process/process-elements/_programEditor.rst:18
 msgid "Action: a button that invokes a VS Code command"
-msgstr ""
+msgstr "アクション:VSコードコマンドを呼び出すボタン"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:96
 msgid "Access configuration"
@@ -23177,31 +23177,31 @@ msgstr "**メッセージ:** ${name} は内部 API であり、使用すべき�
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.internal.rst:14
 msgid "The referenced Java type, method, constructor or field is part of the internal API and is not intended for use in projects."
-msgstr ""
+msgstr "参照されたJavaタイプ、メソッド、コンストラクタまたはフィールドは内部APIの一部であり、プロジェクトで使用するためのものではありません."
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.internal.rst:16
 msgid "Internal APIs are implementation details and are not subject to the same backward compatibility guarantees as public APIs. They may be changed or removed without prior notice, even between minor releases. Using internal APIs may therefore cause projects to stop working after an Engine upgrade."
-msgstr ""
+msgstr "内部 API は実装の詳細であり、公開 API と同じ後方互換性保証の対象ではありません。 マイナーリリースの場合でも、事前通知なしに変更または削除することができます。 内部 API を使用することで、エンジンのアップグレード後にプロジェクトが動作を停止する可能性があります."
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.internal.rst:22
 msgid "Replace the internal API usage with an equivalent :public-api:`public API </index.html>`, if available."
-msgstr ""
+msgstr "利用可能な場合、内部 API の使用量を同等の :public-api:`public API </index.html>` に置き換えます."
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.internal.rst:23
 msgid "If no suitable public API exists, consider adapting your implementation to avoid relying on internal functionality."
-msgstr ""
+msgstr "適切なパブリック API が存在しない場合、内部機能に依存しないため、実装の適応を検討してください."
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.internal.rst:24
 msgid "If using an internal API is unavoidable, you can suppress this warning:"
-msgstr ""
+msgstr "内部 API が無効な場合、この警告を抑制できます"
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.internal.rst:26
 msgid "``// ignore warning: internal``"
-msgstr ""
+msgstr "``/// 無視警告: 内部`"
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.internal.rst:28
 msgid "Suppressing the warning does not make the internal API supported or guarantee its compatibility across Engine releases. Only suppress this warning if the usage is intentional and you accept responsibility for maintaining compatibility."
-msgstr ""
+msgstr "警告を抑制すると、内部 API がサポートされていないか、エンジンのリリース間での互換性を保証するものではありません。 使用が意図的である場合、この警告を抑制し、互換性を維持するための責任を承諾します."
 
 #: ../../source/reference/validation/codes/ivy.ivyscript.other.rst:6
 msgid "ivy.ivyscript.other"
@@ -25589,7 +25589,7 @@ msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:75
 msgid ":doc:`ivy.ivyscript.internal <codes/ivy.ivyscript.internal>`"
-msgstr ""
+msgstr ":doc:`ivy.ivyscript.internal <codes/ivy.ivyscript.internal>`"
 
 #: ../../source/reference/validation/_overview.rst:76
 msgid ":doc:`ivy.ivyscript.other <codes/ivy.ivyscript.other>`"
@@ -27223,7 +27223,7 @@ msgstr "IvyFileServlet の認証"
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:295
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:208
 msgid "Since Axon Ivy Engine 14.0.3, the IvyFileServlet requires authentication by default when downloading application files. Access to case documents is also restricted to users involved in the corresponding case. If you need to preserve anonymous access, set :code:`WebServer.Servlet.IvyFileServlet.RequireAuthentication` to :code:`false` in the Engine's :ref:`ivy-yaml` configuration. This weakens the security of file downloads and is not recommended."
-msgstr ""
+msgstr "Axon Ivy Engine 14.0.3 以降、IvyFileServlet はアプリケーションファイルをダウンロードする際にデフォルトで認証が必要です。 ケースの文書へのアクセスは、対応するケースに関与するユーザーに制限されます。 匿名アクセスを保存する必要がある場合は、:code:`WebServer を設定します。 Servlet.IvyFileServlet.RequireAuthentication` から :code:`false` のエンジンの :ref:`ivy-yaml` 構成。 これにより、ファイルのダウンロードのセキュリティが低下し、推奨されません."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:304
 msgid "Offline Dialog Keys"
@@ -27231,11 +27231,11 @@ msgstr "オフラインダイアログのキー"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:308
 msgid "Since Axon Ivy Engine 14.0.3, offline dialogs on production engines require :code:`OfflineDialog.EncryptionKey` and :code:`OfflineDialog.SigningKey` in the Engine's :ref:`ivy-yaml` configuration. Without them, offline dialogs are disabled."
-msgstr ""
+msgstr "Axon Ivy Engine 14.0.3 以降、プロダクションエンジンのオフライン ダイアログには :code:`OfflineDialog.EncryptionKey` と :code:`OfflineDialog.SigningKey` が必要です。エンジンの :ref:`ivy-yaml` 設定。 それらがなければ、オフライン ダイアログは無効になっています."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:313
 msgid "If you use offline dialogs, generate two different keys with :code:`openssl rand -base64 32`, set them on all cluster nodes and restart the Engine. Offline forms downloaded before the keys are set can no longer be submitted."
-msgstr ""
+msgstr "オフライン ダイアログを使用する場合は、:code:`opensssl rand -base64 32` で 2 つの異なるキーを生成し、すべてのクラスター ノードで設定し、エンジンを再起動します。 キーがセットされる前にダウンロードしたオフラインフォームは送信できません."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:319
 #: ../../source/technical-info/migration/migration-notes-131-132.rst:89
@@ -27483,17 +27483,17 @@ msgstr ""
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:533
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:292
 msgid "Ivy Date type serialization for REST services"
-msgstr ""
+msgstr "RESTサービス用のIvy Dateタイプシリアライズ"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:537
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:296
 msgid "Since 14.0.3 we changed the serialization of the Ivy Date types for REST services. So if you had these on REST service resource types, or used in REST-clients, their compatibility needs to be verified and potentially updated."
-msgstr ""
+msgstr "14.0.3 以降、REST サービスの Ivy Date タイプのシリアライズを変更しました。 そのため、REST サービスリソースタイプでこれらを持っていたり、REST-clients で使用している場合、その互換性は検証され、潜在的に更新される必要があります."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:549
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:308
 msgid "The following Ivy scripting types are now serialized as flat JSON strings in java.time-compatible formats instead of JSON objects:"
-msgstr ""
+msgstr "次のIvyスクリプトタイプは、JSONオブジェクトの代わりに、Java.time互換形式のフラットJSON文字列としてシリアル化されます"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:552
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:311
@@ -27518,22 +27518,22 @@ msgstr ":code:`ch.ivyteam.ivy.scripting.objects.Duration`"
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:557
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:316
 msgid "Their OpenAPI schemas are also described as strings with the corresponding formats."
-msgstr ""
+msgstr "OpenAPI スキーマは、対応するフォーマットで文字列として記述されています."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:559
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:318
 msgid "To preserve the legacy object representation, disable the new serialization separately for each use:"
-msgstr ""
+msgstr "レガシーオブジェクトの表現を保持するには、各用途ごとに新しいシリアライズを無効にします"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:562
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:321
 msgid "For REST services, set :code:`REST.Servlet.JSON.IvyDateAsJavaTime` to :code:`false` in :file:`ivy.yaml` (a restart is required)."
-msgstr ""
+msgstr "REST サービスでは、:code:`REST.Servlet.JSON.IvyDateAsJavaTime` を :code:`false` に :file:`ivy.yaml` に設定します(再起動が必要です)."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:564
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:323
 msgid "For a REST client, set the client property :code:`JSON.IvyDate.TypesAsJavaTime` to :code:`false` in its properties."
-msgstr ""
+msgstr "REST クライアントの場合、クライアントプロパティ :code:`JSON.IvyDate.TypesAsJavaTime` を :code:`false` に指定します."
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:573
 msgid "We now include the Axon Ivy Public API as Maven dependency in the project's :code:`pom.xml` file. To do this, we update the POM by adding :code:`ivy-project-parent` as parent and inserting the :code:`ivy-api` dependency. This setup allows you to develop the Java part of an Axon Ivy project in any IDE that supports Maven - for example with Visual Studio Code. The conversion only takes place if no parent is defined in the :code:`pom.xml` of the project."
