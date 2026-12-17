@@ -6,19 +6,19 @@ Static JSF Pages
 It is possible to use JSF (XHTML) pages outside of a normal :ref:`user-dialogs`.
 If you want such a static JSF page, you can create a new subfolder :file:`view`
 inside the :file:`webContent` directory. The concept is mostly the same as
-described in :ref:`html-dialogs`. Those pages run on an application and process
-model but without a case or task.
+described in :ref:`html-dialogs`. When accessed directly, these pages run on an
+application and process model without a case or task.
 
-Because these pages are outside of a normal :ref:`user-dialogs` structure, it is
-not possible to access any Axon Ivy data or logic classes. If you want logic and
-data you need to implement **ManagedBeans** (see
-:ref:`html-dialog-managed-beans`) which will provide this for you.
+Because these pages are outside of a normal :ref:`user-dialogs` structure, they
+cannot access dialog data or logic classes directly. If you need application
+logic or data outside the workflow end-page context, implement **ManagedBeans**
+(see :ref:`html-dialog-managed-beans`) to provide it.
 
 .. warning::
 
    It is not possible to use :ref:`html-dialog-component` inside of static JSF
-   pages. Even if you use a static JSF page as the workflow end page, it is not
-   possible to access the case and task context.
+   pages. However, when a static XHTML page is used as a workflow end page, the
+   workflow data is available to the page.
 
 
 Access Static Pages
@@ -50,5 +50,21 @@ If you want to call a static JSF page from an Axon Ivy process, you can
 implement a :ref:`End Page <process-element-end-page>`, :ref:`Task Switch
 Gateway <process-element-task-switch-gateway>` or :ref:`Task Switch Event
 <process-element-task-switch-event>` element and choose the XHTML file as its
-end page. See the related example in the :ref:`HTMLDialogDemos
-<demo-projects>`.
+end page. On this request, the ``ivyEndPage`` bean provides the ended task, its
+case, and the process data. To let the XHTML editor validate and complete
+expressions against the process data, add a type-hint comment with the fully
+qualified name of its data class. For example, if ``my.process.Data`` has a
+``person`` field with a ``name`` field, you can render all three values like
+this:
+
+.. code-block:: xml
+
+   <h:body xmlns:h="jakarta.faces.html">
+     <h:outputText value="Task: #{ivyEndPage.task.name}" />
+     <h:outputText value="Case: #{ivyEndPage.case.name}" />
+     <!-- ivyEndPage.data: my.process.Data -->
+     <h:outputText value="Name: #{ivyEndPage.data.person.name}" />
+   </h:body>
+
+The task and case are available when the page is opened as a workflow end page;
+they are not available when the static page is opened directly by its URL.
