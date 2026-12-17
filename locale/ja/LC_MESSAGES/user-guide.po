@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: Axon Ivy Platform 13.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-19 09:35+0000\n"
-"PO-Revision-Date: 2026-12-17 03:10+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>\n"
+"PO-Revision-Date: 2026-12-17 07:11+0000\n"
+"Last-Translator: wawa-axonivy <wawa-axonivy@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/axonivy/doc/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
@@ -240,7 +240,7 @@ msgstr ":ref:`VSコード基本 <designer-basics-commands>` に記載されて�
 
 #: ../../source/designer/commands/index.rst:13
 msgid "**Command Palette** - This is the standard way to invoke a command, since very existing command can be executed via the :ref:`Command Palette <designer-basics-commands>`."
-msgstr ""
+msgstr "**コマンドパレット** - :ref:`Command Palette <designer-basics-commands>` で非常に既存のコマンドを実行できるので、コマンドを呼び出すための標準的な方法です."
 
 #: ../../source/designer/commands/index.rst:14
 msgid "**Tree view context menu** - For convenience, many commands can also be invoked by clicking in the context menu via right-click in a tree view. The advantage is that commands are logically grouped and presented."
@@ -1152,7 +1152,7 @@ msgstr "`Java` を選択"
 
 #: ../../source/designer/debug.rst:38
 msgid "Then add a java launch configuration to your :file:`.vscode/launch.json` file."
-msgstr ""
+msgstr ":file:`.vscode/launch.json`ファイルにJava起動設定を追加します."
 
 #: ../../source/designer/debug.rst:55
 msgid "Starting your process simulation should now stop at the breakpoint and let you inspect your Java classes."
