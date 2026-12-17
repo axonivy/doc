@@ -5,8 +5,17 @@ on:
     branches:
       - master
   workflow_dispatch:
+    inputs:
+      model:
+        type: string
+        default: "auto"
   schedule:
     - cron:  '21 21 * * *'
+
+permissions:
+  contents: write
+  pull-requests: write
+  copilot-requests: write
 
 jobs:
   build:
@@ -40,7 +49,7 @@ jobs:
           fi
           sed -i -z 's/\n$//' "$po"  # remove empty line at end of file if exists
         done
-    - name: Create Pull Request
+    - name: Commit update PO files
       if: ${{ env.LOCALE_DIFF != '' }}
       run: |
         echo "committing changes:\n ${{ env.LOCALE_DIFF }}"
@@ -49,10 +58,56 @@ jobs:
         git checkout -b languages
         git add locale/*
         git commit -m "update PO language files"
+    - uses: actions/setup-node@v7
+      if: ${{ env.LOCALE_DIFF != '' }}
+    - name: Install Copilot CLI
+      if: ${{ env.LOCALE_DIFF != '' }}
+      run: npm install -g @github/copilot
+    - name: Translate new strings with Copilot CLI
+      if: ${{ env.LOCALE_DIFF != '' }}
+      timeout-minutes: 10
+      env:
+        GITHUB_TOKEN: ${{ github.token }}
+        MODEL: ${{ inputs.model || 'auto' }}
+      run: |
+        # Limit the agent: only file view/edit/search and a few read-only commands.
+        # Anything not allowed is denied, because --no-ask-user disables prompts.
+        copilot -p "$(cat .github/prompts/translate-po-ja.md)" \
+          --no-ask-user --model "$MODEL" \
+          --available-tools="bash,view,edit,grep,glob" \
+          --allow-tool="read" \
+          --allow-tool="write(locale/ja/LC_MESSAGES/user-guide.po)" \
+          --allow-tool="shell(awk:*),shell(grep:*),shell(sed:*),shell(git diff:*),shell(git show:*)" \
+          --deny-tool="shell(git push),shell(git commit),shell(git checkout),shell(git reset),shell(curl:*),shell(wget:*),shell(rm:*)" \
+          --disable-builtin-mcps \
+          --no-custom-instructions
+    - name: Check translations
+      id: check-translations
+      if: ${{ env.LOCALE_DIFF != '' }}
+      run: |
+        if git diff --quiet -- locale; then
+          echo "nothing was translated"
+          echo "translated=false" >> "$GITHUB_OUTPUT"
+          exit 0
+        fi
+        if git diff -- locale | grep -qE '^[-+]msgid'; then
+          echo "::error::Copilot changed source strings, aborting"
+          git checkout -- locale
+          exit 1
+        fi
+        echo "translated=true" >> "$GITHUB_OUTPUT"
+    - name: Commit translations
+      if: ${{ env.LOCALE_DIFF != '' && steps.check-translations.outputs.translated == 'true' }}
+      run: |
+        git --no-pager diff --stat -- locale
+        git add locale
+        git commit -m "doc: auto translation using copilot cli"
+    - name: Create Pull Request
+      if: ${{ env.LOCALE_DIFF != '' }}
+      run: |
         git push -u -f origin languages
         gh pr create --title "Language update :globe_with_meridians:"\
-          --body "auto-updates language files"\
+          --body "auto-updates language files. Japanese translation was done by Copilot CLI, review it before accepting."\
           --label "i18n"
       env:
         GH_TOKEN: ${{ github.token }}
-
