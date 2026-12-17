@@ -74,13 +74,20 @@ jobs:
         # Anything not allowed is denied, because --no-ask-user disables prompts.
         copilot -p "$(cat .github/prompts/translate-po-ja.md)" \
           --no-ask-user --model "$MODEL" \
-          --available-tools="bash,view,edit,grep,glob" \
+          --available-tools="bash,view,edit,apply_patch,grep,glob" \
           --allow-tool="read" \
-          --allow-tool="write(locale/ja/LC_MESSAGES/user-guide.po)" \
+          --allow-tool="write" \
           --allow-tool="shell(awk:*),shell(grep:*),shell(sed:*),shell(git diff:*),shell(git show:*)" \
           --deny-tool="shell(git push),shell(git commit),shell(git checkout),shell(git reset),shell(curl:*),shell(wget:*),shell(rm:*)" \
           --disable-builtin-mcps \
           --no-custom-instructions
+    - name: Check changed files
+      if: ${{ env.LOCALE_DIFF != '' }}
+      run: |
+        if git status --porcelain | grep -v ' locale/'; then
+          echo "::error::Copilot changed files outside locale/"
+          exit 1
+        fi
     - name: Check translations
       id: check-translations
       if: ${{ env.LOCALE_DIFF != '' }}
