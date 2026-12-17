@@ -5,6 +5,20 @@ the Sphinx PO catalog `locale/ja/LC_MESSAGES/user-guide.po`.
 
 It runs about 2 MB — **never read it in full**. Use the commands below.
 
+## Tool rules
+
+You run non-interactively. A denied command cannot be approved, so stick to
+these rules:
+
+- Edit the catalog only with the edit tool, one entry at a time. Never use
+  shell scripts, Python, `sed -i`, `git apply` or patches to write it.
+- Shell commands are limited to `awk`, `grep`, `sed -n` and `git diff`/`git show`.
+- Run one command per call. Do not chain with `;`, `&&` or `||`, and do not
+  add checks such as `command -v` or `msgfmt`.
+- Do not run `git commit`, `git checkout`, `git push` or `rm`.
+- If a command is denied, do not retry it another way. Continue with the next
+  entry.
+
 ## Procedure
 
 ### 1. Find the entries needing work
@@ -60,11 +74,9 @@ untouched:
 git diff -- locale | grep '^[-+]msgid'
 ```
 
-Any output means you broke a `msgid`. Restore the file and redo it:
-
-```
-git show "HEAD:locale/ja/LC_MESSAGES/user-guide.po" > locale/ja/LC_MESSAGES/user-guide.po
-```
+Any output means you broke a `msgid`. Fix those entries with the edit tool,
+restoring the `msgid` text shown by `git diff`. If you cannot, say which
+entries are wrong in your final message.
 
 List the entries where you left the `msgstr` identical to its `msgid`:
 
