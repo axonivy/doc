@@ -135,6 +135,7 @@ Process
 - :doc:`ivy.process.process-call-target-process-not-found <codes/ivy.process.process-call-target-process-not-found>`
 - :doc:`ivy.process.process-data-class-not-found <codes/ivy.process.process-data-class-not-found>`
 - :doc:`ivy.process.process-data-class-wrong-type <codes/ivy.process.process-data-class-wrong-type>`
+- :doc:`ivy.process.process-ids-duplicated <codes/ivy.process.process-ids-duplicated>`
 - :doc:`ivy.process.process-version-mismatch <codes/ivy.process.process-version-mismatch>`
 - :doc:`ivy.process.referenced-error-start-event-not-found <codes/ivy.process.referenced-error-start-event-not-found>`
 - :doc:`ivy.process.request-custom-field-name-empty <codes/ivy.process.request-custom-field-name-empty>`
