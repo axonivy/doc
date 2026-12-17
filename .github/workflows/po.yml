@@ -8,7 +8,7 @@ on:
     inputs:
       model:
         type: string
-        default: "auto"
+        default: "gpt-6-luna"
   schedule:
     - cron:  '21 21 * * *'
 
@@ -68,7 +68,7 @@ jobs:
       timeout-minutes: 10
       env:
         GITHUB_TOKEN: ${{ github.token }}
-        MODEL: ${{ inputs.model || 'auto' }}
+        MODEL: ${{ inputs.model || 'gpt-6-luna' }}
       run: |
         # Limit the agent: only file view/edit/search and a few read-only commands.
         # Anything not allowed is denied, because --no-ask-user disables prompts.
