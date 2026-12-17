@@ -10,7 +10,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-19 09:35+0000\n"
 "PO-Revision-Date: 2026-12-17 07:11+0000\n"
-"Last-Translator: wawa-axonivy <wawa-axonivy@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: LibreTranslate <noreply-mt-libretranslate@weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/axonivy/doc/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
@@ -5127,7 +5127,7 @@ msgstr ""
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-ad/index.rst:40
 msgid "**Test your filter before applying it in production.** Previously synchronized users excluded by the updated query will be disabled in Axon Ivy on the next synchronization run. Verify your filter in a test environment or LDAP browser first to avoid unintended deactivation."
-msgstr ""
+msgstr "**生産でそれを適用する前にあなたのフィルターをテストして下さい** 更新されたクエリで除外されたユーザーは、次の同期実行でAxon Ivyで無効になります。 テスト環境またはLDAPブラウザでフィルタを最初に確認し、意図しない非アクティブ化を回避します."
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-ad/index.rst:45
 msgid "**Configuration**"
@@ -10114,7 +10114,7 @@ msgstr "getter/setter のないフィールド"
 
 #: ../../source/getting-productive/data-modeling/business-data/customization.rst:35
 msgid "To exclude a field from Business Data, annotate the field or its getter with ``@JsonIgnore``. The **Persistent** setting controls workflow process data, not Business Data serialization."
-msgstr ""
+msgstr "ビジネスデータからフィールドを除外するには、`@JsonIgnore`` でフィールドまたはそのゲッターをアノテートします。 **Persistent** は、業務データのシリアライズではなく、ワークフロープロセスデータを制御します."
 
 #: ../../source/getting-productive/data-modeling/business-data/customization.rst:39
 msgid "For a Data Class, select the attribute in the editor and add the annotation in the **Annotations** section. Enter ``@com.fasterxml.jackson.annotation.JsonIgnore`` under **Annotations**. The annotation is added to the generated Java source."
@@ -10187,7 +10187,7 @@ msgstr ":ref:`business-case-data` は、ケースが永続的である（つま�
 
 #: ../../source/getting-productive/data-modeling/business-data/limitations.rst:14
 msgid "The :ref:`Persistent <data_class_persistent_setting>` setting in the Data Class Editor controls workflow process data across task switches. It does not control which fields are stored in Business Data. Business Data fields are serialized by Jackson. If a field should not be stored, exclude it with ``@JsonIgnore`` as described in :ref:`business-data-customization`."
-msgstr ""
+msgstr ":ref:`Persistent <data_class_persistent_setting>` は、Data Class Editor でワークフロープロセスデータを制御し、タスク スイッチを渡ってデータを処理します。 どのフィールドがビジネスデータに保存されているかを制御しません。 ビジネスデータフィールドは、Jacksonによってシリアル化されます。 フィールドが保存されていない場合は、:ref:`business-data-customization` に記載されているように ``@JsonIgnore```` で除外します."
 
 #: ../../source/getting-productive/data-modeling/business-data/limitations.rst:20
 msgid "Types"
@@ -25601,7 +25601,7 @@ msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:78
 msgid ":doc:`ivy.ivyscript.statement <codes/ivy.ivyscript.statement>`"
-msgstr ""
+msgstr ":doc:`ivy.ivyscript.statement <codes/ivy.ivyscript.statement>`"
 
 #: ../../source/reference/validation/_overview.rst:79
 msgid ":doc:`ivy.ivyscript.syntax <codes/ivy.ivyscript.syntax>`"
@@ -25609,7 +25609,7 @@ msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:80
 msgid ":doc:`ivy.ivyscript.variable-type-inaccessible <codes/ivy.ivyscript.variable-type-inaccessible>`"
-msgstr ""
+msgstr ":doc:`ivy.ivyscript.variable-type-inaccessible <codes/ivy.ivyscript.variable-type-inaccessible>`"
 
 #: ../../source/reference/validation/_overview.rst:81
 msgid ":doc:`ivy.process.alternative-condition-connector-missing <codes/ivy.process.alternative-condition-connector-missing>`"
