@@ -6,21 +6,34 @@ on:
       - master
       - release/*
   workflow_dispatch:
+    inputs:
+      model:
+        type: string
+        default: "gpt-6-luna"
+      target_branch:
+        type: string
+        default: "release/14.0"
   schedule:
     - cron:  '21 21 * * *'
+
+permissions:
+  contents: write
+  pull-requests: write
+  copilot-requests: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      TARGET_BRANCH: ${{ inputs.target_branch || github.ref_name }}
     steps:
     - uses: actions/checkout@v7
     - name: Resolve documentation version
       run: |
         version=dev
-        branch_version=master
-        if [[ "$GITHUB_REF_NAME" == release/* ]]; then
-          version="${GITHUB_REF_NAME##*/}"
-          branch_version="$GITHUB_REF_NAME"
+        branch_version="$TARGET_BRANCH"
+        if [[ "$TARGET_BRANCH" == release/* ]]; then
+          version="${TARGET_BRANCH##*/}"
         fi
         echo "VERSION=$version" >> "$GITHUB_ENV"
         echo "BRANCH_VERSION=$branch_version" >> "$GITHUB_ENV"
@@ -51,21 +64,78 @@ jobs:
           fi
           sed -i -z 's/\n$//' "$po"  # remove empty line at end of file if exists
         done
-    - name: Create Pull Request
+    - name: Create language branch
+      if: ${{ env.LOCALE_DIFF != '' }}
+      run: |
+        LANGUAGE_BRANCH="languages-${TARGET_BRANCH//\//-}"
+        echo "LANGUAGE_BRANCH=$LANGUAGE_BRANCH" >> "$GITHUB_ENV"
+    - name: Commit update PO files
       if: ${{ env.LOCALE_DIFF != '' }}
       run: |
         echo "committing changes:\n ${{ env.LOCALE_DIFF }}"
         git config user.email "${{ github.actor }}@users.noreply.github.com"
         git config user.name "${{ github.actor }}"
-        branch="languages-${GITHUB_REF_NAME//\//-}"
-        git checkout -b "$branch"
+        git checkout -b "$LANGUAGE_BRANCH"
         git add locale/*
         git commit -m "update PO language files"
-        git push -u -f origin "$branch"
+    - uses: actions/setup-node@v7
+      if: ${{ env.LOCALE_DIFF != '' }}
+    - name: Install Copilot CLI
+      if: ${{ env.LOCALE_DIFF != '' }}
+      run: npm install -g @github/copilot
+    - name: Translate new strings with Copilot CLI
+      if: ${{ env.LOCALE_DIFF != '' }}
+      timeout-minutes: 60
+      env:
+        GITHUB_TOKEN: ${{ github.token }}
+        MODEL: ${{ inputs.model || 'gpt-6-luna' }}
+      run: |
+        # Limit the agent: only file view/edit/search and a few read-only commands.
+        # Anything not allowed is denied, because --no-ask-user disables prompts.
+        copilot -p "$(cat .github/prompts/translate-po-ja.md)" \
+          --no-ask-user --model "$MODEL" \
+          --available-tools="bash,view,edit,apply_patch,grep,glob" \
+          --allow-tool="read" \
+          --allow-tool="write" \
+          --allow-tool="shell(awk:*),shell(grep:*),shell(sed:*),shell(git diff:*),shell(git show:*)" \
+          --deny-tool="shell(git push),shell(git commit),shell(git checkout),shell(git reset),shell(curl:*),shell(wget:*),shell(rm:*)" \
+          --disable-builtin-mcps \
+          --no-custom-instructions
+    - name: Check changed files
+      if: ${{ env.LOCALE_DIFF != '' }}
+      run: |
+        if git status --porcelain | grep -v ' locale/ja/LC_MESSAGES/user-guide.po$'; then
+          echo "::error::Copilot changed files outside locale/ja/LC_MESSAGES/user-guide.po"
+          exit 1
+        fi
+    - name: Check translations
+      id: check-translations
+      if: ${{ env.LOCALE_DIFF != '' }}
+      run: |
+        if git diff --quiet -- locale; then
+          echo "nothing was translated"
+          echo "translated=false" >> "$GITHUB_OUTPUT"
+          exit 0
+        fi
+        if git diff -- locale | grep -qE '^[-+]msgid'; then
+          echo "::error::Copilot changed source strings, aborting"
+          git checkout -- locale
+          exit 1
+        fi
+        echo "translated=true" >> "$GITHUB_OUTPUT"
+    - name: Commit translations
+      if: ${{ env.LOCALE_DIFF != '' && steps.check-translations.outputs.translated == 'true' }}
+      run: |
+        git --no-pager diff --stat -- locale
+        git add locale/ja/LC_MESSAGES/user-guide.po
+        git commit -m "doc: auto translation using copilot cli"
+    - name: Create Pull Request
+      if: ${{ env.LOCALE_DIFF != '' }}
+      run: |
+        git push -u -f origin "$LANGUAGE_BRANCH"
         gh pr create --title "Language update :globe_with_meridians:"\
-          --body "auto-updates language files"\
-          --base "$GITHUB_REF_NAME"\
+          --body "auto-updates language files. Japanese translation was done by Copilot CLI, review it before accepting."\
+          --base "$TARGET_BRANCH"\
           --label "i18n"
       env:
         GH_TOKEN: ${{ github.token }}
-
