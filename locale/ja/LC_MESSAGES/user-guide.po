@@ -220,7 +220,7 @@ msgstr "エージェントチャットは特定のモデルやサブスクリプ
 
 #: ../../source/designer/ai-development.rst:78
 msgid "The copilot chat is the best default integrated AI harness. However, you can use any third-party harness like Claude Code or Copilot CLI. To bring the ivy development power into any third-party harness, you need to configure our `MCP <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/mcp/mcp.md>`_ for tool provisioning, and also install our `skills <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/skills/skills.md>`_."
-msgstr ""
+msgstr "Copilot Chat は、統合された AI ハーネスとして最適な既定の選択肢です。ただし、Claude Code や Copilot CLI など、サードパーティ製のハーネスも使用できます。Ivy 開発の機能をサードパーティ製ハーネスで利用するには、ツールを提供するために `MCP <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/mcp/mcp.md>`_ を設定し、`スキル <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/skills/skills.md>`_ もインストールします。"
 
 #: ../../source/designer/commands/index.rst:4
 msgid "Commands"
@@ -240,7 +240,7 @@ msgstr ":ref:`VSコード基本 <designer-basics-commands>` に記載されて�
 
 #: ../../source/designer/commands/index.rst:13
 msgid "**Command Palette** - This is the standard way to invoke a command, since very existing command can be executed via the :ref:`Command Palette <designer-basics-commands>`."
-msgstr ""
+msgstr "**コマンドパレット** - ほぼすべてのコマンドを :ref:`コマンドパレット <designer-basics-commands>` から実行できるため、コマンドを呼び出す標準的な方法です。"
 
 #: ../../source/designer/commands/index.rst:14
 msgid "**Tree view context menu** - For convenience, many commands can also be invoked by clicking in the context menu via right-click in a tree view. The advantage is that commands are logically grouped and presented."
@@ -999,86 +999,98 @@ msgid "Attaches the process debugger, which allows you to debug your processes. 
 msgstr "プロセスデバッガを接続すると、プロセスをデバッグできます。 デバッグの詳細については :ref:`debug-process` を参照してください。"
 
 #: ../../source/designer/commands/index.rst:438
+msgid "**Attach Java Debugger**"
+msgstr "**Java デバッガーを接続**"
+
+#: ../../source/designer/commands/index.rst:439
+msgid ":code:`Axon Ivy: Attach Java Debugger`"
+msgstr ":code:`Axon Ivy: Attach Java Debugger`"
+
+#: ../../source/designer/commands/index.rst:441
+msgid "Attaches the Java debugger, which allows you to debug your Java classes. Refer to the :ref:`debug-java` for more information about debugging."
+msgstr "Java デバッガーを接続すると、Java クラスをデバッグできます。デバッグの詳細については :ref:`debug-java` を参照してください。"
+
+#: ../../source/designer/commands/index.rst:443
 msgid "**Open Portal**"
 msgstr "**ポータルを開く**"
 
-#: ../../source/designer/commands/index.rst:439
+#: ../../source/designer/commands/index.rst:444
 msgid ":code:`Axon Ivy: Open Portal`"
 msgstr ":code:`Axon Ivy: オープンポータル`"
 
-#: ../../source/designer/commands/index.rst:441
+#: ../../source/designer/commands/index.rst:446
 msgid "Opens the Axon Ivy portal."
 msgstr "Axon Ivy ポータルを開きます。"
 
-#: ../../source/designer/commands/index.rst:443
+#: ../../source/designer/commands/index.rst:448
 msgid "**Open Developer Workflow UI**"
 msgstr "**Developer Workflow UI を開く**"
 
-#: ../../source/designer/commands/index.rst:444
+#: ../../source/designer/commands/index.rst:449
 msgid ":code:`Axon Ivy: Open Developer Workflow UI`"
 msgstr ":code:`Axon Ivy: Open Developer Workflow UI`"
 
-#: ../../source/designer/commands/index.rst:446
+#: ../../source/designer/commands/index.rst:451
 msgid "Opens the Axon Ivy Developer Workflow UI."
 msgstr "Axon Ivy Developer Workflow UI を開きます。"
 
-#: ../../source/designer/commands/index.rst:448
+#: ../../source/designer/commands/index.rst:453
 msgid "**Open Engine Cockpit**"
 msgstr "**Engine Cockpit を開く**"
 
-#: ../../source/designer/commands/index.rst:449
+#: ../../source/designer/commands/index.rst:454
 msgid ":code:`Axon Ivy: Open Engine Cockpit`"
 msgstr ":code:`アクソンアイビー:オープンエンジンコックピット`"
 
-#: ../../source/designer/commands/index.rst:451
+#: ../../source/designer/commands/index.rst:456
 msgid "Opens the Axon Ivy Engine Cockpit."
 msgstr "Axon Ivy Engine Cockpit を開きます。"
 
-#: ../../source/designer/commands/index.rst:453
+#: ../../source/designer/commands/index.rst:458
 msgid "**Open Welcome Page**"
 msgstr "**ウェルカムページを開く**"
 
-#: ../../source/designer/commands/index.rst:454
+#: ../../source/designer/commands/index.rst:459
 msgid ":code:`Axon Ivy: Open Welcome Page`"
 msgstr ":code:`アクソンアイビー:オープンウェルカムページ`"
 
-#: ../../source/designer/commands/index.rst:456
+#: ../../source/designer/commands/index.rst:461
 msgid "Opens the Axon Ivy welcome page."
 msgstr "Axon Ivy のウェルカムページを開きます。"
 
-#: ../../source/designer/commands/index.rst:458
+#: ../../source/designer/commands/index.rst:463
 msgid "**Refresh Project Explorer**"
 msgstr "**Refresh Project Explorer** を参照"
 
-#: ../../source/designer/commands/index.rst:459
+#: ../../source/designer/commands/index.rst:464
 msgid ":code:`Axon Ivy: Refresh Project Explorer`"
 msgstr ":code:`Axon Ivy:プロジェクトエクスプローラをリフレッシュ`"
 
-#: ../../source/designer/commands/index.rst:461
+#: ../../source/designer/commands/index.rst:466
 msgid "Refreshes the :ref:`Axon Ivy Projects view <designer-basics-tree-view>`."
 msgstr ":ref:`Axon Ivy プロジェクトビュー <designer-basics-tree-view>` をリフレッシュします."
 
-#: ../../source/designer/commands/index.rst:463
+#: ../../source/designer/commands/index.rst:468
 msgid "**Switch Engine release train**"
 msgstr "**スイッチエンジンの解放の列車**"
 
-#: ../../source/designer/commands/index.rst:464
+#: ../../source/designer/commands/index.rst:469
 msgid ":code:`Axon Ivy: Switch Engine release train`"
 msgstr ":code:`Axon Ivy: スイッチエンジンリリース列車`"
 
-#: ../../source/designer/commands/index.rst:466
+#: ../../source/designer/commands/index.rst:471
 msgid "Switches the Axon Ivy Engine release train. For advanced use only, refer to :ref:`designer-advanced-setup` for more information."
 msgstr "Axon Ivy Engine のリリーストレインを切り替えます。上級者向けの機能です。詳細については :ref:`designer-advanced-setup` を参照してください。"
 
-#: ../../source/designer/commands/index.rst:468
+#: ../../source/designer/commands/index.rst:473
 msgid "**Reveal Project in File System**"
 msgstr "**ファイルシステムでのプロジェクト**"
 
-#: ../../source/designer/commands/index.rst:469
+#: ../../source/designer/commands/index.rst:474
 msgid ":code:`Axon Ivy: Reveal Project in File System`"
 msgstr ":code:`Axon Ivy:ファイルシステム` でRevealプロジェクト"
 
-#: ../../source/designer/commands/index.rst:471
+#: ../../source/designer/commands/index.rst:476
 msgid "Reveals the selected Axon Ivy project or resource in the operating system's file system."
 msgstr "オペレーティングシステムのファイルシステムで選択したAxon Ivyプロジェクトまたはリソースを明らかにします."
 
@@ -1127,34 +1139,22 @@ msgid "Java Debug"
 msgstr "Java デバッグ"
 
 #: ../../source/designer/debug.rst:30
-msgid "Set a breakpoint somewhere in a Java file as described here `Setting a breakpoint <https://code.visualstudio.com/docs/debugtest/debugging#_breakpoints>`_"
-msgstr "ここに記載されているようにJavaファイル内のブレークポイントを設定 <https://code.visualstudio.com/docs/debugtest/debugging#_breakpoints>`"
+msgid "Activate the :ref:`designer-settings-run-engine-debug` setting"
+msgstr ":ref:`designer-settings-run-engine-debug` 設定を有効にします。"
 
 #: ../../source/designer/debug.rst:31
-msgid "Update the :ref:`designer-settings-vmargs` setting with the string"
-msgstr "文字列で :ref:`designer-settings-vmargs` 設定を更新"
+msgid "Restart the extension, so that the setting can take effect by running :code:`Developer: Reload Window`"
+msgstr ":code:`Developer: Reload Window` を実行して拡張機能を再起動し、設定を反映します。"
+
+#: ../../source/designer/debug.rst:32
+msgid "Then start the Java debugger by running :code:`Axon Ivy: Attach Java Debugger`"
+msgstr "次に、:code:`Axon Ivy: Attach Java Debugger` を実行して Java デバッガーを起動します。"
 
 #: ../../source/designer/debug.rst:33
-msgid ":code:`-agentlib:jdwp=transport=dt_socket,server=y,address=*:8000,suspend=n`"
-msgstr ":code:`-agentlib:jdwp=transport=dt_socket,server=y,address=*:8000,suspend=n`"
+msgid "Set a breakpoint somewhere in a Java file as described here `Setting a breakpoint <https://code.visualstudio.com/docs/debugtest/debugging#_breakpoints>`_"
+msgstr "ここで説明されているように、Java ファイル内にブレークポイントを設定します: `ブレークポイントの設定 <https://code.visualstudio.com/docs/debugtest/debugging#_breakpoints>`_"
 
 #: ../../source/designer/debug.rst:35
-msgid "Restart the extension, so that the settings can take effect by running :code:`Developer: Reload Window`"
-msgstr ":code:`Developer: Reload Window` を実行することで設定が有効になるように、拡張子を再起動します"
-
-#: ../../source/designer/debug.rst:36
-msgid "Create a new :code:`launch.json` configuration as described here: `Create a debug configuration file <https://code.visualstudio.com/docs/debugtest/debugging-configuration#_create-a-debug-configuration-file>`_"
-msgstr "ここで説明する新しい:code:`launch.json`設定を作成します。`デバッグ設定ファイルを作成する<https://code.visualstudio.com/docs/debugtest/debugging-configuration#_create-a-debug-configuration-file>`"
-
-#: ../../source/designer/debug.rst:37
-msgid "Select `Java`"
-msgstr "`Java` を選択"
-
-#: ../../source/designer/debug.rst:38
-msgid "Then add a java launch configuration to your :file:`.vscode/launch.json` file."
-msgstr ""
-
-#: ../../source/designer/debug.rst:55
 msgid "Starting your process simulation should now stop at the breakpoint and let you inspect your Java classes."
 msgstr "プロセスのシミュレーションを開始すると、ブレイクポイントで停止し、Java クラスを調べることができます."
 
@@ -1198,139 +1198,143 @@ msgstr "拡張機能から実行"
 msgid "This setting must always be activated. Deactivating it is for extension debugging only and will break your Axon Ivy Designer."
 msgstr "この設定は必ず有効にする必要があります。 拡張デバッグのみのため、アクティベーションを解除し、Axon Ivy Designer を破棄します."
 
-#: ../../source/designer/designer-settings.rst:32
+#: ../../source/designer/designer-settings.rst:33
+msgid "Run Engine In Debug Mode"
+msgstr "エンジンをデバッグモードで実行"
+
+#: ../../source/designer/designer-settings.rst:34
+msgid "This setting enables remote debugging for the engine. It allows you to debug Java classes referenced in your projects."
+msgstr "この設定を有効にすると、エンジンのリモートデバッグが可能になります。プロジェクトで参照されている Java クラスをデバッグできます。"
+
+#: ../../source/designer/designer-settings.rst:38
 msgid "Release Train"
 msgstr "リリース系列"
 
-#: ../../source/designer/designer-settings.rst:33
+#: ../../source/designer/designer-settings.rst:39
 msgid "Advanced use only. This setting should be empty."
 msgstr "高度な使用のみ. この設定は空でなければなりません."
 
-#: ../../source/designer/designer-settings.rst:35
+#: ../../source/designer/designer-settings.rst:41
 msgid "Only set it, if you want to work with a specific extension or engine version, as described in :ref:`designer-advanced-setup`"
 msgstr ":ref:`designer-advanced-setup` で説明されているように、特定の拡張子またはエンジンバージョンで動作する場合のみ、設定します"
 
-#: ../../source/designer/designer-settings.rst:39
+#: ../../source/designer/designer-settings.rst:45
 msgid "Engine URL"
 msgstr "Engine の URL"
 
-#: ../../source/designer/designer-settings.rst:40
+#: ../../source/designer/designer-settings.rst:46
 msgid "Can be ignored, not relevant."
 msgstr "無視できません."
 
-#: ../../source/designer/designer-settings.rst:45
+#: ../../source/designer/designer-settings.rst:51
 msgid "Vm Args"
 msgstr "Vmのラグ"
 
-#: ../../source/designer/designer-settings.rst:46
+#: ../../source/designer/designer-settings.rst:52
 msgid "Here you can specify additional arguments for the engine that is run in the background by the extension."
 msgstr "ここでは、拡張子でバックグラウンドで実行されるエンジンの追加の引数を指定できます."
 
-#: ../../source/designer/designer-settings.rst:48
-msgid "As mentioned in the description, this is mainly used for debugging your Java classes. Refer to the :ref:`debug-java` chapter for more information about debugging."
-msgstr "説明にあるように、これは主に Java クラスのデバッグに使用されます。 詳細については :ref:`debug-java` の章を参照してください。"
-
-#: ../../source/designer/designer-settings.rst:53
+#: ../../source/designer/designer-settings.rst:57
 msgid "Axon Ivy > Project"
 msgstr "Axon Ivy > Project"
 
-#: ../../source/designer/designer-settings.rst:56
+#: ../../source/designer/designer-settings.rst:60
 msgid "Exclude Patterns"
 msgstr "除外パターン"
 
-#: ../../source/designer/designer-settings.rst:57
+#: ../../source/designer/designer-settings.rst:61
 msgid "Allows you to specify patterns that should be excluded from the Axon Ivy project scanner. This might be useful if you have many different projects in your workspace."
 msgstr "Axon Ivyプロジェクトスキャナーから除外すべきパターンを指定できます。 ワークスペースにさまざまなプロジェクトがある場合に便利です."
 
-#: ../../source/designer/designer-settings.rst:62
+#: ../../source/designer/designer-settings.rst:66
 msgid "Maximum Number"
 msgstr "最大数"
 
-#: ../../source/designer/designer-settings.rst:63
+#: ../../source/designer/designer-settings.rst:67
 msgid "Upper limit for the number of projects that will be detected."
 msgstr "検出されるプロジェクト数の上限."
 
-#: ../../source/designer/designer-settings.rst:70 ../../source/index.rst:2
+#: ../../source/designer/designer-settings.rst:74 ../../source/index.rst:2
 msgid "Axon Ivy"
 msgstr "Axon Ivy"
 
-#: ../../source/designer/designer-settings.rst:73
+#: ../../source/designer/designer-settings.rst:77
 msgid "Browser"
 msgstr "ブラウザー"
 
-#: ../../source/designer/designer-settings.rst:74
+#: ../../source/designer/designer-settings.rst:78
 msgid "Which browser is used to open the Axon Ivy content. By default, this is set to the internal VS Code browser. Change it to :code:`externalBrowser` if you want to open the content in your systems browser."
 msgstr "どのブラウザがアクソンアイビーコンテンツを開くために使用されます。 デフォルトでは、これは内部VSコードブラウザに設定されます。 システムブラウザでコンテンツを開く場合は、 :code:`externalBrowser` に変更します."
 
-#: ../../source/designer/designer-settings.rst:81
+#: ../../source/designer/designer-settings.rst:85
 msgid "Workspace Validation"
 msgstr "ワークスペースの検証"
 
-#: ../../source/designer/designer-settings.rst:82
+#: ../../source/designer/designer-settings.rst:86
 msgid "This setting lets you enable and disable the different validators in case you don't want to see the warnings and errors. During development, it can be helpful to temporarily disable the validators for specific file types."
 msgstr "この設定では、警告やエラーが表示されたくない場合に、さまざまなバリデータを有効にして無効にします。 開発中は、特定のファイルタイプのバリデータを一時的に無効にすることができます."
 
-#: ../../source/designer/designer-settings.rst:85
+#: ../../source/designer/designer-settings.rst:89
 msgid "To troubleshoot workspace validation, open the **Output** view and select **Axon Ivy Validation**. At the default log level, the channel shows when a workspace validation starts and finishes, including its total duration. To see more detail, set the log level for this channel to **Debug**. The debug output lists the validators that ran and how long each took."
-msgstr ""
+msgstr "ワークスペース検証の問題を調査するには、**出力** ビューを開き、**Axon Ivy Validation** を選択します。既定のログレベルでは、検証の開始と終了、および所要時間が表示されます。詳細を確認するには、このチャネルのログレベルを **Debug** に設定します。デバッグ出力には、実行された検証機能とそれぞれの所要時間が表示されます。"
 
-#: ../../source/designer/designer-settings.rst:94
+#: ../../source/designer/designer-settings.rst:98
 msgid "Axon Ivy > Process > Animation"
 msgstr "Axon Ivy > Process > Animation"
 
-#: ../../source/designer/designer-settings.rst:99
+#: ../../source/designer/designer-settings.rst:103
 msgid "Process Animation"
 msgstr "プロセスアニメーション"
 
-#: ../../source/designer/designer-settings.rst:100
+#: ../../source/designer/designer-settings.rst:104
 msgid "This setting lets you enable or disable the process animation. If enabled, whenever you simulate a process, the animation will visually guide you through the triggered processes."
 msgstr "この設定では、プロセスアニメーションを有効にまたは無効にすることができます。 有効にすると、プロセスをシミュレートすると、アニメーションはトリガーされたプロセスを視覚的にガイドします."
 
-#: ../../source/designer/designer-settings.rst:107
+#: ../../source/designer/designer-settings.rst:111
 msgid "Mode"
 msgstr "モード"
 
-#: ../../source/designer/designer-settings.rst:108
+#: ../../source/designer/designer-settings.rst:112
 msgid "Specify the process animation mode. The following modes are available:"
 msgstr "プロセスアニメーションのモードを指定します。次のモードを利用できます："
 
-#: ../../source/designer/designer-settings.rst:111
+#: ../../source/designer/designer-settings.rst:115
 msgid "Show and open all touched processes (default)"
 msgstr "すべてのタッチされたプロセスを表示し、開く (デフォルト)"
 
-#: ../../source/designer/designer-settings.rst:112
+#: ../../source/designer/designer-settings.rst:116
 msgid "Follow only in the current editor on top"
 msgstr "上の現在のエディタでのみフォロー"
 
-#: ../../source/designer/designer-settings.rst:113
+#: ../../source/designer/designer-settings.rst:117
 msgid "Follow only in open editors"
 msgstr "開いているエディターのみを追従"
 
-#: ../../source/designer/designer-settings.rst:114
+#: ../../source/designer/designer-settings.rst:118
 msgid "Do not enter dialog logic"
 msgstr "ダイアログロジックに入らない"
 
-#: ../../source/designer/designer-settings.rst:115
+#: ../../source/designer/designer-settings.rst:119
 msgid "Follow only top-level business processes"
 msgstr "トップレベルのビジネスプロセスのみをフォロー"
 
-#: ../../source/designer/designer-settings.rst:121
+#: ../../source/designer/designer-settings.rst:125
 msgid "Speed"
 msgstr "速度"
 
-#: ../../source/designer/designer-settings.rst:122
+#: ../../source/designer/designer-settings.rst:126
 msgid "Adjust the speed of the process animation."
 msgstr "プロセスアニメーションの速度を調整します。"
 
-#: ../../source/designer/designer-settings.rst:126
+#: ../../source/designer/designer-settings.rst:130
 msgid "Axon Ivy > Local Mcp"
 msgstr "アクソンアイビー > ローカルマップ"
 
-#: ../../source/designer/designer-settings.rst:127
+#: ../../source/designer/designer-settings.rst:131
 msgid "Enable local loopback MCP endpoints for third-party harness automation clients."
 msgstr "サードパーティ製のハーネスオートメーションクライアント用のローカルループバックMCPエンドポイントを有効にします."
 
-#: ../../source/designer/designer-settings.rst:131
+#: ../../source/designer/designer-settings.rst:135
 msgid "Use only on trusted machines."
 msgstr "信頼できる機械だけを使用して下さい."
 
@@ -1681,7 +1685,7 @@ msgstr "保存"
 
 #: ../../source/designer/installation/comprehensive-requirements.rst:55
 msgid "To use the full functionality of the Axon Ivy Designer, the system should have Maven version greater than or equal to 3.9.0 but less than 4.0.0 installed."
-msgstr ""
+msgstr "Axon Ivy Designer のすべての機能を使用するには、Maven 3.9.0 以上 4.0.0 未満をシステムにインストールしてください。"
 
 #: ../../source/designer/installation/comprehensive-requirements.rst:58
 msgid "Technically speaking, the Designer works without a valid Maven installation, but will report errors on a few operations. It is therefore strictly recommended to properly set up a Maven installation. The extension will check the Maven installation at startup and warn you accordingly."
@@ -1693,7 +1697,7 @@ msgstr "システムに Maven 3.9.x がインストールされているか確�
 
 #: ../../source/designer/installation/comprehensive-requirements.rst:69
 msgid "If the command returns ``Command 'mvn' not found`` or a different version than >=3.9.0 but <4.0.0, follow the `Maven installation <https://maven.apache.org/install?utm_source=openai>`_"
-msgstr ""
+msgstr "コマンドが ``Command 'mvn' not found`` を返す場合、またはバージョンが 3.9.0 以上 4.0.0 未満でない場合は、`Maven のインストール <https://maven.apache.org/install?utm_source=openai>`_ に従ってください。"
 
 #: ../../source/designer/installation/comprehensive-requirements.rst:77
 msgid "User Permissions"
@@ -1966,7 +1970,7 @@ msgstr ":ref:`Maven <designer-install-maven>`"
 
 #: ../../source/designer/installation/index.rst:53
 msgid "Maven version greater than or equal to 3.9.0 but less than 4.0.0 must be installed."
-msgstr ""
+msgstr "Maven 3.9.0 以上 4.0.0 未満をインストールする必要があります。"
 
 #: ../../source/designer/installation/index.rst:54
 msgid ":ref:`User permissions <designer-install-user-permissions>`"
@@ -2181,7 +2185,7 @@ msgstr "コマンド: ``Output: 出力ビューにフォーカス``"
 
 #: ../../source/designer/views/index.rst:112
 msgid "The Output view is by default located in the bottom-middle panel. Use the dropdown on the right to switch between different channels. All the ``Axon Ivy`` channels provide logs for different operations and allow you to trace and understand the operations by the extension."
-msgstr ""
+msgstr "出力ビューは既定では下部中央のパネルにあります。右側のドロップダウンを使用して、チャネルを切り替えます。すべての ``Axon Ivy`` チャネルは、さまざまな操作のログを提供し、拡張機能の動作を追跡して理解するのに役立ちます。"
 
 #: ../../source/designer/views/index.rst:120
 msgid "Codegen Log"
@@ -2197,7 +2201,7 @@ msgstr "Engine ログ"
 
 #: ../../source/designer/views/index.rst:125
 msgid "The Engine log contains the logs of the running engine itself, e.g. the Engine instance that is launched by the Designer upon start. There you will find any logs and errors that happened in the backend."
-msgstr ""
+msgstr "Engine ログには、実行中の Engine 自体のログ（Designer の起動時に開始される Engine インスタンスなど）が含まれます。バックエンドで発生したログやエラーを確認できます。"
 
 #: ../../source/designer/views/index.rst:129
 msgid "Extension Log"
@@ -2205,7 +2209,7 @@ msgstr "拡張機能ログ"
 
 #: ../../source/designer/views/index.rst:130
 msgid "The Extension log contains information about warnings and errors that pertain the extension itself."
-msgstr ""
+msgstr "拡張機能ログには、拡張機能自体に関する警告やエラーの情報が含まれます。"
 
 #: ../../source/designer/views/index.rst:135
 #: ../../source/engine-guide/monitoring/logging.rst:50
@@ -2238,15 +2242,15 @@ msgstr "Axon Ivy のスクリプト言語の詳細については、「 :ref:`iv
 
 #: ../../source/designer/vscode-basics.rst:2
 msgid "VS Code Basics"
-msgstr ""
+msgstr "VS Code の基本"
 
 #: ../../source/designer/vscode-basics.rst:4
 msgid "Before diving into the Axon Ivy-specific functionality provided by the Designer extension, this chapter introduces some fundamental VS Code concepts used by the Designer."
-msgstr ""
+msgstr "Designer 拡張機能が提供する Axon Ivy 固有の機能を説明する前に、この章では Designer で使用する VS Code の基本的な概念を紹介します。"
 
 #: ../../source/designer/vscode-basics.rst:6
 msgid "VS Code itself is very well documented. For an in-depth introduction, refer to the `VS Code Documentation: Documentation <https://code.visualstudio.com/docs>`_ and for a UI overview specifically to `VS Code Documentation: UI <https://code.visualstudio.com/docs/editing/getting-started/userinterface>`_."
-msgstr ""
+msgstr "VS Code 自体には充実したドキュメントがあります。詳しい入門については `VS Code ドキュメント: ドキュメント <https://code.visualstudio.com/docs>`_ を、特に UI の概要については `VS Code ドキュメント: UI <https://code.visualstudio.com/docs/editing/getting-started/userinterface>`_ を参照してください。"
 
 #: ../../source/designer/vscode-basics.rst:12
 msgid "Workspace"
@@ -2254,19 +2258,19 @@ msgstr "ワークスペース"
 
 #: ../../source/designer/vscode-basics.rst:14
 msgid "`VS Code Documentation: Workspace <https://code.visualstudio.com/docs/editing/workspaces/workspaces>`_"
-msgstr ""
+msgstr "`VS Code ドキュメント: ワークスペース <https://code.visualstudio.com/docs/editing/workspaces/workspaces>`_"
 
 #: ../../source/designer/vscode-basics.rst:16
 msgid "The VS Code workspace represents the folder or set of folders that are currently open. The file explorer view on the left displays the folders and files in the workspace. Extensions can use the workspace to access project files and offer functionality that is specific to the currently open workspace."
-msgstr ""
+msgstr "VS Code のワークスペースは、現在開いているフォルダーまたはフォルダーの集合を表します。左側のファイルエクスプローラービューには、ワークスペース内のフォルダーとファイルが表示されます。拡張機能はワークスペースを使用してプロジェクトファイルにアクセスし、現在開いているワークスペースに固有の機能を提供できます。"
 
 #: ../../source/designer/vscode-basics.rst:21
 msgid "An Axon Ivy project is simply a folder with specific files in it and the Designer organizes those projects within a workspace."
-msgstr ""
+msgstr "Axon Ivy プロジェクトは、特定のファイルを含むフォルダーです。Designer はこれらのプロジェクトをワークスペース内に整理します。"
 
 #: ../../source/designer/vscode-basics.rst:27
 msgid "Command and the Command Palette"
-msgstr ""
+msgstr "コマンドとコマンドパレット"
 
 #: ../../source/designer/vscode-basics.rst:29
 msgid "`VS Code Documentation: Command Palette <https://code.visualstudio.com/docs/editing/getting-started/userinterface#_command-palette>`_"
@@ -2274,19 +2278,19 @@ msgstr "コマンドパレット <https://code.visualstudio.com/docs/editing/get
 
 #: ../../source/designer/vscode-basics.rst:31
 msgid "A command is an action that can be executed by the user. Virtually everything you can do within VS Code can be achieved by running the respective commands. A rule of thumb is that everything you can click can also be accessed through a command. For example, instead of clicking ``File > Open File...``, you can achieve the exact same action by executing the command ``File: Open File...``. This will open the same file picker UI."
-msgstr ""
+msgstr "コマンドは、ユーザーが実行できるアクションです。VS Code 内で行えることのほとんどは、対応するコマンドを実行して実現できます。一般に、クリックできるものはコマンドからも操作できます。例えば、``File > Open File...`` をクリックする代わりに、``File: Open File...`` コマンドを実行しても同じ操作を行えます。同じファイル選択 UI が開きます。"
 
 #: ../../source/designer/vscode-basics.rst:37
 msgid "VS Code provides many built-in commands, and extensions such as the Axon Ivy Designer can contribute additional custom commands. Commands are commonly invoked through the **Command Palette**."
-msgstr ""
+msgstr "VS Code には多くの組み込みコマンドがあり、Axon Ivy Designer などの拡張機能も独自のコマンドを追加できます。コマンドは通常、**コマンドパレット**から実行します。"
 
 #: ../../source/designer/vscode-basics.rst:40
 msgid "You can open the Command Palette by pressing ``Ctrl+Shift+P`` or by clicking the top search bar and typing ``>``."
-msgstr ""
+msgstr "``Ctrl+Shift+P`` を押すか、上部の検索バーをクリックして ``>`` と入力すると、コマンドパレットを開けます。"
 
 #: ../../source/designer/vscode-basics.rst:43
 msgid "In the Command Palette, you can enter a search string to find matching commands. To see Axon Ivy-related commands, for example, type ``Axon Ivy:`` to display commands contributed by the Designer extension."
-msgstr ""
+msgstr "コマンドパレットに検索文字列を入力して、一致するコマンドを検索できます。例えば、Axon Ivy 関連のコマンドを表示するには ``Axon Ivy:`` と入力します。Designer 拡張機能が追加したコマンドが表示されます。"
 
 #: ../../source/designer/vscode-basics.rst:46
 #: ../../source/designer/vscode-basics.rst:49
@@ -2295,7 +2299,7 @@ msgstr "コマンドパレット"
 
 #: ../../source/designer/vscode-basics.rst:51
 msgid "As explained later in more detail in :ref:`commands`, the Designer contributes its own commands to VS Code. These commands can be used to work with the Axon Ivy platform."
-msgstr ""
+msgstr "後述の :ref:`commands` で詳しく説明するように、Designer は独自のコマンドを VS Code に追加します。これらのコマンドを使用して Axon Ivy プラットフォームを操作できます。"
 
 #: ../../source/designer/vscode-basics.rst:57
 msgid "Notifications & Status Bar"
@@ -2303,7 +2307,7 @@ msgstr "通知とステータスバー"
 
 #: ../../source/designer/vscode-basics.rst:58
 msgid "The VS Code UI communicates progress and errors through two elements: The notifications list in the bottom-right and the status bar in the bottom-left."
-msgstr ""
+msgstr "VS Code の UI は、右下の通知一覧と左下のステータスバーという 2 つの要素を通じて、進行状況やエラーを伝えます。"
 
 #: ../../source/designer/vscode-basics.rst:61
 msgid "When working in VS Code executing commands, it is helpful to always keep an eye on both UI elements, as they help you keep informed about the status of the extension and its operations."
@@ -2315,11 +2319,11 @@ msgstr "**通知**"
 
 #: ../../source/designer/vscode-basics.rst:65
 msgid "`VS Code Documentation: Notifications <https://code.visualstudio.com/api/ux-guidelines/notifications>`_"
-msgstr ""
+msgstr "`VS Code ドキュメント: 通知 <https://code.visualstudio.com/api/ux-guidelines/notifications>`_"
 
 #: ../../source/designer/vscode-basics.rst:67
 msgid "The notifications are located at the bottom-right of the screen, indicated by the bell icon. This is the primary UI element that helps you understand if a command was successful or if there was an error."
-msgstr ""
+msgstr "通知は画面右下にあり、ベルのアイコンで示されます。コマンドが成功したか、エラーが発生したかを確認するための主要な UI 要素です。"
 
 #: ../../source/designer/vscode-basics.rst:70
 msgid "Apart from error and success messages, the notification often offers additional actions like jumping to a log to see more details."
@@ -2339,7 +2343,7 @@ msgstr "ステータスバーは、VSコードウィンドウの左下にあるU
 
 #: ../../source/designer/vscode-basics.rst:80
 msgid "The Axon Ivy extension contributes its own status bar."
-msgstr ""
+msgstr "Axon Ivy 拡張機能は独自のステータスバーを追加します。"
 
 #: ../../source/designer/vscode-basics.rst:82
 msgid "Hovering over the status bar will display information regarding the state of the extension and the engine it is connected to. Clicking it will open a context menu with different commands and options."
@@ -2360,7 +2364,7 @@ msgstr "`VS コード ドキュメンテーション: 設定 <https://code.visua
 
 #: ../../source/designer/vscode-basics.rst:102
 msgid "You can configure almost all UIs and behaviors in the VS Code settings. They are a list of key-value pairs in ``settings.json`` files. As with commands, there are many built-in settings, but also extensions can supply their own settings that steer the behavior of the extension. The Axon Ivy Designer supplies its own small set of settings, which are explained in more depth in the :ref:`designer-settings`."
-msgstr ""
+msgstr "VS Code の設定では、ほとんどすべての UI と動作を構成できます。設定は ``settings.json`` ファイル内のキーと値の一覧です。コマンドと同様に、多くの組み込み設定があり、拡張機能も独自の動作を制御する設定を提供できます。Axon Ivy Designer が提供する設定については、:ref:`designer-settings` で詳しく説明します。"
 
 #: ../../source/designer/vscode-basics.rst:105
 msgid "VS Code settings come in a layered system: User and Workspace settings. User settings are applied globally for each new Workspace you open, while Workspace settings only apply to your current workspace. If both are set, Workspace settings win. If only a User setting is set, it will be applied to new workspaces automatically."
@@ -2368,11 +2372,11 @@ msgstr "VS コード設定は、レイヤー化されたシステム: ユーザ�
 
 #: ../../source/designer/vscode-basics.rst:108
 msgid "Unless you clean them up regularly, using the User settings could potentially lead to a messy configuration with unintended consequences. It is **safer to stick to Workspace settings only**. The downside is that you will have to replicate some settings when starting a fresh workspace."
-msgstr ""
+msgstr "定期的に整理しないと、ユーザー設定を使用することで意図しない結果を招く複雑な構成になる可能性があります。**ワークスペース設定のみを使用する方が安全です**。その代わり、新しいワークスペースを開始するときに一部の設定を再設定する必要があります。"
 
 #: ../../source/designer/vscode-basics.rst:110
 msgid "You can open the Settings UI by pressing ``Ctrl+,`` or by opening the Command Palette (``Ctrl+Shift+P``) and executing the command ``Preferences: Open Settings (UI)``. This will open the User settings by default, as visible in the :code:`User` tab."
-msgstr ""
+msgstr "``Ctrl+,`` を押すか、コマンドパレット（``Ctrl+Shift+P``）を開いて ``Preferences: Open Settings (UI)`` コマンドを実行すると、設定 UI を開けます。既定ではユーザー設定が開き、:code:`User` タブに表示されます。"
 
 #: ../../source/designer/vscode-basics.rst:112
 msgid "You can switch to the Workspace settings by clicking the :code:`Workspace` tab or directly by executing the command :code:`Preferences: Open Workspace Settings (UI)`"
@@ -2381,7 +2385,7 @@ msgstr ":code:`Workspace` タブをクリックするか、 :code:`Preferences: 
 #: ../../source/designer/vscode-basics.rst:114
 #: ../../source/designer/vscode-basics.rst:117
 msgid "Switch to the **Workspace** tab."
-msgstr ""
+msgstr "**Workspace** タブに切り替えます。"
 
 #: ../../source/designer/vscode-basics.rst:122
 msgid "Profiles"
@@ -2389,15 +2393,15 @@ msgstr "プロファイル"
 
 #: ../../source/designer/vscode-basics.rst:124
 msgid "`VS Code Documentation: Profiles <https://code.visualstudio.com/docs/configure/profiles>`_"
-msgstr ""
+msgstr "`VS Code ドキュメント: プロファイル <https://code.visualstudio.com/docs/configure/profiles>`_"
 
 #: ../../source/designer/vscode-basics.rst:126
 msgid "A VS Code profile is a saved set of VS Code configurations, settings and installed extensions. You might use VS Code not only for Axon Ivy projects, but also for, for example, Python development which is completely independent of your work with Axon Ivy. In that example, you should have two separate profiles: One for Axon Ivy and one for Python. The reason for this is, that you don't want to have more extensions installed than necessary, since they might interfere."
-msgstr ""
+msgstr "VS Code プロファイルは、VS Code の構成、設定、およびインストール済み拡張機能を保存したセットです。Axon Ivy プロジェクトだけでなく、Axon Ivy とは無関係な Python 開発などにも VS Code を使用することがあるでしょう。その場合は、Axon Ivy 用と Python 用の 2 つのプロファイルを用意します。不要な拡張機能をインストールすると互いに干渉する可能性があるためです。"
 
 #: ../../source/designer/vscode-basics.rst:131
 msgid "Follow the VS Code docs above on how to create a profile. A very simple Axon Ivy profile would look like this:"
-msgstr ""
+msgstr "プロファイルの作成方法については、上記の VS Code ドキュメントを参照してください。Axon Ivy 用のシンプルなプロファイルは次のようになります。"
 
 #: ../../source/designer/vscode-basics.rst:133
 #: ../../source/designer/vscode-basics.rst:136
@@ -2424,7 +2428,7 @@ msgstr "エディタは、ファイルが開き、表示されているメイン
 
 #: ../../source/designer/vscode-basics.rst:156
 msgid "For example, the Designer provides, among others, a specialized :ref:`designer-editors-process` for ``.p.json`` files that displays a graphical view of an Axon Ivy process."
-msgstr ""
+msgstr "例えば、Designer には、Axon Ivy プロセスをグラフィカルに表示する、``.p.json`` ファイル専用の :ref:`designer-editors-process` などが用意されています。"
 
 #: ../../source/designer/vscode-basics.rst:159
 msgid "Double-clicking ``BusinessProcess.p.json`` opens the graphical Process Editor."
@@ -2452,7 +2456,7 @@ msgstr "VSコードのビューは、特定の情報を表示するUIコンテ�
 
 #: ../../source/designer/vscode-basics.rst:183
 msgid "The Axon Ivy Designer contributes its own **Axon Ivy Projects** tree view, which displays all Axon Ivy projects in the currently open workspace."
-msgstr ""
+msgstr "Axon Ivy Designer 独自の **Axon Ivy Projects** ツリービューには、現在開いているワークスペース内のすべての Axon Ivy プロジェクトが表示されます。"
 
 #: ../../source/designer/vscode-basics.rst:186
 #: ../../source/designer/vscode-basics.rst:189
@@ -4802,19 +4806,19 @@ msgstr "セキュリティ"
 
 #: ../../source/engine-guide/integration/cluster/communication/index.rst:16
 msgid "Cluster communication is a trusted internal interface. The default JGroups stack does not authenticate peers or encrypt traffic, and the cluster name is not a secret. A host that can reach the cluster transport may be able to join or send traffic to the cluster."
-msgstr ""
+msgstr "クラスタ通信は、信頼された内部インターフェースです。既定の JGroups スタックはピアを認証せず、通信を暗号化しません。また、クラスタ名は秘密情報ではありません。クラスタトランスポートに接続できるホストは、クラスタに参加したり、クラスタにトラフィックを送信したりできる可能性があります。"
 
 #: ../../source/engine-guide/integration/cluster/communication/index.rst:21
 msgid "For deployments requiring protection against untrusted network participants, configure TLS on the JGroups TCP transport, or use an authenticated, encrypted network layer between nodes. The following is a minimal mutual-TLS example for a TCP stack; add these attributes to its ``<TCP>`` element:"
-msgstr ""
+msgstr "信頼できないネットワーク参加者からの保護が必要なデプロイでは、JGroups TCP トランスポートで TLS を設定するか、ノード間に認証および暗号化されたネットワークレイヤーを使用します。以下は TCP スタックで相互 TLS を使用する最小限の例です。これらの属性を ``<TCP>`` 要素に追加してください。"
 
 #: ../../source/engine-guide/integration/cluster/communication/index.rst:37
 msgid "Set the referenced JVM system properties on each Engine node, for example in :file:`[ivyEngine]/configuration/jvm.options`. One value could be ``-Dcluster.tls.keystore=/path/to/node.p12``. Inject the password properties through your deployment's secret-management process. Each node needs a keystore with its own private key and certificate, and a truststore that trusts the certificates (or issuing CA) of the other cluster nodes. Do not share private keys between nodes. Protect the keystore and truststore files."
-msgstr ""
+msgstr "各 Engine ノードで、例えば :file:`[ivyEngine]/configuration/jvm.options` に、参照されている JVM システムプロパティを設定します。値の例は ``-Dcluster.tls.keystore=/path/to/node.p12`` です。パスワードのプロパティは、デプロイ環境のシークレット管理プロセスを通じて設定してください。各ノードには、独自の秘密鍵と証明書を含むキーストア、および他のクラスタノードの証明書（または発行 CA）を信頼するトラストストアが必要です。ノード間で秘密鍵を共有しないでください。キーストアとトラストストアのファイルを保護してください。"
 
 #: ../../source/engine-guide/integration/cluster/communication/index.rst:46
 msgid "This enables TLS only for the TCP transport. The TCP/IP example below shows transport and discovery configuration only; without the TLS attributes above, it does not authenticate peers or encrypt cluster traffic. If your stack uses ``FD_SOCK2``, restrict its separate failure-detection port to trusted cluster nodes as well; the TCP transport's TLS settings do not protect that listener. Restrict discovery traffic and all other cluster ports to trusted nodes too."
-msgstr ""
+msgstr "これにより TLS が有効になるのは TCP トランスポートのみです。以下の TCP/IP の例はトランスポートと検出の設定のみを示しており、上記の TLS 属性がなければ、ピアの認証やクラスタトラフィックの暗号化は行われません。スタックで ``FD_SOCK2`` を使用する場合は、別個の障害検出ポートも信頼されたクラスタノードに制限してください。TCP トランスポートの TLS 設定は、そのリスナーを保護しません。検出トラフィックと他のすべてのクラスタポートも、信頼されたノードに制限してください。"
 
 #: ../../source/engine-guide/integration/cluster/communication/index.rst:54
 msgid "Discovery"
@@ -4946,7 +4950,7 @@ msgstr "**制限**"
 
 #: ../../source/engine-guide/integration/cluster/index.rst:45
 msgid "Cluster communication is a trusted internal interface. Restrict its network access to trusted cluster nodes, including multicast and discovery traffic. Do not expose it to clients or the public internet. See :ref:`cluster-communication` for additional security guidance."
-msgstr ""
+msgstr "クラスタ通信は、信頼された内部インターフェースです。マルチキャストや検出トラフィックを含め、ネットワークアクセスを信頼されたクラスタノードに制限してください。クライアントやパブリックインターネットに公開しないでください。セキュリティに関する詳細なガイダンスは :ref:`cluster-communication` を参照してください。"
 
 #: ../../source/engine-guide/integration/cluster/index.rst:50
 msgid "Please consider the following restrictions if you want to run an Axon Ivy Engine Cluster:"
@@ -5115,19 +5119,19 @@ msgstr "Axon Ivy Engine は LDAP を介して従来の Microsoft Active Director
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-ad/index.rst:28
 msgid "Exclude disabled accounts from synchronization"
-msgstr ""
+msgstr "無効なアカウントを同期対象から除外する"
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-ad/index.rst:30
 msgid "The Microsoft Active Directory provider does not synchronize an account's enabled or disabled state. Disabled accounts that match the search query therefore remain active in Axon Ivy."
-msgstr ""
+msgstr "Microsoft Active Directory プロバイダーは、アカウントの有効／無効状態を同期しません。そのため、検索条件に一致する無効なアカウントは Axon Ivy で有効なままになります。"
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-ad/index.rst:34
 msgid "To prevent this, configure the LDAP search filter to exclude disabled accounts. Users omitted from synchronization are automatically disabled in Axon Ivy and can no longer log in."
-msgstr ""
+msgstr "これを防ぐには、無効なアカウントを除外するよう LDAP 検索フィルターを設定します。同期対象から除外されたユーザーは Axon Ivy で自動的に無効になり、ログインできなくなります。"
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-ad/index.rst:40
 msgid "**Test your filter before applying it in production.** Previously synchronized users excluded by the updated query will be disabled in Axon Ivy on the next synchronization run. Verify your filter in a test environment or LDAP browser first to avoid unintended deactivation."
-msgstr ""
+msgstr "**本番環境に適用する前に、フィルターをテストしてください。** 更新されたクエリで除外された、以前に同期済みのユーザーは、次回の同期時に Axon Ivy で無効になります。意図しない無効化を避けるため、まずテスト環境または LDAP ブラウザーでフィルターを確認してください。"
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-ad/index.rst:45
 msgid "**Configuration**"
@@ -5135,15 +5139,15 @@ msgstr "設定"
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-ad/index.rst:47
 msgid "Configure the ``UserFilter`` under the directory binding settings in your ``ivy.yaml`` (or via the Engine Cockpit under **Security Systems**)."
-msgstr ""
+msgstr "``ivy.yaml`` のディレクトリバインディング設定で ``UserFilter`` を設定します（または Engine Cockpit の **Security Systems** から設定します）。"
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-ad/index.rst:50
 msgid "The filter uses the standard Active Directory bitwise matching rule :code:`1.2.840.113556.1.4.803` to verify that the :code:`ACCOUNTDISABLE` bit (bit 2) is not set:"
-msgstr ""
+msgstr "このフィルターは、標準の Active Directory ビット単位一致ルール :code:`1.2.840.113556.1.4.803` を使用して、:code:`ACCOUNTDISABLE` ビット（ビット 2）が設定されていないことを確認します。"
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-ad/index.rst:66
 msgid "If you already use a custom user search filter (e.g. filtering by group membership), combine your existing criteria with the check inside an ``(& ...)`` block:"
-msgstr ""
+msgstr "グループメンバーシップによる絞り込みなど、すでにカスタムユーザー検索フィルターを使用している場合は、既存の条件とこのチェックを ``(& ...)`` ブロック内で組み合わせます。"
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-entra-id/index.rst:4
 msgid "Microsoft Entra ID"
@@ -5773,7 +5777,7 @@ msgstr "**一般的な Axon Ivy の MBean の名前の例：**"
 
 #: ../../source/engine-guide/monitoring/jmx.rst:67
 msgid "The name and description of an MBean are available in its meta information. MBeans provide information through attributes and operations."
-msgstr ""
+msgstr "MBean の名前と説明はメタ情報で確認できます。MBean は属性とオペレーションを通じて情報を提供します。"
 
 #: ../../source/engine-guide/monitoring/jmx.rst:71
 msgid "Manipulating attribute values or calling operations on MBeans will immediately change the configuration of your system and can therefore harm your running applications."
@@ -7142,11 +7146,11 @@ msgstr "**アプリケーション** ページには、エンジン上で実行�
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:8
 msgid "Use the Security System tabs to switch between Security Systems. Each tab shows the applications belonging to that Security System."
-msgstr ""
+msgstr "セキュリティシステムのタブを使用して、セキュリティシステムを切り替えます。各タブには、そのセキュリティシステムに属するアプリケーションが表示されます。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:11
 msgid "The table shows the following information for each application:"
-msgstr ""
+msgstr "表には、各アプリケーションについて次の情報が表示されます。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:13
 msgid "**Name** - The application name."
@@ -7154,19 +7158,19 @@ msgstr "アプリケーションのシミュレーション"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:14
 msgid "**Released** - The currently released version."
-msgstr ""
+msgstr "**リリース済み** - 現在リリースされているバージョン。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:15
 msgid "**Deprecated** - Any deprecated versions."
-msgstr ""
+msgstr "**非推奨** - 非推奨となったバージョン。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:17
 msgid "To add a new application, click :guilabel:`Add`."
-msgstr ""
+msgstr "新しいアプリケーションを追加するには、:guilabel:`Add` をクリックします。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:19
 msgid "Click an application to open the :ref:`engine-cockpit-application-detail` page, or click a version to open the :ref:`engine-cockpit-application-version-detail` view."
-msgstr ""
+msgstr "アプリケーションをクリックすると :ref:`engine-cockpit-application-detail` ページが開き、バージョンをクリックすると :ref:`engine-cockpit-application-version-detail` ビューが開きます。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:28
 msgid "Application Detail"
@@ -7182,7 +7186,7 @@ msgstr "Axon Ivy ユーザーには以下の出力フォーマットが有用で
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:34
 msgid ":guilabel:`Activate` activates the version."
-msgstr ""
+msgstr ":guilabel:`Activate` はバージョンを有効化します。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:35
 msgid ":guilabel:`Deactivate` deactivates the version."
@@ -7190,11 +7194,11 @@ msgstr ":guilabel:`説明` REST クライアントの説明。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:36
 msgid ":guilabel:`Release` releases the version and deprecates or archives the previous released one."
-msgstr ""
+msgstr ":guilabel:`Release` はバージョンをリリースし、以前にリリースされたバージョンを非推奨またはアーカイブにします。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:37
 msgid ":guilabel:`Deprecate` deprecates the version, existing cases can still be completed."
-msgstr ""
+msgstr ":guilabel:`Deprecate` はバージョンを非推奨にします。既存のケースは引き続き完了できます。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:38
 msgid ":guilabel:`Archive` archives the version."
@@ -7202,15 +7206,15 @@ msgstr ":guilabel:`Archive` バージョンをアーカイブします."
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:39
 msgid ":guilabel:`Convert` converts the projects of the version to the newest version."
-msgstr ""
+msgstr ":guilabel:`Convert` は、そのバージョンのプロジェクトを最新バージョンに変換します。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:40
 msgid ":guilabel:`Delete` deletes the version and all its projects."
-msgstr ""
+msgstr ":guilabel:`Delete` はバージョンとそのすべてのプロジェクトを削除します。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:42
 msgid "To create a new version, use the dedicated action on this page."
-msgstr ""
+msgstr "新しいバージョンを作成するには、このページの専用アクションを使用します。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:44
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:62
@@ -7228,7 +7232,7 @@ msgstr "アプリケーションの詳細"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:58
 msgid "The **Application Version Detail** page shows all information about a specific application version, including basic information, states, and a list of all projects belonging to this version."
-msgstr ""
+msgstr "**アプリケーションバージョン詳細** ページには、基本情報、状態、このバージョンに属するすべてのプロジェクトの一覧など、特定のアプリケーションバージョンに関する情報が表示されます。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:74
 msgid "Project Detail"
@@ -7236,7 +7240,7 @@ msgstr "ロールの詳細"
 
 #: ../../source/engine-guide/reference/engine-cockpit/applications.rst:76
 msgid "The **Project Detail** page shows all information about an individual project, including basic information, state, and the projects it depends on or is required by."
-msgstr ""
+msgstr "**プロジェクト詳細** ページには、基本情報や状態、依存先および依存元のプロジェクトなど、個々のプロジェクトに関する情報が表示されます。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/configuration.rst:8
 #: ../../source/reference/configuration/variables.rst:4
@@ -8990,7 +8994,7 @@ msgstr "Maven で Axon Ivy プロジェクトをビルドするには、シス�
 
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:40
 msgid "The :ref:`designer-guide-vscode` has Maven capabilities built-in, if you have the `Maven for Java <https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-maven>`__ extension installed (what should be the case if you have our extension installed)."
-msgstr ""
+msgstr "`Maven for Java <https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-maven>`__ 拡張機能をインストールしている場合（弊社の拡張機能をインストールしていれば通常は該当します）、:ref:`designer-guide-vscode` には Maven の機能が組み込まれています。"
 
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:44
 msgid "Open the :ref:`designer-views-maven-view`"
@@ -9042,7 +9046,7 @@ msgstr "CI とテスト"
 
 #: ../../source/getting-productive/ci-testing/index.rst:6
 msgid "Continuous integration (CI) helps you verify changes continuously instead of waiting until the end of a development cycle. A CI server can automatically build your Axon Ivy projects, validate processes and configurations, run tests, and create deployable artifacts whenever changes are committed. This makes problems visible early and keeps the project in a releasable state."
-msgstr ""
+msgstr "継続的インテグレーション（CI）を利用すると、開発サイクルの終了を待たずに変更を継続的に検証できます。CI サーバーは、変更がコミットされるたびに Axon Ivy プロジェクトを自動的にビルドし、プロセスと設定を検証し、テストを実行して、デプロイ可能な成果物を作成できます。これにより、問題を早期に発見し、プロジェクトをリリース可能な状態に保てます。"
 
 #: ../../source/getting-productive/ci-testing/index.rst:12
 msgid "Testing is an essential part of this process. Writing test code can sometimes be tedious and time consuming, but in the long run tests make your life a lot easier:"
@@ -9088,23 +9092,23 @@ msgstr "テストプロジェクトのセットアップ"
 #: ../../source/getting-productive/ci-testing/unit-testing.rst:17
 #: ../../source/getting-productive/ci-testing/web-testing.rst:17
 msgid "Create a test project with the Axon Ivy Designer extension. Run the ``Axon Ivy: New Test Project`` command, or right-click the project you want to test and select **Axon Ivy > New > New Test Project**."
-msgstr ""
+msgstr "Axon Ivy Designer 拡張機能でテストプロジェクトを作成します。``Axon Ivy: New Test Project`` コマンドを実行するか、テスト対象のプロジェクトを右クリックして **Axon Ivy > New > New Test Project** を選択します。"
 
 #: ../../source/getting-productive/ci-testing/process-testing.rst:21
 #: ../../source/getting-productive/ci-testing/unit-testing.rst:21
 #: ../../source/getting-productive/ci-testing/web-testing.rst:21
 msgid "Chose the reference project for which you want to create tests for. If you ran the command from a projects context menu, the command will have preselected that project for you."
-msgstr ""
+msgstr "テストを作成する参照プロジェクトを選択します。プロジェクトのコンテキストメニューからコマンドを実行した場合は、そのプロジェクトがあらかじめ選択されています。"
 
 #: ../../source/getting-productive/ci-testing/process-testing.rst:24
 #: ../../source/getting-productive/ci-testing/unit-testing.rst:24
 #: ../../source/getting-productive/ci-testing/web-testing.rst:24
 msgid "Enter the test project ``name``, ``group ID``, and ``artifact ID``."
-msgstr ""
+msgstr "テストプロジェクトの ``name``、``group ID``、``artifact ID`` を入力します。"
 
 #: ../../source/getting-productive/ci-testing/process-testing.rst:25
 msgid "Choose the ``IvyProcessTest`` test type."
-msgstr ""
+msgstr "テストタイプとして ``IvyProcessTest`` を選択します。"
 
 #: ../../source/getting-productive/ci-testing/process-testing.rst:27
 #: ../../source/getting-productive/ci-testing/unit-testing.rst:27
@@ -9867,7 +9871,7 @@ msgstr "Axon Ivy プロジェクトでカスタム REST サービスを提供す
 
 #: ../../source/getting-productive/connectivity/restapi.rst:61
 msgid "Further information is available in the `Jakarta RESTful Web Services API Specification <https://jakarta.ee/specifications/restful-ws/4.0/apidocs/>`__."
-msgstr ""
+msgstr "詳細については、`Jakarta RESTful Web Services API 仕様 <https://jakarta.ee/specifications/restful-ws/4.0/apidocs/>`__ を参照してください。"
 
 #: ../../source/getting-productive/connectivity/restapi.rst:64
 msgid "Many example REST services are available in the :ref:`ConnectivityDemos <demo-projects>`."
@@ -11169,7 +11173,7 @@ msgstr "Axon Ivy プロジェクトは、アプリケーションを構成する
 
 #: ../../source/getting-productive/process-modeling/projects/index.rst:9
 msgid "Projects can be reused when a project depends on functionality implemented by another project, with the providing project called the **required project** and the using project called the **dependent project**."
-msgstr ""
+msgstr "あるプロジェクトが別のプロジェクトで実装された機能に依存する場合、そのプロジェクトを再利用できます。機能を提供するプロジェクトを**必須プロジェクト**、それを使用するプロジェクトを**依存プロジェクト**と呼びます。"
 
 #: ../../source/getting-productive/process-modeling/projects/index.rst:13
 msgid "In the Designer, projects are created and organized in a VS Code *workspace*. Required projects can be present in the workspace or resolved from a Maven repository. See the :ref:`project-descriptor` for information about declaring these dependencies in :file:`pom.xml`."
@@ -11185,7 +11189,7 @@ msgstr "次のグラフは、プロジェクトの依存関係を示していま
 
 #: ../../source/getting-productive/process-modeling/projects/index.rst:26
 msgid "Dependencies can form a larger graph because required projects may have dependencies of their own. All artifacts reachable through this graph can be reused by the dependent project. The lookup order of directly referenced projects determines which artifact is used when multiple projects provide the same artifact."
-msgstr ""
+msgstr "必須プロジェクト自体が依存関係を持つ場合があるため、依存関係はより大きなグラフを形成することがあります。このグラフを通じて到達できるすべてのアーティファクトを、依存プロジェクトで再利用できます。同じアーティファクトを複数のプロジェクトが提供する場合、直接参照されるプロジェクトの検索順序によって使用されるアーティファクトが決まります。"
 
 #: ../../source/getting-productive/process-modeling/projects/index.rst:36
 msgid "Ivy Archives"
@@ -11197,7 +11201,7 @@ msgstr "通常の Axon Ivy プロジェクトは、頻繁に変更されるア�
 
 #: ../../source/getting-productive/process-modeling/projects/index.rst:42
 msgid "For information about exporting and importing project archives, see the :ref:`designer-export-project` and :ref:`designer-import-project` commands."
-msgstr ""
+msgstr "プロジェクトアーカイブのエクスポートとインポートについては、:ref:`designer-export-project` および :ref:`designer-import-project` コマンドを参照してください。"
 
 #: ../../source/getting-productive/process-modeling/simulation/index.rst:4
 msgid "Simulating processes"
@@ -11213,7 +11217,7 @@ msgstr "シミュレーションの開始"
 
 #: ../../source/getting-productive/process-modeling/simulation/index.rst:18
 msgid "A simulation can be started directly on the :ref:`Start Element <process-editor-quick-actions-start-process>` or on the :ref:`dev-workflow-ui`."
-msgstr ""
+msgstr ":ref:`開始要素 <process-editor-quick-actions-start-process>` または :ref:`dev-workflow-ui` からシミュレーションを直接開始できます。"
 
 #: ../../source/getting-productive/process-modeling/simulation/index.rst:23
 msgid "Preferences"
@@ -11221,7 +11225,7 @@ msgstr "環境設定"
 
 #: ../../source/getting-productive/process-modeling/simulation/index.rst:25
 msgid "You are able to control the simulation flow and speed in the :ref:`preferences <designer-animation-config>`."
-msgstr ""
+msgstr ":ref:`環境設定 <designer-animation-config>` でシミュレーションのフローと速度を制御できます。"
 
 #: ../../source/getting-productive/process-modeling/simulation/index.rst:31
 msgid "Language Settings"
@@ -11229,7 +11233,7 @@ msgstr "言語設定"
 
 #: ../../source/getting-productive/process-modeling/simulation/index.rst:33
 msgid "You can configure the language and formatting settings for a specific user in the :ref:`dev-workflow-ui`. :ref:`Workflow languages <workflow-languages>` can be added in the :ref:`engine-cockpit-security-system-detail`, so the case and task name and descriptions are stored multilingual."
-msgstr ""
+msgstr ":ref:`dev-workflow-ui` で特定のユーザーの言語と書式設定を構成できます。:ref:`engine-cockpit-security-system-detail` で :ref:`ワークフロー言語 <workflow-languages>` を追加すると、ケース名、タスク名、および説明が多言語で保存されます。"
 
 #: ../../source/getting-productive/process-modeling/simulation/index.rst:42
 msgid "Breakpoints"
@@ -13941,15 +13945,15 @@ msgstr ""
 
 #: ../../source/getting-productive/workflow/documents.rst:11
 msgid "The API is available in two scopes:"
-msgstr ""
+msgstr "API は次の 2 つのスコープで利用できます。"
 
 #: ../../source/getting-productive/workflow/documents.rst:13
 msgid "``ivy.case.documents()`` manages documents attached to the current case."
-msgstr ""
+msgstr "``ivy.case.documents()`` は、現在のケースに添付されたドキュメントを管理します。"
 
 #: ../../source/getting-productive/workflow/documents.rst:14
 msgid "``ivy.wf.documents()`` manages documents attached to the current workflow context."
-msgstr ""
+msgstr "``ivy.wf.documents()`` は、現在のワークフローコンテキストに添付されたドキュメントを管理します。"
 
 #: ../../source/getting-productive/workflow/documents.rst:18
 msgid "Adding and writing documents"
@@ -13957,11 +13961,11 @@ msgstr "文書の追加と書き込み"
 
 #: ../../source/getting-productive/workflow/documents.rst:20
 msgid "Create a document with a path, then write its content. Paths use ``/`` as the separator and can contain folders. The path must be unique in the selected case or workflow context. Use the case scope for files that belong to a case, and the workflow scope for files that belong to the current workflow context."
-msgstr ""
+msgstr "パスを指定してドキュメントを作成し、その内容を書き込みます。パスでは ``/`` を区切り文字として使用し、フォルダーを含めることができます。パスは選択したケースまたはワークフローコンテキスト内で一意である必要があります。ケースに属するファイルにはケーススコープを、現在のワークフローコンテキストに属するファイルにはワークフロースコープを使用します。"
 
 #: ../../source/getting-productive/workflow/documents.rst:40
 msgid "``withContentFrom`` accepts different types like simple text or other documents."
-msgstr ""
+msgstr "``withContentFrom`` は、単純なテキストや他のドキュメントなど、さまざまな型を受け取ります。"
 
 #: ../../source/getting-productive/workflow/documents.rst:44
 msgid "Reading documents"
@@ -13973,11 +13977,11 @@ msgstr "コンテキスト内のすべての文書をパスまたはリストす
 
 #: ../../source/getting-productive/workflow/documents.rst:62
 msgid "Moving and deleting documents"
-msgstr ""
+msgstr "ドキュメントの移動と削除"
 
 #: ../../source/getting-productive/workflow/documents.rst:64
 msgid "Move a document to a new path or delete it when it is no longer needed."
-msgstr ""
+msgstr "ドキュメントを新しいパスに移動するか、不要になったときに削除します。"
 
 #: ../../source/getting-productive/workflow/documents.rst:71
 msgid "For long-running processes, keep only the documents that are required by the business process and use stable, meaningful paths."
@@ -13989,15 +13993,15 @@ msgstr "ストレージプロバイダー"
 
 #: ../../source/getting-productive/workflow/documents.rst:78
 msgid "The underlying storage provider is selected by the Engine configuration. The API remains the same when documents are stored locally or in S3, so an application does not need provider-specific document code. See the :ref:`document-storage` configuration for an overview and the :ref:`documents-local` and :ref:`documents-s3` sections for provider-specific settings. The provider can be configured per security system. For clustered Engines, use S3 or make the local storage root available to every node."
-msgstr "エンジンの設定によって基盤となるストレージプロバイダーが選択されます。ドキュメントをローカルまたは S3 に保存しても API は同じなので、アプリケーションにプロバイダー固有のドキュメントコードは必要ありません。設定の概要については :ref:`document-storage` を、プロバイダー固有の設定については :ref:`documents-local` と :ref:`documents-s3` を参照してください。プロバイダーはセキュリティシステムごとに設定できます。クラスター化された Engine では、S3 を使用するか、すべてのノードからローカルストレージのルートにアクセスできるようにしてください。"
+msgstr "基盤となるストレージプロバイダーは Engine の設定で選択します。ドキュメントをローカルまたは S3 に保存する場合でも API は同じであるため、アプリケーションにプロバイダー固有のドキュメントコードは必要ありません。概要については :ref:`document-storage` 設定を、プロバイダー固有の設定については :ref:`documents-local` および :ref:`documents-s3` セクションを参照してください。プロバイダーはセキュリティシステムごとに設定できます。クラスタ化された Engine では、S3 を使用するか、すべてのノードからローカルストレージのルートにアクセスできるようにしてください。"
 
 #: ../../source/getting-productive/workflow/documents.rst:90
 msgid ":public-api:`IDocumentService </ch/ivyteam/ivy/workflow/document/IDocumentService.html>` contains the complete service API."
-msgstr ""
+msgstr ":public-api:`IDocumentService </ch/ivyteam/ivy/workflow/document/IDocumentService.html>` にサービス API の全容が記載されています。"
 
 #: ../../source/getting-productive/workflow/documents.rst:92
 msgid ":public-api:`IDocument </ch/ivyteam/ivy/workflow/document/IDocument.html>` contains document metadata and content access methods."
-msgstr ""
+msgstr ":public-api:`IDocument </ch/ivyteam/ivy/workflow/document/IDocument.html>` にドキュメントのメタデータとコンテンツへのアクセスメソッドが記載されています。"
 
 #: ../../source/getting-productive/workflow/notification.rst:6
 msgid "The Axon Ivy Engine sends notifications to users via different notification channels based on subscription management."
@@ -14559,7 +14563,7 @@ msgid "See also section :ref:`Project <project>`."
 msgstr "「 :ref:`プロジェクト <project>` 」のセクションも参照してください。"
 
 #: ../../source/glossary/glossary.rst:120
-#: ../../source/reference/validation/_overview.rst:185
+#: ../../source/reference/validation/_overview.rst:186
 msgid "Role"
 msgstr "ロール"
 
@@ -14606,7 +14610,7 @@ msgstr "特定のユーザー、ロール、または全員にタスクを割り
 
 #: ../../source/glossary/glossary.rst:172
 #: ../../source/reference/process/process-elements/bpmn-activity-elements.rst:20
-#: ../../source/reference/validation/_overview.rst:191
+#: ../../source/reference/validation/_overview.rst:192
 msgid "User"
 msgstr "ユーザー"
 
@@ -24074,6 +24078,15 @@ msgstr ""
 msgid "**Message:** Process data class '${dataType}' must be of type '${expectedType}'"
 msgstr ""
 
+#: ../../source/reference/validation/codes/ivy.process.process-ids-duplicated.rst:6
+msgid "ivy.process.process-ids-duplicated"
+msgstr "ivy.process.process-ids-duplicated"
+
+#: ../../source/reference/validation/codes/ivy.process.process-ids-duplicated.rst:8
+#, python-brace-format
+msgid "**Message:** Process element IDs must be unique, but '${id}' was found on elements ${elements}"
+msgstr "**メッセージ:** プロセス要素 ID は一意である必要がありますが、'${id}' が要素 ${elements} で見つかりました。"
+
 #: ../../source/reference/validation/codes/ivy.process.process-version-mismatch.rst:6
 msgid "ivy.process.process-version-mismatch"
 msgstr ""
@@ -25840,482 +25853,486 @@ msgid ":doc:`ivy.process.process-data-class-wrong-type <codes/ivy.process.proces
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:138
-msgid ":doc:`ivy.process.process-version-mismatch <codes/ivy.process.process-version-mismatch>`"
+msgid ":doc:`ivy.process.process-ids-duplicated <codes/ivy.process.process-ids-duplicated>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:139
-msgid ":doc:`ivy.process.referenced-error-start-event-not-found <codes/ivy.process.referenced-error-start-event-not-found>`"
+msgid ":doc:`ivy.process.process-version-mismatch <codes/ivy.process.process-version-mismatch>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:140
-msgid ":doc:`ivy.process.request-custom-field-name-empty <codes/ivy.process.request-custom-field-name-empty>`"
+msgid ":doc:`ivy.process.referenced-error-start-event-not-found <codes/ivy.process.referenced-error-start-event-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:141
-msgid ":doc:`ivy.process.responsible-role-not-found <codes/ivy.process.responsible-role-not-found>`"
+msgid ":doc:`ivy.process.request-custom-field-name-empty <codes/ivy.process.request-custom-field-name-empty>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:142
-msgid ":doc:`ivy.process.rest-body-attribute-required <codes/ivy.process.rest-body-attribute-required>`"
+msgid ":doc:`ivy.process.responsible-role-not-found <codes/ivy.process.responsible-role-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:143
-msgid ":doc:`ivy.process.rest-client-not-found <codes/ivy.process.rest-client-not-found>`"
+msgid ":doc:`ivy.process.rest-body-attribute-required <codes/ivy.process.rest-body-attribute-required>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:144
-msgid ":doc:`ivy.process.rest-client-not-selected <codes/ivy.process.rest-client-not-selected>`"
+msgid ":doc:`ivy.process.rest-client-not-found <codes/ivy.process.rest-client-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:145
-msgid ":doc:`ivy.process.rest-parameter-required <codes/ivy.process.rest-parameter-required>`"
+msgid ":doc:`ivy.process.rest-client-not-selected <codes/ivy.process.rest-client-not-selected>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:146
-msgid ":doc:`ivy.process.rest-path-parameter-unused <codes/ivy.process.rest-path-parameter-unused>`"
+msgid ":doc:`ivy.process.rest-parameter-required <codes/ivy.process.rest-parameter-required>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:147
-msgid ":doc:`ivy.process.rest-resource-not-specified <codes/ivy.process.rest-resource-not-specified>`"
+msgid ":doc:`ivy.process.rest-path-parameter-unused <codes/ivy.process.rest-path-parameter-unused>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:148
-msgid ":doc:`ivy.process.rest-response-validation <codes/ivy.process.rest-response-validation>`"
+msgid ":doc:`ivy.process.rest-resource-not-specified <codes/ivy.process.rest-resource-not-specified>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:149
-msgid ":doc:`ivy.process.result-type-not-found <codes/ivy.process.result-type-not-found>`"
+msgid ":doc:`ivy.process.rest-response-validation <codes/ivy.process.rest-response-validation>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:150
-msgid ":doc:`ivy.process.role-not-found <codes/ivy.process.role-not-found>`"
+msgid ":doc:`ivy.process.result-type-not-found <codes/ivy.process.result-type-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:151
-msgid ":doc:`ivy.process.signal-code-invalid <codes/ivy.process.signal-code-invalid>`"
+msgid ":doc:`ivy.process.role-not-found <codes/ivy.process.role-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:152
-msgid ":doc:`ivy.process.signal-code-macro-not-supported <codes/ivy.process.signal-code-macro-not-supported>`"
+msgid ":doc:`ivy.process.signal-code-invalid <codes/ivy.process.signal-code-invalid>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:153
-msgid ":doc:`ivy.process.signal-code-too-many-parts <codes/ivy.process.signal-code-too-many-parts>`"
+msgid ":doc:`ivy.process.signal-code-macro-not-supported <codes/ivy.process.signal-code-macro-not-supported>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:154
-msgid ":doc:`ivy.process.signature-too-long <codes/ivy.process.signature-too-long>`"
+msgid ":doc:`ivy.process.signal-code-too-many-parts <codes/ivy.process.signal-code-too-many-parts>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:155
-msgid ":doc:`ivy.process.task-exception-start-not-found <codes/ivy.process.task-exception-start-not-found>`"
+msgid ":doc:`ivy.process.signature-too-long <codes/ivy.process.signature-too-long>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:156
-msgid ":doc:`ivy.process.task-role-not-found <codes/ivy.process.task-role-not-found>`"
+msgid ":doc:`ivy.process.task-exception-start-not-found <codes/ivy.process.task-exception-start-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:157
-msgid ":doc:`ivy.process.user-dialog-method-name-missing <codes/ivy.process.user-dialog-method-name-missing>`"
+msgid ":doc:`ivy.process.task-role-not-found <codes/ivy.process.task-role-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:158
-msgid ":doc:`ivy.process.user-dialog-not-found <codes/ivy.process.user-dialog-not-found>`"
+msgid ":doc:`ivy.process.user-dialog-method-name-missing <codes/ivy.process.user-dialog-method-name-missing>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:159
-msgid ":doc:`ivy.process.user-dialog-not-selected <codes/ivy.process.user-dialog-not-selected>`"
+msgid ":doc:`ivy.process.user-dialog-not-found <codes/ivy.process.user-dialog-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:160
-msgid ":doc:`ivy.process.user-dialog-start-method-name-missing <codes/ivy.process.user-dialog-start-method-name-missing>`"
+msgid ":doc:`ivy.process.user-dialog-not-selected <codes/ivy.process.user-dialog-not-selected>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:161
-msgid ":doc:`ivy.process.user-dialog-start-not-found <codes/ivy.process.user-dialog-start-not-found>`"
+msgid ":doc:`ivy.process.user-dialog-start-method-name-missing <codes/ivy.process.user-dialog-start-method-name-missing>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:162
-msgid ":doc:`ivy.process.web-content-page-not-found <codes/ivy.process.web-content-page-not-found>`"
+msgid ":doc:`ivy.process.user-dialog-start-not-found <codes/ivy.process.user-dialog-start-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:163
-msgid ":doc:`ivy.process.web-service-not-found <codes/ivy.process.web-service-not-found>`"
+msgid ":doc:`ivy.process.web-content-page-not-found <codes/ivy.process.web-content-page-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:164
-msgid ":doc:`ivy.process.web-service-not-selected <codes/ivy.process.web-service-not-selected>`"
+msgid ":doc:`ivy.process.web-service-not-found <codes/ivy.process.web-service-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:165
-msgid ":doc:`ivy.process.web-service-operation-empty <codes/ivy.process.web-service-operation-empty>`"
+msgid ":doc:`ivy.process.web-service-not-selected <codes/ivy.process.web-service-not-selected>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:166
-msgid ":doc:`ivy.process.web-service-operation-not-found <codes/ivy.process.web-service-operation-not-found>`"
+msgid ":doc:`ivy.process.web-service-operation-empty <codes/ivy.process.web-service-operation-empty>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:167
-msgid ":doc:`ivy.process.web-service-parameter-type-invalid <codes/ivy.process.web-service-parameter-type-invalid>`"
+msgid ":doc:`ivy.process.web-service-operation-not-found <codes/ivy.process.web-service-operation-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:168
-msgid ":doc:`ivy.process.web-service-port-empty <codes/ivy.process.web-service-port-empty>`"
+msgid ":doc:`ivy.process.web-service-parameter-type-invalid <codes/ivy.process.web-service-parameter-type-invalid>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:169
-msgid ":doc:`ivy.process.web-service-port-not-found <codes/ivy.process.web-service-port-not-found>`"
+msgid ":doc:`ivy.process.web-service-port-empty <codes/ivy.process.web-service-port-empty>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:170
-msgid ":doc:`ivy.process.web-service-process-implementation-info <codes/ivy.process.web-service-process-implementation-info>`"
+msgid ":doc:`ivy.process.web-service-port-not-found <codes/ivy.process.web-service-port-not-found>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:171
-msgid ":doc:`ivy.process.web-service-process-name-invalid <codes/ivy.process.web-service-process-name-invalid>`"
+msgid ":doc:`ivy.process.web-service-process-implementation-info <codes/ivy.process.web-service-process-implementation-info>`"
 msgstr ""
 
 #: ../../source/reference/validation/_overview.rst:172
+msgid ":doc:`ivy.process.web-service-process-name-invalid <codes/ivy.process.web-service-process-name-invalid>`"
+msgstr ""
+
+#: ../../source/reference/validation/_overview.rst:173
 msgid ":doc:`ivy.process.web-service-process-name-not-defined <codes/ivy.process.web-service-process-name-not-defined>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:175
+#: ../../source/reference/validation/_overview.rst:176
 msgid "Restclient"
 msgstr "REST クライアント"
 
-#: ../../source/reference/validation/_overview.rst:176
+#: ../../source/reference/validation/_overview.rst:177
 msgid ":doc:`ivy.restclient.duplicate-key-in-project <codes/ivy.restclient.duplicate-key-in-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:177
+#: ../../source/reference/validation/_overview.rst:178
 msgid ":doc:`ivy.restclient.duplicate-key-in-unrelated-project <codes/ivy.restclient.duplicate-key-in-unrelated-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:178
+#: ../../source/reference/validation/_overview.rst:179
 msgid ":doc:`ivy.restclient.feature.class-not-accessible <codes/ivy.restclient.feature.class-not-accessible>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:179
+#: ../../source/reference/validation/_overview.rst:180
 msgid ":doc:`ivy.restclient.feature.default-constructor-missing <codes/ivy.restclient.feature.default-constructor-missing>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:180
+#: ../../source/reference/validation/_overview.rst:181
 msgid ":doc:`ivy.restclient.feature.not-jax-rs-component <codes/ivy.restclient.feature.not-jax-rs-component>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:181
+#: ../../source/reference/validation/_overview.rst:182
 msgid ":doc:`ivy.restclient.key-not-sanitized <codes/ivy.restclient.key-not-sanitized>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:182
+#: ../../source/reference/validation/_overview.rst:183
 msgid ":doc:`ivy.restclient.uri-invalid <codes/ivy.restclient.uri-invalid>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:186
+#: ../../source/reference/validation/_overview.rst:187
 msgid ":doc:`ivy.role.member-not-found <codes/ivy.role.member-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:187
+#: ../../source/reference/validation/_overview.rst:188
 msgid ":doc:`ivy.role.parent-mismatch-across-projects <codes/ivy.role.parent-mismatch-across-projects>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:188
+#: ../../source/reference/validation/_overview.rst:189
 msgid ":doc:`ivy.role.parent-not-found <codes/ivy.role.parent-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:192
+#: ../../source/reference/validation/_overview.rst:193
 msgid ":doc:`ivy.user.role-not-defined <codes/ivy.user.role-not-defined>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:193
+#: ../../source/reference/validation/_overview.rst:194
 msgid ":doc:`ivy.user.user-defined-in-other-project <codes/ivy.user.user-defined-in-other-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:196
+#: ../../source/reference/validation/_overview.rst:197
 msgid "Variable"
 msgstr "変数"
 
-#: ../../source/reference/validation/_overview.rst:197
+#: ../../source/reference/validation/_overview.rst:198
 msgid ":doc:`ivy.variable.duplicate-key <codes/ivy.variable.duplicate-key>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:198
+#: ../../source/reference/validation/_overview.rst:199
 msgid ":doc:`ivy.variable.duplicate-key-in-unrelated-project <codes/ivy.variable.duplicate-key-in-unrelated-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:199
+#: ../../source/reference/validation/_overview.rst:200
 msgid ":doc:`ivy.variable.empty-value <codes/ivy.variable.empty-value>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:200
+#: ../../source/reference/validation/_overview.rst:201
 msgid ":doc:`ivy.variable.invalid-key-info <codes/ivy.variable.invalid-key-info>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:201
+#: ../../source/reference/validation/_overview.rst:202
 msgid ":doc:`ivy.variable.invalid-key-warning <codes/ivy.variable.invalid-key-warning>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:202
+#: ../../source/reference/validation/_overview.rst:203
 msgid ":doc:`ivy.variable.namespace-conflict <codes/ivy.variable.namespace-conflict>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:203
+#: ../../source/reference/validation/_overview.rst:204
 msgid ":doc:`ivy.variable.namespace-conflict-in-other-project <codes/ivy.variable.namespace-conflict-in-other-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:204
+#: ../../source/reference/validation/_overview.rst:205
 msgid ":doc:`ivy.variable.unencrypted-password <codes/ivy.variable.unencrypted-password>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:207
+#: ../../source/reference/validation/_overview.rst:208
 msgid "Webserviceclient"
 msgstr "Web サービスクライアント"
 
-#: ../../source/reference/validation/_overview.rst:208
+#: ../../source/reference/validation/_overview.rst:209
 msgid ":doc:`ivy.webserviceclient.duplicate-key-in-project <codes/ivy.webserviceclient.duplicate-key-in-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:209
+#: ../../source/reference/validation/_overview.rst:210
 msgid ":doc:`ivy.webserviceclient.duplicate-key-in-unrelated-project <codes/ivy.webserviceclient.duplicate-key-in-unrelated-project>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:210
+#: ../../source/reference/validation/_overview.rst:211
 msgid ":doc:`ivy.webserviceclient.key-not-sanitized <codes/ivy.webserviceclient.key-not-sanitized>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:213
+#: ../../source/reference/validation/_overview.rst:214
 msgid "Xhtml"
 msgstr "XHTML"
 
-#: ../../source/reference/validation/_overview.rst:214
+#: ../../source/reference/validation/_overview.rst:215
 msgid ":doc:`ivy.xhtml.boolean.invalid-value <codes/ivy.xhtml.boolean.invalid-value>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:215
+#: ../../source/reference/validation/_overview.rst:216
 msgid ":doc:`ivy.xhtml.converter-id.missing-scope <codes/ivy.xhtml.converter-id.missing-scope>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:216
+#: ../../source/reference/validation/_overview.rst:217
 msgid ":doc:`ivy.xhtml.converter-id.not-found <codes/ivy.xhtml.converter-id.not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:217
+#: ../../source/reference/validation/_overview.rst:218
 msgid ":doc:`ivy.xhtml.converter-id.not-managed <codes/ivy.xhtml.converter-id.not-managed>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:218
+#: ../../source/reference/validation/_overview.rst:219
 msgid ":doc:`ivy.xhtml.define.invalid-parameter <codes/ivy.xhtml.define.invalid-parameter>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:219
+#: ../../source/reference/validation/_overview.rst:220
 msgid ":doc:`ivy.xhtml.define.missing-template <codes/ivy.xhtml.define.missing-template>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:220
+#: ../../source/reference/validation/_overview.rst:221
 msgid ":doc:`ivy.xhtml.define.template-not-found <codes/ivy.xhtml.define.template-not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:221
+#: ../../source/reference/validation/_overview.rst:222
 msgid ":doc:`ivy.xhtml.duplicate-param.detected <codes/ivy.xhtml.duplicate-param.detected>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:222
+#: ../../source/reference/validation/_overview.rst:223
 msgid ":doc:`ivy.xhtml.el.co-uri-argument-empty <codes/ivy.xhtml.el.co-uri-argument-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:223
+#: ../../source/reference/validation/_overview.rst:224
 msgid ":doc:`ivy.xhtml.el.co-uri-argument-not-string <codes/ivy.xhtml.el.co-uri-argument-not-string>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:224
+#: ../../source/reference/validation/_overview.rst:225
 msgid ":doc:`ivy.xhtml.el.co-uri-argument-null <codes/ivy.xhtml.el.co-uri-argument-null>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:225
+#: ../../source/reference/validation/_overview.rst:226
 msgid ":doc:`ivy.xhtml.el.deprecated <codes/ivy.xhtml.el.deprecated>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:226
+#: ../../source/reference/validation/_overview.rst:227
 msgid ":doc:`ivy.xhtml.el.internal-error <codes/ivy.xhtml.el.internal-error>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:227
+#: ../../source/reference/validation/_overview.rst:228
 msgid ":doc:`ivy.xhtml.el.invalid-any-type <codes/ivy.xhtml.el.invalid-any-type>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:228
+#: ../../source/reference/validation/_overview.rst:229
 msgid ":doc:`ivy.xhtml.el.invalid-arithmetic-left-argument <codes/ivy.xhtml.el.invalid-arithmetic-left-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:229
+#: ../../source/reference/validation/_overview.rst:230
 msgid ":doc:`ivy.xhtml.el.invalid-arithmetic-right-argument <codes/ivy.xhtml.el.invalid-arithmetic-right-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:230
+#: ../../source/reference/validation/_overview.rst:231
 msgid ":doc:`ivy.xhtml.el.invalid-assignment-type <codes/ivy.xhtml.el.invalid-assignment-type>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:231
+#: ../../source/reference/validation/_overview.rst:232
 msgid ":doc:`ivy.xhtml.el.invalid-boolean-operator-argument <codes/ivy.xhtml.el.invalid-boolean-operator-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:232
+#: ../../source/reference/validation/_overview.rst:233
 msgid ":doc:`ivy.xhtml.el.invalid-conditional-argument <codes/ivy.xhtml.el.invalid-conditional-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:233
+#: ../../source/reference/validation/_overview.rst:234
 msgid ":doc:`ivy.xhtml.el.invalid-empty-operator-argument <codes/ivy.xhtml.el.invalid-empty-operator-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:234
+#: ../../source/reference/validation/_overview.rst:235
 msgid ":doc:`ivy.xhtml.el.invalid-method-arguments <codes/ivy.xhtml.el.invalid-method-arguments>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:235
+#: ../../source/reference/validation/_overview.rst:236
 msgid ":doc:`ivy.xhtml.el.invalid-not-argument <codes/ivy.xhtml.el.invalid-not-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:236
+#: ../../source/reference/validation/_overview.rst:237
 msgid ":doc:`ivy.xhtml.el.invalid-operator-argument-types <codes/ivy.xhtml.el.invalid-operator-argument-types>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:237
+#: ../../source/reference/validation/_overview.rst:238
 msgid ":doc:`ivy.xhtml.el.invalid-string-concatenation-left-argument <codes/ivy.xhtml.el.invalid-string-concatenation-left-argument>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:238
+#: ../../source/reference/validation/_overview.rst:239
 msgid ":doc:`ivy.xhtml.el.invalid-type <codes/ivy.xhtml.el.invalid-type>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:239
+#: ../../source/reference/validation/_overview.rst:240
 msgid ":doc:`ivy.xhtml.el.local-var-circular-dependency <codes/ivy.xhtml.el.local-var-circular-dependency>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:240
+#: ../../source/reference/validation/_overview.rst:241
 msgid ":doc:`ivy.xhtml.el.missing-bean-variable <codes/ivy.xhtml.el.missing-bean-variable>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:241
+#: ../../source/reference/validation/_overview.rst:242
 msgid ":doc:`ivy.xhtml.el.missing-content <codes/ivy.xhtml.el.missing-content>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:242
+#: ../../source/reference/validation/_overview.rst:243
 msgid ":doc:`ivy.xhtml.el.missing-function <codes/ivy.xhtml.el.missing-function>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:243
+#: ../../source/reference/validation/_overview.rst:244
 msgid ":doc:`ivy.xhtml.el.missing-method <codes/ivy.xhtml.el.missing-method>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:244
+#: ../../source/reference/validation/_overview.rst:245
 msgid ":doc:`ivy.xhtml.el.missing-property <codes/ivy.xhtml.el.missing-property>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:245
+#: ../../source/reference/validation/_overview.rst:246
 msgid ":doc:`ivy.xhtml.el.syntax-error <codes/ivy.xhtml.el.syntax-error>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:246
+#: ../../source/reference/validation/_overview.rst:247
 msgid ":doc:`ivy.xhtml.el.unscoped-bean <codes/ivy.xhtml.el.unscoped-bean>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:247
+#: ../../source/reference/validation/_overview.rst:248
 msgid ":doc:`ivy.xhtml.empty-attribute.value-empty <codes/ivy.xhtml.empty-attribute.value-empty>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:248
+#: ../../source/reference/validation/_overview.rst:249
 msgid ":doc:`ivy.xhtml.escape.false <codes/ivy.xhtml.escape.false>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:249
+#: ../../source/reference/validation/_overview.rst:250
 msgid ":doc:`ivy.xhtml.execute-render.invalid-keyword <codes/ivy.xhtml.execute-render.invalid-keyword>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:250
+#: ../../source/reference/validation/_overview.rst:251
 msgid ":doc:`ivy.xhtml.id.unknown <codes/ivy.xhtml.id.unknown>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:251
+#: ../../source/reference/validation/_overview.rst:252
 msgid ":doc:`ivy.xhtml.ivy-component.type-required <codes/ivy.xhtml.ivy-component.type-required>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:252
+#: ../../source/reference/validation/_overview.rst:253
 msgid ":doc:`ivy.xhtml.method-signature.invalid <codes/ivy.xhtml.method-signature.invalid>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:253
+#: ../../source/reference/validation/_overview.rst:254
 msgid ":doc:`ivy.xhtml.missing-composite-attribute-type <codes/ivy.xhtml.missing-composite-attribute-type>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:254
+#: ../../source/reference/validation/_overview.rst:255
 msgid ":doc:`ivy.xhtml.namespace.deprecated <codes/ivy.xhtml.namespace.deprecated>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:255
+#: ../../source/reference/validation/_overview.rst:256
 msgid ":doc:`ivy.xhtml.namespace.unknown <codes/ivy.xhtml.namespace.unknown>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:256
+#: ../../source/reference/validation/_overview.rst:257
 msgid ":doc:`ivy.xhtml.parse-error <codes/ivy.xhtml.parse-error>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:257
+#: ../../source/reference/validation/_overview.rst:258
 msgid ":doc:`ivy.xhtml.search-expression.invalid-keyword <codes/ivy.xhtml.search-expression.invalid-keyword>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:258
+#: ../../source/reference/validation/_overview.rst:259
 msgid ":doc:`ivy.xhtml.search-expression.invalid-parameter <codes/ivy.xhtml.search-expression.invalid-parameter>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:259
+#: ../../source/reference/validation/_overview.rst:260
 msgid ":doc:`ivy.xhtml.search-expression.invalid-pfs <codes/ivy.xhtml.search-expression.invalid-pfs>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:260
+#: ../../source/reference/validation/_overview.rst:261
 msgid ":doc:`ivy.xhtml.search-expression.missing-parameter <codes/ivy.xhtml.search-expression.missing-parameter>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:261
+#: ../../source/reference/validation/_overview.rst:262
 msgid ":doc:`ivy.xhtml.type.invalid <codes/ivy.xhtml.type.invalid>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:262
+#: ../../source/reference/validation/_overview.rst:263
 msgid ":doc:`ivy.xhtml.type.not-found <codes/ivy.xhtml.type.not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:263
+#: ../../source/reference/validation/_overview.rst:264
 msgid ":doc:`ivy.xhtml.unique-id.duplicate <codes/ivy.xhtml.unique-id.duplicate>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:264
+#: ../../source/reference/validation/_overview.rst:265
 msgid ":doc:`ivy.xhtml.unknown-attribute <codes/ivy.xhtml.unknown-attribute>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:265
+#: ../../source/reference/validation/_overview.rst:266
 msgid ":doc:`ivy.xhtml.unknown-element <codes/ivy.xhtml.unknown-element>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:266
+#: ../../source/reference/validation/_overview.rst:267
 msgid ":doc:`ivy.xhtml.validation-failed <codes/ivy.xhtml.validation-failed>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:267
+#: ../../source/reference/validation/_overview.rst:268
 msgid ":doc:`ivy.xhtml.validator-id.missing-scope <codes/ivy.xhtml.validator-id.missing-scope>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:268
+#: ../../source/reference/validation/_overview.rst:269
 msgid ":doc:`ivy.xhtml.validator-id.not-found <codes/ivy.xhtml.validator-id.not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:269
+#: ../../source/reference/validation/_overview.rst:270
 msgid ":doc:`ivy.xhtml.validator-id.not-managed <codes/ivy.xhtml.validator-id.not-managed>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:270
+#: ../../source/reference/validation/_overview.rst:271
 msgid ":doc:`ivy.xhtml.xhtml-path.not-found <codes/ivy.xhtml.xhtml-path.not-found>`"
 msgstr ""
 
-#: ../../source/reference/validation/_overview.rst:271
+#: ../../source/reference/validation/_overview.rst:272
 msgid ":doc:`ivy.xhtml.xhtml-path.not-xhtml <codes/ivy.xhtml.xhtml-path.not-xhtml>`"
 msgstr ""
 
@@ -27222,7 +27239,7 @@ msgstr "IvyFileServlet の認証"
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:295
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:208
-msgid "Since Axon Ivy Engine 14.0.3, the IvyFileServlet requires authentication by default when downloading application files. Access to case documents is also restricted to users involved in the corresponding case. If you need to preserve anonymous access, set :code:`WebServer.Servlet.IvyFileServlet.RequireAuthentication` to :code:`false` in the Engine's :ref:`ivy-yaml` configuration. This weakens the security of file downloads and is not recommended."
+msgid "Since Axon Ivy Engine 14.0.4, the IvyFileServlet requires authentication by default when downloading application files. Access to case documents is also restricted to users involved in the corresponding case. If you need to preserve anonymous access, set :code:`WebServer.Servlet.IvyFileServlet.RequireAuthentication` to :code:`false` in the Engine's :ref:`ivy-yaml` configuration. This weakens the security of file downloads and is not recommended."
 msgstr ""
 
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:304
@@ -33177,4 +33194,22 @@ msgstr ""
 #~ msgstr ""
 
 #~ msgid "For a Data Class, select the attribute in the editor and add the annotation in the **Annotations** section. Enter ``@com.fasterxml.jackson.annotation.JsonIgnore`` under **Name / Class**. The annotation is added to the generated Java source."
+#~ msgstr ""
+
+#~ msgid ":code:`-agentlib:jdwp=transport=dt_socket,server=y,address=*:8000,suspend=n`"
+#~ msgstr ":code:`-agentlib:jdwp=transport=dt_socket,server=y,address=*:8000,suspend=n`"
+
+#~ msgid "Create a new :code:`launch.json` configuration as described here: `Create a debug configuration file <https://code.visualstudio.com/docs/debugtest/debugging-configuration#_create-a-debug-configuration-file>`_"
+#~ msgstr "ここで説明する新しい:code:`launch.json`設定を作成します。`デバッグ設定ファイルを作成する<https://code.visualstudio.com/docs/debugtest/debugging-configuration#_create-a-debug-configuration-file>`"
+
+#~ msgid "Select `Java`"
+#~ msgstr "`Java` を選択"
+
+#~ msgid "Then add a java launch configuration to your :file:`.vscode/launch.json` file."
+#~ msgstr ""
+
+#~ msgid "As mentioned in the description, this is mainly used for debugging your Java classes. Refer to the :ref:`debug-java` chapter for more information about debugging."
+#~ msgstr "説明にあるように、これは主に Java クラスのデバッグに使用されます。 詳細については :ref:`debug-java` の章を参照してください。"
+
+#~ msgid "Since Axon Ivy Engine 14.0.3, the IvyFileServlet requires authentication by default when downloading application files. Access to case documents is also restricted to users involved in the corresponding case. If you need to preserve anonymous access, set :code:`WebServer.Servlet.IvyFileServlet.RequireAuthentication` to :code:`false` in the Engine's :ref:`ivy-yaml` configuration. This weakens the security of file downloads and is not recommended."
 #~ msgstr ""
