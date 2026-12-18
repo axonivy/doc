@@ -87,13 +87,24 @@ English — an identifier, a colour value, a file name, or a piece of code. Any
 sentence left unchanged is one you failed to translate; go back and translate
 it.
 
-Finally read `git diff -- locale` and compare every role, anchor, literal,
-and substitution in a `msgstr` against its `msgid`. In particular, verify that
-the complete contents of every `:code:` and `:file:` role are copied exactly.
+Finally read `git diff -- locale` and compare every reStructuredText construct
+in a `msgstr` against its `msgid`, including roles, references, external links,
+literals, and substitutions. In particular, verify that the complete contents
+of every `:code:` and `:file:` role and every external-link URL are preserved.
 
 ## Translation rules
 
 Broken markup breaks the published page, so it outranks elegant phrasing.
+
+**External hyperlinks** use the reStructuredText form `` `label <URL>`_ ``.
+Translate only the label; preserve the opening backtick, angle brackets, URL,
+closing backtick, and trailing underscore. Never drop or move any delimiter. If
+you cannot preserve the markup safely, copy the whole link unchanged.
+
+```
+msgid  "Read `Setting a breakpoint <https://example.com/debug>`_."
+msgstr "`ブレークポイントの設定 <https://example.com/debug>`_ をご覧ください。"
+```
 
 **`:ref:` has two forms with opposite rules.** A bare target is copied verbatim;
 in the titled form only the text is translated and `<target>` stays:
