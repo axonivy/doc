@@ -20561,7 +20561,7 @@ msgstr "参照されたアイコンは、プログラムアクティビティ要
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:122
 msgid "Implementing the :code:`ProgramIconDecorator` is highly recommended for Program Interface Activities that are being distributed as connectors to the :ref:`market`."
-msgstr ":ref:`マーケット` でコネクターとして配布する Program Interface Activity には、:code:`ProgramIconDecorator` の実装を強く推奨します。"
+msgstr ":ref:`market` でコネクターとして配布する Program Interface Activity には、:code:`ProgramIconDecorator` の実装を強く推奨します。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:126
 #: ../../source/reference/process/process-elements/program-start.rst:114
