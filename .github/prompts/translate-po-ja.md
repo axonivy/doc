@@ -87,65 +87,35 @@ English — an identifier, a colour value, a file name, or a piece of code. Any
 sentence left unchanged is one you failed to translate; go back and translate
 it.
 
-Finally read `git diff -- locale` and compare every reStructuredText construct
-in a `msgstr` against its `msgid`, including roles, references, external links,
-literals, and substitutions. In particular, verify that the complete contents
-of every `:code:` and `:file:` role and every external-link URL are preserved.
+Finally read `git diff -- locale` and check each changed translation against
+its `msgid` using the syntax principles below. Review both PO quoting and
+reStructuredText structure; fluent Japanese alone is not sufficient.
 
 ## Translation rules
 
-Broken markup breaks the published page, so it outranks elegant phrasing.
+### Syntax principles
 
-**External hyperlinks** use the reStructuredText form `` `label <URL>`_ ``.
-Translate only the label; preserve the opening backtick, angle brackets, URL,
-closing backtick, and trailing underscore. Never drop or move any delimiter. If
-you cannot preserve the markup safely, copy the whole link unchanged.
+Syntax correctness takes priority over natural phrasing. Treat each `msgid`
+as structured reStructuredText inside a PO string, not as plain text.
 
-```
-msgid  "Read `Setting a breakpoint <https://example.com/debug>`_."
-msgstr "`ブレークポイントの設定 <https://example.com/debug>`_ をご覧ください。"
-```
-
-**`:ref:` has two forms with opposite rules.** A bare target is copied verbatim;
-in the titled form only the text is translated and `<target>` stays:
-
-```
-msgid  "See :ref:`accessibility-settings` for details."
-msgstr "詳細は :ref:`accessibility-settings` をご参照ください。"
-
-msgid  "See :ref:`Admin Settings <admin-settings>`."
-msgstr ":ref:`管理者設定 <admin-settings>` をご参照ください。"
-```
-
-**`:guilabel:`** — translate the on-screen label, but not when it is a config
-variable, template name or other identifier shown in English:
-
-```
-:guilabel:`Save`                      -> :guilabel:`保存`
-:guilabel:`Portal.Chat.EnablePrivate` -> :guilabel:`Portal.Chat.EnablePrivate`
-```
-
-**`:download:`, `:kbd:`, `:code:`, `:file:`** — copy the whole role verbatim.
-
-**` ``literal`` `** — copy verbatim: code, paths, URLs, `.ivp` links, variable
-names, and placeholders inside them like `` ``news_{uuid}`` ``. Only the
-literal is copied, never the sentence around it:
-
-```
-msgid  "``y``: row index. HTML DOM Style ``top`` will be calculated by formula ``y * 20px``"
-msgstr "``y``: 行インデックス。HTML DOM スタイル ``top`` は ``y * 20px`` で計算されます。"
-```
-
-**`|icon-name|`** — an image substitution, copy verbatim. Entries that are
-nothing but a substitution name, piped or bare (`|edit-icon|`, `edit-icon`),
-are copied unchanged.
-
-**`**bold**`** — translate between the asterisks, keep the asterisks. It
-usually marks a UI element; render it as the surrounding entries do.
-
-Never move text into or out of a role: `` the :guilabel:`Save` button `` must
-not become `` :guilabel:`」をクリックし、` ``. Keep leading and trailing spaces,
-and keep `\n` only where the source has it.
+- **Translate prose, not machine-readable content.** Translate visible labels
+  and emphasis text; preserve URLs, reference targets, identifiers, code,
+  paths, placeholders, and substitution names exactly. In a reference with
+  an explicit title, translate only the title; a bare target stays unchanged.
+- **Preserve markup structure.** Keep role names, delimiters, nesting, link
+  suffixes, and escapes intact. Do not move prose into or out of a markup
+  span. Copy inline literals and `:code:`, `:file:`, `:kbd:`, and `:download:`
+  roles verbatim; translate human-readable `:guilabel:` labels, not identifiers.
+- **Preserve valid boundaries.** When Japanese text touches the outside of an
+  inline markup span, add a separating space if required by reStructuredText.
+  Never put padding spaces inside delimiters. This applies to emphasis,
+  literals, links, and roles, not just bold text.
+- **Keep the PO valid.** Escape quotes and backslashes correctly in `msgstr`.
+  Preserve source newlines and meaningful whitespace, except for boundary
+  spaces needed for valid markup. Never change source entries or the header.
+- **Do not guess unfamiliar syntax.** Copy the uncertain construct unchanged,
+  translate the surrounding prose, and report the uncertainty in your final
+  summary. Do not claim syntax validation unless it was actually run.
 
 ### Leave in English
 
