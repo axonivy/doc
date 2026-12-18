@@ -435,6 +435,11 @@ Miscellaneous
 
     Attaches the process debugger, which allows you to debug your processes. Refer to the :ref:`debug-process` for more information about debugging.
 
+**Attach Java Debugger**
+    :code:`Axon Ivy: Attach Java Debugger`
+
+    Attaches the Java debugger, which allows you to debug your Java classes. Refer to the :ref:`debug-java` for more information about debugging.
+
 **Open Portal**
     :code:`Axon Ivy: Open Portal`
 

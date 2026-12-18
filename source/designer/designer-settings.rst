@@ -27,6 +27,12 @@ Run By Extension
 ~~~~~~~~~~~~~~~~
 This setting must always be activated. Deactivating it is for extension debugging only and will break your Axon Ivy Designer.
 
+.. _designer-settings-run-engine-debug:
+
+Run Engine In Debug Mode
+~~~~~~~~~~~~~~~~~~~~~~~~
+This setting enables remote debugging for the engine. It allows you to debug Java classes referred in your projects.
+
 
 Release Train
 ~~~~~~~~~~~~~~~~
@@ -44,8 +50,6 @@ Can be ignored, not relevant.
 Vm Args
 ~~~~~~~
 Here you can specify additional arguments for the engine that is run in the background by the extension.
-
-As mentioned in the description, this is mainly used for debugging your Java classes. Refer to the :ref:`debug-java` chapter for more information about debugging.
  
 
 

@@ -27,29 +27,9 @@ Process Debug
 
 Java Debug
 ----------
+- Activate the :ref:`designer-settings-run-engine-debug` setting
+- Restart the extension, so that the setting can take effect by running :code:`Developer: Reload Window`
+- Then start the Java debugger by running :code:`Axon Ivy: Attach Java Debugger`
 - Set a breakpoint somewhere in a Java file as described here `Setting a breakpoint <https://code.visualstudio.com/docs/debugtest/debugging#_breakpoints>`_
-- Update the :ref:`designer-settings-vmargs` setting with the string
-
-    :code:`-agentlib:jdwp=transport=dt_socket,server=y,address=*:8000,suspend=n`
-
-- Restart the extension, so that the settings can take effect by running :code:`Developer: Reload Window`
-- Create a new :code:`launch.json` configuration as described here: `Create a debug configuration file <https://code.visualstudio.com/docs/debugtest/debugging-configuration#_create-a-debug-configuration-file>`_
-- Select `Java`
-- Then add a java launch configuration to your :file:`.vscode/launch.json` file.
-
-.. code-block:: json
-
-    {
-        "version": "0.2.0",
-        "configurations": [
-            {
-                "type": "java",
-                "name": "Debug Axon Ivy Dev Engine",
-                "request": "attach",
-                "hostName": "localhost",
-                "port": "8000"
-            }
-        ]
-    }
 
 Starting your process simulation should now stop at the breakpoint and let you inspect your Java classes.
