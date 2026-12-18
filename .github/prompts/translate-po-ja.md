@@ -13,7 +13,7 @@ these rules:
 - Edit the catalog only with the edit or apply_patch tool. You may translate
   several nearby entries (for example 10 to 20) in one edit. Never use shell
   scripts, Python, `sed -i` or `git apply` to write it.
-- Shell commands are limited to `awk`, `grep`, `sed -n` and `git diff`/`git show`.
+- Shell commands are limited to `grep` and read-only `git diff`/`git show`.
 - Run one command per call. Do not chain with `;`, `&&` or `||`, and do not
   add checks such as `command -v` or `msgfmt`.
 - Do not run `git commit`, `git checkout`, `git push` or `rm`.
@@ -27,11 +27,12 @@ these rules:
 Empty translations:
 
 ```
-awk '/^msgstr ""$/{n=NR; next} n && $0=="" {print n} {n=0} END{if(n) print n}' locale/ja/LC_MESSAGES/user-guide.po
+grep -n -A1 '^msgstr ""$' locale/ja/LC_MESSAGES/user-guide.po | grep -B1 -E '^[0-9]+-$'
 ```
 
-Not a plain `grep 'msgstr ""'` — most of its hits are the opening line of a
-finished multi-line translation.
+The pipeline keeps only matches whose following line is blank, and shows the
+`msgstr` line with that blank context line. Finished multi-line translations
+are excluded.
 
 Fuzzy matches:
 
@@ -44,11 +45,9 @@ commented out with `#~`. No hits means you are done.
 
 ### 2. Read ~40 lines around each hit
 
-```
-sed -n 'START,ENDp' locale/ja/LC_MESSAGES/user-guide.po
-```
-
-Use them to understand the context the entry sits in.
+Use the `view` tool to inspect roughly 40 lines around each candidate in
+`locale/ja/LC_MESSAGES/user-guide.po`. Confirm that an empty-translation
+candidate really has a blank line immediately after `msgstr ""`.
 
 ### 3. Translate it and write it back
 
@@ -64,34 +63,33 @@ header, and do not add comments of your own.
 
 ### 4. Self-check
 
-Re-run both searches from step 1: the awk must print nothing, the fuzzy grep
-must print nothing.
+Re-run both searches from step 1; both must print nothing. The
+empty-translation pipeline filters out `msgstr ""` lines followed by
+translated text.
 
-HEAD holds the catalog as it was before you started (the update was already
-committed), so the diff is exactly your own work. Source strings must be
-untouched:
+HEAD holds the catalog after source updates were generated and committed, so
+the diff is exactly your work. Do not change any `msgid`, `msgid_plural`, or
+their quoted continuation lines. The workflow compares the PO entries against
+this generated baseline and rejects source-entry changes, including multiline
+changes.
 
-```
-git diff -- locale | grep '^[-+]msgid'
-```
-
-Any output means you broke a `msgid`. Fix those entries with the edit or
-apply_patch tool,
-restoring the `msgid` text shown by `git diff`. If you cannot, say which
-entries are wrong in your final message.
-
-List the entries where you left the `msgstr` identical to its `msgid`:
+Review the diff to find entries where the `msgstr` was left identical to its
+`msgid`. The wider context includes unchanged source lines, and the pattern
+includes continuation lines for long entries:
 
 ```
-git diff -- locale | awk '/^[ +]msgid /{id=substr($0,8); next} /^\+msgstr /{if (substr($0,9)==id) print id}'
+git diff -U6 -- locale | grep -E '^[ +](msgid|msgstr|")'
 ```
 
-Every line must be something that belongs in English — an identifier, a colour
-value, a file name, a piece of code. Any line that is a sentence is one you
-failed to translate; go back and translate it.
+Compare each `msgstr` with its corresponding `msgid`. List the entries where
+they are identical. Every identical line must be something that belongs in
+English — an identifier, a colour value, a file name, or a piece of code. Any
+sentence left unchanged is one you failed to translate; go back and translate
+it.
 
-Finally read `git diff -- locale` and check every role, anchor, literal
-and substitution in a `msgstr` against its `msgid`.
+Finally read `git diff -- locale` and compare every role, anchor, literal,
+and substitution in a `msgstr` against its `msgid`. In particular, verify that
+the complete contents of every `:code:` and `:file:` role are copied exactly.
 
 ## Translation rules
 
@@ -116,7 +114,7 @@ variable, template name or other identifier shown in English:
 :guilabel:`Portal.Chat.EnablePrivate` -> :guilabel:`Portal.Chat.EnablePrivate`
 ```
 
-**`:download:`, `:kbd:`** — copy the whole role verbatim.
+**`:download:`, `:kbd:`, `:code:`, `:file:`** — copy the whole role verbatim.
 
 **` ``literal`` `** — copy verbatim: code, paths, URLs, `.ivp` links, variable
 names, and placeholders inside them like `` ``news_{uuid}`` ``. Only the
