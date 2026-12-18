@@ -31,7 +31,7 @@ This setting must always be activated. Deactivating it is for extension debuggin
 
 Run Engine In Debug Mode
 ~~~~~~~~~~~~~~~~~~~~~~~~
-This setting enables remote debugging for the engine. It allows you to debug Java classes referred in your projects.
+This setting enables remote debugging for the engine. It allows you to debug Java classes referenced in your projects.
 
 
 Release Train
