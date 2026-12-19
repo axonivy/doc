@@ -71,13 +71,42 @@ Java-index
 
 Process
 -------
+- :doc:`ivy.ivyscript.cast <codes/ivy.ivyscript.cast>`
+- :doc:`ivy.ivyscript.class-already-exists <codes/ivy.ivyscript.class-already-exists>`
+- :doc:`ivy.ivyscript.class-not-found <codes/ivy.ivyscript.class-not-found>`
+- :doc:`ivy.ivyscript.class-or-variable-not-found <codes/ivy.ivyscript.class-or-variable-not-found>`
+- :doc:`ivy.ivyscript.constructor-not-found <codes/ivy.ivyscript.constructor-not-found>`
+- :doc:`ivy.ivyscript.constructor-not-found <codes/ivy.ivyscript.constructor-not-found>`
 - :doc:`ivy.ivyscript.deprecation <codes/ivy.ivyscript.deprecation>`
+- :doc:`ivy.ivyscript.field-already-exists <codes/ivy.ivyscript.field-already-exists>`
+- :doc:`ivy.ivyscript.field-not-found <codes/ivy.ivyscript.field-not-found>`
+- :doc:`ivy.ivyscript.function-invocation <codes/ivy.ivyscript.function-invocation>`
+- :doc:`ivy.ivyscript.function-not-found <codes/ivy.ivyscript.function-not-found>`
+- :doc:`ivy.ivyscript.illegal-class-name <codes/ivy.ivyscript.illegal-class-name>`
+- :doc:`ivy.ivyscript.illegal-class-type <codes/ivy.ivyscript.illegal-class-type>`
+- :doc:`ivy.ivyscript.illegal-name <codes/ivy.ivyscript.illegal-name>`
+- :doc:`ivy.ivyscript.initialization <codes/ivy.ivyscript.initialization>`
 - :doc:`ivy.ivyscript.internal <codes/ivy.ivyscript.internal>`
+- :doc:`ivy.ivyscript.method-invocation <codes/ivy.ivyscript.method-invocation>`
+- :doc:`ivy.ivyscript.method-not-found <codes/ivy.ivyscript.method-not-found>`
+- :doc:`ivy.ivyscript.multiple-class-definition <codes/ivy.ivyscript.multiple-class-definition>`
+- :doc:`ivy.ivyscript.no-setter <codes/ivy.ivyscript.no-setter>`
+- :doc:`ivy.ivyscript.no-setter <codes/ivy.ivyscript.no-setter>`
 - :doc:`ivy.ivyscript.other <codes/ivy.ivyscript.other>`
+- :doc:`ivy.ivyscript.read-only <codes/ivy.ivyscript.read-only>`
+- :doc:`ivy.ivyscript.reserved-keyword <codes/ivy.ivyscript.reserved-keyword>`
+- :doc:`ivy.ivyscript.runtime <codes/ivy.ivyscript.runtime>`
 - :doc:`ivy.ivyscript.semantic <codes/ivy.ivyscript.semantic>`
 - :doc:`ivy.ivyscript.statement <codes/ivy.ivyscript.statement>`
+- :doc:`ivy.ivyscript.static-field-access <codes/ivy.ivyscript.static-field-access>`
+- :doc:`ivy.ivyscript.static-method-access <codes/ivy.ivyscript.static-method-access>`
 - :doc:`ivy.ivyscript.syntax <codes/ivy.ivyscript.syntax>`
+- :doc:`ivy.ivyscript.try-catch <codes/ivy.ivyscript.try-catch>`
+- :doc:`ivy.ivyscript.unresolved-variable <codes/ivy.ivyscript.unresolved-variable>`
+- :doc:`ivy.ivyscript.variable-already-declared <codes/ivy.ivyscript.variable-already-declared>`
+- :doc:`ivy.ivyscript.variable-not-found <codes/ivy.ivyscript.variable-not-found>`
 - :doc:`ivy.ivyscript.variable-type-inaccessible <codes/ivy.ivyscript.variable-type-inaccessible>`
+- :doc:`ivy.ivyscript.wrong-expression-type <codes/ivy.ivyscript.wrong-expression-type>`
 - :doc:`ivy.process.alternative-condition-connector-missing <codes/ivy.process.alternative-condition-connector-missing>`
 - :doc:`ivy.process.alternative-condition-empty <codes/ivy.process.alternative-condition-empty>`
 - :doc:`ivy.process.boundary-event-not-bound <codes/ivy.process.boundary-event-not-bound>`
