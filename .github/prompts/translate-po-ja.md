@@ -14,7 +14,8 @@ these rules:
   several nearby entries (for example 10 to 20) in one edit. Never use shell
   scripts, Python, `sed -i` or `git apply` to write it.
 - Shell commands are limited to `grep` and read-only `git diff`/`git show`.
-- Run one command per call. Do not chain with `;`, `&&` or `||`, and do not
+- Run one command per call. A single pipeline joined with `|` is fine (the
+  commands below use one). Do not chain with `;`, `&&` or `||`, and do not
   add checks such as `command -v` or `msgfmt`.
 - Do not run `git commit`, `git checkout`, `git push` or `rm`.
 - If a command is denied, do not retry it another way. Continue with the next
@@ -41,7 +42,8 @@ grep -n '^#, fuzzy' locale/ja/LC_MESSAGES/user-guide.po
 ```
 
 Skip the header entry at the top of the file (its `msgid` is `""`) and anything
-commented out with `#~`. No hits means you are done.
+commented out with `#~`. A `#, fuzzy` on the header is not your work; ignore
+it. No other hits means you are done.
 
 ### 2. Read ~40 lines around each hit
 
@@ -56,7 +58,9 @@ Following the **Translation rules** below, fill in the translation to the
 
 A fuzzy `msgstr` was copied from a similar but different string, so it is
 usually wrong, roles and anchors included. Translate the `msgid` from scratch,
-use the old text only as a hint for tone, and delete the `#, fuzzy` line.
+use the old text only as a hint for tone, and remove `fuzzy` from the `#,` flag
+line (delete the line only if `fuzzy` was the only flag; keep others such as
+`python-format`).
 
 Never touch a `msgid`, never reorder, add or delete entries, never edit the
 header, and do not add comments of your own.
@@ -72,6 +76,19 @@ the diff is exactly your work. Do not change any `msgid`, `msgid_plural`, or
 their quoted continuation lines. The workflow compares the PO entries against
 this generated baseline and rejects source-entry changes, including multiline
 changes.
+
+Run these two checks. The first must print nothing: it prints added lines that
+are not a valid quoted PO string (unescaped `"`, a stray `\ `, or a line you
+added by mistake). The second prints *candidates* to review: lines with
+full-width look-alikes of markup characters, or a role written with a
+full-width colon. Normal full-width punctuation in prose (for example `［ ］`
+or `＜ ＞` used as Japanese brackets) is fine; fix a hit only when the
+character is acting as markup.
+
+```
+git diff -U0 -- locale | grep -nP '^\+(?!\+\+)(?!(msgstr(\[[0-9]+\])? )?"(?:[^"\\]|\\[\\"nt])*"$)'
+git diff -U0 -- locale | grep -nP '^\+.*(?:｀|＊|＿|｜|＜|＞|［|］|＼|：[a-z]+[:：]|[:：][a-z]+：)'
+```
 
 Review the diff to find entries where the `msgstr` was left identical to its
 `msgid`. The wider context includes unchanged source lines, and the pattern
@@ -106,16 +123,57 @@ as structured reStructuredText inside a PO string, not as plain text.
   suffixes, and escapes intact. Do not move prose into or out of a markup
   span. Copy inline literals and `:code:`, `:file:`, `:kbd:`, and `:download:`
   roles verbatim; translate human-readable `:guilabel:` labels, not identifiers.
+  Markup characters (backtick, `*`, `_`, `|`, `<`, `>`, the colons of a role)
+  must be ASCII when they act as markup; never use full-width look-alikes for
+  them. Keep every link, footnote reference, `:term:` reference and placeholder
+  of the `msgid`, with the same identity and the same number of occurrences.
+  Reordering is allowed when Japanese word order needs it, except for items
+  matched by position: auto-numbered footnote references (`[#]_`), anonymous
+  links (`__`) and unnamed placeholders (`%s`, `{}`) keep their source order.
+  Some differences produce Sphinx warnings.
 - **Preserve valid boundaries.** When Japanese text touches the outside of an
-  inline markup span, add a separating space if required by reStructuredText.
-  Never put padding spaces inside delimiters. This applies to emphasis,
-  literals, links, and roles, not just bold text.
-- **Keep the PO valid.** Escape quotes and backslashes correctly in `msgstr`.
-  Preserve source newlines and meaningful whitespace, except for boundary
-  spaces needed for valid markup. Never change source entries or the header.
+  inline markup span, put one half-width space between them, on each side where
+  they touch (no space is needed next to `、` `。` `，` `：` `・`). Never put
+  padding spaces inside delimiters. Do not use backslash-escaped spaces
+  (`\ `). This applies to emphasis, literals, links, and roles, not just bold
+  text.
+- **Keep the PO valid.** Escape quotes and backslashes correctly in `msgstr`;
+  the only valid escapes are `\\`, `\"`, `\n` and `\t`. Preserve source
+  newlines and meaningful whitespace, except for boundary spaces needed for
+  valid markup; a leading or trailing `\n` in the `msgid` must be in the
+  `msgstr` too. Never change source entries or the header.
 - **Do not guess unfamiliar syntax.** Copy the uncertain construct unchanged,
   translate the surrounding prose, and report the uncertainty in your final
   summary. Do not claim syntax validation unless it was actually run.
+
+### Examples
+
+These show the required output for common cases. Copy the pattern, not the
+text.
+
+- Bare reference: the target stays unchanged.
+
+  msgid:  ... to the :ref:`market`.
+  msgstr: ... :ref:`market`。          (correct)
+  msgstr: ... :ref:`マーケット`。      (wrong: target translated)
+
+- Reference with a title: translate only the title, keep the target.
+
+  msgid:  :ref:`Axon Ivy Market <market>`
+  msgstr: :ref:`Axon Ivy マーケット <market>`
+
+- Boundary space next to an inline role: one half-width space, outside the
+  markup.
+
+  msgid:  Click :guilabel:`Next` to continue.
+  msgstr: :guilabel:`次へ` をクリックして続行します。
+
+- Fuzzy entry: remove only `fuzzy`, keep other flags.
+
+  #, fuzzy, python-format  becomes  #, python-format
+
+- Multi-line `msgstr`: an empty first line followed by quoted lines is a
+  valid translation. Do not treat it as empty.
 
 ### Leave in English
 
