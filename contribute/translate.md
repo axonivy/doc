@@ -19,7 +19,7 @@ Every translation is built with a dedicated action pipeline.
 ## Lifecycle
 
 1. ✍️🙂️ Writers at Axon Ivy craft the leading documentation in English 
-2. ♻️ Once the changes are pushed to the default branch (master), 
+2. ♻️ Once the changes are pushed to the default branch (main), 
 the locale files holding the translations are updated with the new text blocks by a build [job](../.github/workflows/po.yml).
 3. 📬️ New strings appear in Weblate, scanned by a web-hook
 4. 🌐️🙂️ Translators define the translated texts in the target language they are responsible for.

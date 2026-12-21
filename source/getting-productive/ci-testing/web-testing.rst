@@ -188,7 +188,7 @@ run. To do this, we need to first setup a Maven module build:
 
    - Create a :file:`pom.xml` at the workspace root. You can also refer to the
      `pom.xml in the project-build-examples repository
-     <https://github.com/axonivy/project-build-examples/blob/master/compile-test/pom.xml>`__.
+     <https://github.com/axonivy/project-build-examples/blob/main/compile-test/pom.xml>`__.
      In the **modules** section, add a **module** entry for each project using
      its path relative to the workspace root. The example below uses
      ``crm`` and ``crmIntegrationTests``:

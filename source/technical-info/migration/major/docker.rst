@@ -10,7 +10,7 @@ major steps to do when migrating a docker based Axon Ivy Engine to another major
 version.
 
 All changes to the official Docker images are documented in the `CHANGELOG
-<https://github.com/axonivy/docker-image/blob/master/CHANGELOG.md>`_. In
+<https://github.com/axonivy/docker-image/blob/main/CHANGELOG.md>`_. In
 particular, changes to paths or volumes are important to ensure a smooth
 migration process.
 

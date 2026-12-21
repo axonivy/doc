@@ -100,8 +100,7 @@ pipeline {
 }
 
 def shouldUpdateValidationCatalog() {
-  !env.CHANGE_ID &&
-    (env.BRANCH_NAME == 'master' || env.BRANCH_NAME.startsWith('release/'))
+  !env.CHANGE_ID && isReleasingBranch()
 }
 
 def validationCatalogBranchName() {
