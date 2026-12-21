@@ -11,7 +11,7 @@ pipeline {
 
   environment {
     version = 'dev'
-    branchVersion = 'master'
+    branchVersion = 'main'
   }
 
   stages {
