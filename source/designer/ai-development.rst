@@ -78,6 +78,6 @@ by configuring your model provider. See
 The copilot chat is the best default integrated AI harness.
 However, you can use any third-party harness like Claude Code or Copilot CLI.
 To bring the ivy development power into any third-party harness, 
-you need to configure our `MCP <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/mcp/mcp.md>`_ for tool provisioning, 
-and also install our `skills <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/skills/skills.md>`_.
+you need to configure our `MCP <https://github.com/axonivy/vscode-designer/blob/release/15.1/doc/mcp/mcp.md>`_ for tool provisioning, 
+and also install our `skills <https://github.com/axonivy/vscode-designer/blob/release/15.1/doc/skills/skills.md>`_.
 
