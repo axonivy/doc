@@ -26390,7 +26390,7 @@ msgstr "ホットフィックスのアップグレード"
 
 #: ../../source/technical-info/migration/hotfix/index.rst:7
 msgid "It's important to keep your productive Axon Ivy Engine stable and up to date. Otherwise, you risk being vulnerable to known **security leaks** and users may face inconveniences due to known and addressed **bug fixes**. In addition, **performance issues** may be solved and make using the Axon Ivy Engine more fun on a daily basis."
-msgstr "生産環境のAxon Ivy Engineを安定した最新の状態に保つことは重要です。そうしないと、既知の **セキュリティリーク** に対して無防備になったり、既に対処済みの **バグ修正** に関連する不具合によってユーザーが不便を感じたりする可能性があります。さらに、Axon Ivy Engineを安定した最新の状態に保つことで**パフォーマンスの問題** が解決され、Axon Ivy Engineの日常的使用がより快適になる場合もあります。"
+msgstr "生産環境のAxon Ivy Engineを安定した最新の状態に保つことは重要です。そうしないと、既知の **セキュリティリーク** に対して無防備になったり、既に対処済みの **バグ修正** に関連する不具合によってユーザーが不便を感じたりする可能性があります。さらに、Axon Ivy Engineを安定した最新の状態に保つことで **パフォーマンスの問題** が解決され、Axon Ivy Engineの日常的使用がより快適になる場合もあります。"
 
 #: ../../source/technical-info/migration/hotfix/index.rst:13
 msgid "This chapter focuses on hotfix migration in the same release train (e.g., from ``12.0.0`` to ``12.0.2``). If you want to jump from a major version to another (e.g., from ``10.0`` to ``12.0``) or minor version to another (e.g., from ``11.1`` to ``11.2``) please consult the :ref:`migration-upgrade-engine-major` chapter."
@@ -26724,7 +26724,7 @@ msgstr "tag-project-changed"
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:35
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:637
 msgid "It's now possible to assign multiple responsibles to a task. There is no need to create dynamic roles anymore. You can simply assign a task to different roles if needed. You will notice that you can configure on the task tab multiple responsibles e.g. :ref:`Task Tab <process-element-tab-task>`. The same is also true for the expiry task configuration."
-msgstr "1つのタスクに複数の担当を割り当てることが可能になりました。動的ロールを作成する必要はもうありません。必要に応じて、1つのタスクを複数のロールに割り当てることができます。タスクタブでは、複数の担当を設定できることがわかります。（例：:ref:`Task Tab <process-element-tab-task>`）。期限切れタスクの設定についても同様です。"
+msgstr "1つのタスクに複数の担当を割り当てることが可能になりました。動的ロールを作成する必要はもうありません。必要に応じて、1つのタスクを複数のロールに割り当てることができます。タスクタブでは、複数の担当を設定できることがわかります。（例：:ref:`タスクタブ <process-element-tab-task>`）。期限切れタスクの設定についても同様です。"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:41
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:643
@@ -26744,7 +26744,7 @@ msgstr ":code:`ch.ivyteam.ivy.workflow.ITask.expiry()`"
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:49
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:651
 msgid "The same applies to process starts. It's now possible to define multiple roles on a process start. You will notice that you can configure on the request tab of a start multiple roles e.g. :ref:`Start Event <process-element-start-request-tab-request>`."
-msgstr "プロセス開始についても同様です。プロセス開始に複数のロールを定義できるようになりました。開始イベントのリクエストタブで、複数のロールを設定できることがわかります（例：:ref:`Start Event <process-element-start-request-tab-request>`）。"
+msgstr "プロセス開始についても同様です。プロセス開始に複数のロールを定義できるようになりました。開始イベントのリクエストタブで、複数のロールを設定できることがわかります（例：:ref:`開始イベント <process-element-start-request-tab-request>`）。"
 
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:56
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:780
