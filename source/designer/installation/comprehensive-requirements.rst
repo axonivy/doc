@@ -172,9 +172,9 @@ directory.
 
 Locate the Engine downloaded to VS Code's global storage directory,
 typically at
-``%APPDATA%\Code\User\globalStorage\axonivy.vscode-designer-14\engines``
+``%APPDATA%\Code\User\globalStorage\axonivy.vscode-designer-15-1\engines``
 (Windows) or
-``~/.config/Code/User/globalStorage/axonivy.vscode-designer-14/engines``
+``~/.config/Code/User/globalStorage/axonivy.vscode-designer-15-1/engines``
 (Linux).
 
 Add the following lines to ``<engine-directory>\configuration\jvm.options``:
