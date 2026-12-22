@@ -13,6 +13,17 @@ The Program Start element allows you to start a process by a custom trigger.
 Therefore, it is perfect to integrate legacy-systems or any java-implementation
 you can think of being useful in starting workflow-cases. 
 
+VS Code Designer
+----------------
+
+In the VS Code Designer, Program Starts are disabled by default. This prevents
+them from firing start signals during development and interrupting the
+developer.
+To activate a Program Start, select the element in the process editor and click the "Activate Program Start" button.
+The Program Start is activated and will fire as soon as its custom trigger fires.
+It will remain active until the application is restarted.
+
+
 Inscription
 -----------
 
