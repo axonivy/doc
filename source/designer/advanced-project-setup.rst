@@ -28,11 +28,11 @@ Work with an older Axon Ivy Designer
 ------------------------------------
 You may need to use an older Designer version to replicate a production environment that does not use the latest version.
 
-For example, let's say you want to stay on a specific version, :code:`15.1.0`, even though newer versions have been released.
-To stick with version :code:`15.1.0`, you can install a specific version of the Designer.
+For example, let's say you want to stay on a specific version, :code:`14.0.3`, even though newer versions have been released.
+To stick with version :code:`14.0.3`, you can install a specific version of the Designer.
 
 - Disable the Designer extension auto-update
-- Install extension version :code:`15.0.1` via :code:`Install Specific Version...` or by executing the command :code:`Extensions: Install Specific Version of Extension...`
+- Install extension version :code:`14.0.3` via :code:`Install Specific Version...` or by executing the command :code:`Extensions: Install Specific Version of Extension...`
 
 The Designer will automatically download the newest compatible Engine version and use it on startup.
 
