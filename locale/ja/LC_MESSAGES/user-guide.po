@@ -346,7 +346,7 @@ msgstr "すべてのコマンドのリスト"
 
 #: ../../source/designer/commands/index.rst:95
 msgid "New"
-msgstr "ニュース"
+msgstr "新規作成"
 
 #: ../../source/designer/commands/index.rst:96
 msgid "All commands that create new Axon Ivy resources, except for :code:`New Project`, will first ask you for a project in which to create the new resource in."
@@ -374,7 +374,7 @@ msgstr ":code:`Axon Ivy: New Test Project`"
 
 #: ../../source/designer/commands/index.rst:106
 msgid "Creates a new Axon Ivy test project. Refer to :ref:`CI and Testing <testing>` for more information."
-msgstr "Axon Ivy の新しいテストプロジェクトを作成します。詳細は :ref:`CI and Testing <testing>` を参照してください。"
+msgstr "Axon Ivy の新しいテストプロジェクトを作成します。詳細は :ref:`CI とテスト <testing>` を参照してください。"
 
 #: ../../source/designer/commands/index.rst:108
 msgid "**New Business Process**"
@@ -382,7 +382,7 @@ msgstr "**新しいビジネスプロセス**"
 
 #: ../../source/designer/commands/index.rst:109
 msgid ":code:`Axon Ivy: New Business Process`"
-msgstr ":code:`Axon Ivy: 新業務プロセス`"
+msgstr ":code:`Axon Ivy: New Business Process`"
 
 #: ../../source/designer/commands/index.rst:111
 msgid "Creates a new Axon Ivy business process. Refer to the :ref:`process-modeling` for more information."
@@ -418,7 +418,7 @@ msgstr "**新しい HTML ダイアログ (JSF)**"
 
 #: ../../source/designer/commands/index.rst:124
 msgid ":code:`Axon Ivy: New Html Dialog (JSF)`"
-msgstr ":code:`Axon Ivy:新しいHtmlダイアログ(JSF)`"
+msgstr ":code:`Axon Ivy: New Html Dialog (JSF)`"
 
 #: ../../source/designer/commands/index.rst:126
 msgid "Creates a new Axon Ivy HTML dialog based on JSF. Refer to the :ref:`user-dialogs` for more information."
@@ -430,7 +430,7 @@ msgstr "**新しいダイアログフォーム**"
 
 #: ../../source/designer/commands/index.rst:129
 msgid ":code:`Axon Ivy: New Dialog Form`"
-msgstr ":code:`アクソンアイビー:新しいダイアログフォーム`"
+msgstr ":code:`Axon Ivy: New Dialog Form`"
 
 #: ../../source/designer/commands/index.rst:131
 msgid "Creates a new Axon Ivy dialog form. Refer to the :ref:`user-dialogs` for more information."
@@ -442,7 +442,7 @@ msgstr "**新しいオフラインダイアログ (JSF)**"
 
 #: ../../source/designer/commands/index.rst:134
 msgid ":code:`Axon Ivy: New Offline Dialog (JSF)`"
-msgstr ":code:`Axon Ivy:新しいオフラインダイアログ(JSF)`"
+msgstr ":code:`Axon Ivy: New Offline Dialog (JSF)`"
 
 #: ../../source/designer/commands/index.rst:136
 msgid "Creates a new Axon Ivy offline dialog based on JSF. Refer to the :ref:`user-dialogs` for more information."
@@ -454,7 +454,7 @@ msgstr "**新しいデータクラス**"
 
 #: ../../source/designer/commands/index.rst:139
 msgid ":code:`Axon Ivy: New Data Class`"
-msgstr ":code:`Axon Ivy:新しいデータクラス`"
+msgstr ":code:`Axon Ivy: New Data Class`"
 
 #: ../../source/designer/commands/index.rst:141
 msgid "Creates a new Axon Ivy data class. Refer to the :ref:`data-classes` for more information."
@@ -466,7 +466,7 @@ msgstr "**新しいエンティティクラス**"
 
 #: ../../source/designer/commands/index.rst:144
 msgid ":code:`Axon Ivy: New Entity Class`"
-msgstr ":code:`Axon Ivy:新しいエンティティティクラス`"
+msgstr ":code:`Axon Ivy: New Entity Class`"
 
 #: ../../source/designer/commands/index.rst:146
 msgid "Creates a new Axon Ivy entity class. Refer to the :ref:`data-classes` for more information."
@@ -478,7 +478,7 @@ msgstr "**新しいケースマップ**"
 
 #: ../../source/designer/commands/index.rst:149
 msgid ":code:`Axon Ivy: New Case Map`"
-msgstr ":code:`Axon Ivy:新しいケースマップ`"
+msgstr ":code:`Axon Ivy: New Case Map`"
 
 #: ../../source/designer/commands/index.rst:151
 msgid "Creates a new Axon Ivy case map. Refer to the :ref:`casemap` for more information."
@@ -494,7 +494,7 @@ msgstr "すべてのエディタは、各コンフィギュレーションエデ
 
 #: ../../source/designer/commands/index.rst:159
 msgid "Except for the :code:`Custom Field` editor, all those editors are Axon Ivy specific editors as described in the :ref:`editor introduction <designer-basics-editor>` and in more detail in the :ref:`designer-editors` chapter. Those editors are therefore linked to specific file types or names."
-msgstr ":code:`Custom Field` エディターを除き、これらはすべて Axon Ivy 専用のエディターです。詳しくは :ref:`editor introduction <designer-basics-editor>` および :ref:`designer-editors` を参照してください。これらのエディターは特定のファイルタイプや名前に関連付けられています。"
+msgstr ":code:`Custom Field` エディターを除き、これらはすべて Axon Ivy 専用のエディターです。詳しくは :ref:`エディターの概要 <designer-basics-editor>` および :ref:`designer-editors` を参照してください。これらのエディターは特定のファイルタイプや名前に関連付けられています。"
 
 #: ../../source/designer/commands/index.rst:161
 msgid "For example, invoking :code:`Axon Ivy: Open Database Editor` in project X will open the database editor of that project. The same could be achieved by double-clicking the :code:`config/databases.yaml` file of project X."
@@ -518,7 +518,7 @@ msgstr "**カスタムフィールドエディターを開く**"
 
 #: ../../source/designer/commands/index.rst:169
 msgid ":code:`Axon Ivy: Open Custom Field Editor`"
-msgstr ":code:`Axon Ivy:カスタムフィールドエディタを開きます`"
+msgstr ":code:`Axon Ivy: Open Custom Field Editor`"
 
 #: ../../source/designer/commands/index.rst:171
 msgid "Opens the Axon Ivy custom field editor."
@@ -530,7 +530,7 @@ msgstr "**データベースエディターを開く**"
 
 #: ../../source/designer/commands/index.rst:174
 msgid ":code:`Axon Ivy: Open Database Editor`"
-msgstr ":code:`Axon Ivy: 開いたデータベースエディタ`"
+msgstr ":code:`Axon Ivy: Open Database Editor`"
 
 #: ../../source/designer/commands/index.rst:176
 msgid "Opens the Axon Ivy database editor."
@@ -623,7 +623,7 @@ msgstr "**Axon Ivy ランタイムログを開く**"
 
 #: ../../source/designer/commands/index.rst:215
 msgid ":code:`Axon Ivy: Open Axon Ivy Runtime Log`"
-msgstr ":code:`Axon Ivy:Axon Ivy Runtime Log` を開く"
+msgstr ":code:`Axon Ivy: Open Axon Ivy Runtime Log`"
 
 #: ../../source/designer/commands/index.rst:217
 msgid "Opens the Axon Ivy runtime log."
@@ -635,7 +635,7 @@ msgstr "**Axon Ivy Extension Logを開く**"
 
 #: ../../source/designer/commands/index.rst:220
 msgid ":code:`Axon Ivy: Open Axon Ivy Extension Log`"
-msgstr ":code:`Axon Ivy:Axon Ivy Extension Log` を開く"
+msgstr ":code:`Axon Ivy: Open Axon Ivy Extension Log`"
 
 #: ../../source/designer/commands/index.rst:222
 msgid "Opens the Axon Ivy extension log."
@@ -647,7 +647,7 @@ msgstr "**Axon Ivy Engine ログを開く**"
 
 #: ../../source/designer/commands/index.rst:225
 msgid ":code:`Axon Ivy: Open Axon Ivy Engine Log`"
-msgstr ":code:`Axon Ivy:Axon Ivy Engine Log` を開く"
+msgstr ":code:`Axon Ivy: Open Axon Ivy Engine Log`"
 
 #: ../../source/designer/commands/index.rst:227
 msgid "Opens the Axon Ivy Engine log."
@@ -659,11 +659,11 @@ msgstr "インポート / エクスポート"
 
 #: ../../source/designer/commands/index.rst:236
 msgid "**Import Project Archive (.iar or .zip)**"
-msgstr "**インポートプロジェクトアーカイブ(.iarまたは.zip)**"
+msgstr "**プロジェクトアーカイブをインポート（.iar または .zip）**"
 
 #: ../../source/designer/commands/index.rst:237
 msgid ":code:`Axon Ivy: Import Project Archive (.iar or .zip)`"
-msgstr ":code:`Axon Ivy:インポートプロジェクトアーカイブ(.iarまたは.zip)`"
+msgstr ":code:`Axon Ivy: Import Project Archive (.iar or .zip)`"
 
 #: ../../source/designer/commands/index.rst:239
 msgid "Lets you import and unpack an archived Axon Ivy project (``.iar``) or a collection of multiple projects (``.zip``). If the import is successful, the project(s) will be **unpacked** and added to your workspace."
@@ -675,11 +675,11 @@ msgstr "プロジェクト アーカイブを別のAxon Ivyプロジェクトに
 
 #: ../../source/designer/commands/index.rst:248
 msgid "**Export Project Archive (.iar)**"
-msgstr "**輸出プロジェクト アーカイブ(.iar)**"
+msgstr "**プロジェクトアーカイブをエクスポート（.iar）**"
 
 #: ../../source/designer/commands/index.rst:249
 msgid ":code:`Axon Ivy: Export Project Archive (.iar)`"
-msgstr ":code:`Axon Ivy:エクスポートプロジェクトアーカイブ(.iar)`"
+msgstr ":code:`Axon Ivy: Export Project Archive (.iar)`"
 
 #: ../../source/designer/commands/index.rst:251
 msgid "Similar to the import, this command lets you export an Axon Ivy project from your workspace as an ``.iar`` archive."
@@ -687,15 +687,15 @@ msgstr "インポートと同様に、このコマンドを使用すると、ワ
 
 #: ../../source/designer/commands/index.rst:253
 msgid "**Import BPMN Process**"
-msgstr "**インポートBPMNプロセス**"
+msgstr "**BPMNプロセスをインポート**"
 
 #: ../../source/designer/commands/index.rst:254
 msgid ":code:`Axon Ivy: Import BPMN Process`"
-msgstr ":code:`Axon Ivy:インポートBPMNプロセス`"
+msgstr ":code:`Axon Ivy: Import BPMN Process`"
 
 #: ../../source/designer/commands/index.rst:256
 msgid "Import a BPMN process either as :code:`.xml` or :code:`.bpmn`."
-msgstr "BPMNプロセスを:code:`.xml`または:code:`.bpmn`としてインポートします."
+msgstr "BPMNプロセスを :code:`.xml` または :code:`.bpmn` としてインポートします。"
 
 #: ../../source/designer/commands/index.rst:261
 #: ../../source/designer/editors.rst:12
@@ -713,7 +713,7 @@ msgstr "**画面に合わせる**"
 
 #: ../../source/designer/commands/index.rst:265
 msgid ":code:`Axon Ivy: Fit to Screen`"
-msgstr ":code:`Axonのアイビー:スクリーン` に合います"
+msgstr ":code:`Axon Ivy: Fit to Screen`"
 
 #: ../../source/designer/commands/index.rst:267
 msgid "Fits the active workflow diagram to the available screen space."
@@ -737,7 +737,7 @@ msgstr "**レイアウト図**"
 
 #: ../../source/designer/commands/index.rst:275
 msgid ":code:`Axon Ivy: Layout diagram`"
-msgstr ":code:`Axon Ivy:レイアウト図`"
+msgstr ":code:`Axon Ivy: Layout diagram`"
 
 #: ../../source/designer/commands/index.rst:277
 msgid "Automatically arranges the active workflow diagram."
@@ -749,7 +749,7 @@ msgstr "**SVG としてエクスポート**"
 
 #: ../../source/designer/commands/index.rst:280
 msgid ":code:`Axon Ivy: Export as SVG`"
-msgstr ":code:`Axon Ivy:SVG` としてエクスポート"
+msgstr ":code:`Axon Ivy: Export as SVG`"
 
 #: ../../source/designer/commands/index.rst:282
 msgid "Exports the active workflow diagram as an SVG file."
@@ -771,7 +771,7 @@ msgstr "**ダイアログのプレビューを開く**"
 
 #: ../../source/designer/commands/index.rst:291
 msgid ":code:`Axon Ivy: Open Dialog Preview`"
-msgstr ":code:`Axon Ivy: Dialog Preview` を開く"
+msgstr ":code:`Axon Ivy: Open Dialog Preview`"
 
 #: ../../source/designer/commands/index.rst:293
 msgid "Opens a preview of the selected dialog."
@@ -784,7 +784,7 @@ msgstr "プロジェクト変換"
 
 #: ../../source/designer/commands/index.rst:301
 msgid "When you update your Axon Ivy engine, projects can become outdated. In that case, the :ref:`problem view <problems-view>` will show a problem marker, indicating that the projects need to be **converted**. Clicking on the problem marker lets you inspect your project's properties file :file:`.ivyproject`, you will see the project version. You will also see a warning indicator, when the project is out of date."
-msgstr "Axon Ivy Engine を更新すると、プロジェクトが古くなることがあります。この場合、 :ref:`problem view <problems-view>` に、プロジェクトの **変換** が必要であることを示す問題マーカーが表示されます。問題マーカーをクリックすると、プロジェクトのプロパティファイル :file:`.ivyproject` を確認でき、プロジェクトのバージョンが表示されます。プロジェクトが古い場合は警告インジケーターも表示されます。"
+msgstr "Axon Ivy Engine を更新すると、プロジェクトが古くなることがあります。この場合、 :ref:`問題ビュー <problems-view>` に、プロジェクトの **変換** が必要であることを示す問題マーカーが表示されます。問題マーカーをクリックすると、プロジェクトのプロパティファイル :file:`.ivyproject` を確認でき、プロジェクトのバージョンが表示されます。プロジェクトが古い場合は警告インジケーターも表示されます。"
 
 #: ../../source/designer/commands/index.rst:306
 msgid "Axon Ivy can convert your old projects automatically to the newest project format for you. During this process, all existing artifacts will be converted (if necessary) so as to work with the new Axon Ivy version, and any missing but required artifacts will be added."
@@ -792,7 +792,7 @@ msgstr "Axon Ivy では、古いプロジェクトを最新のプロジェクト
 
 #: ../../source/designer/commands/index.rst:310
 msgid "The conversion can be triggered via the :code:`Axon Ivy: Convert Project` command. After the execution, you can check the :ref:`conversion log <designer-views-project-conversion>` for details."
-msgstr "変換は :code:`Axon Ivy: Convert Project` コマンドから実行できます。実行後、詳細については :ref:`conversion log <designer-views-project-conversion>` を確認してください。"
+msgstr "変換は :code:`Axon Ivy: Convert Project` コマンドから実行できます。実行後、詳細については :ref:`変換ログ <designer-views-project-conversion>` を確認してください。"
 
 #: ../../source/designer/commands/index.rst:315
 msgid "It is absolutely recommended that you create a copy of your project before invoking the conversion. Alternatively you can have your project under version control. In this case, make sure that all your projects are checked in, before you invoke the conversion, so that you can easily roll back (revert) to the old version, if conversion should fail for some reason."
@@ -824,7 +824,7 @@ msgstr "**すべてのプロジェクトを変換**"
 
 #: ../../source/designer/commands/index.rst:333
 msgid ":code:`Axon Ivy: Convert All Projects`"
-msgstr ":code:`Axon Ivy:すべてのプロジェクトを変換`"
+msgstr ":code:`Axon Ivy: Convert All Projects`"
 
 #: ../../source/designer/commands/index.rst:335
 msgid "Shortcut for Convert Project which preselects all available projects ready for conversion."
@@ -864,11 +864,11 @@ msgstr "ワークスペース内のすべてのAxon Ivyプロジェクトで展�
 
 #: ../../source/designer/commands/index.rst:357
 msgid "**Stop BPM Engine of Project**"
-msgstr "**プロジェクトトップBPMエンジン**"
+msgstr "**プロジェクトのBPMエンジンを停止**"
 
 #: ../../source/designer/commands/index.rst:358
 msgid ":code:`Axon Ivy: Stop BPM Engine of Project`"
-msgstr ":code:`Axon Ivy:プロジェクトBPMエンジンを停止`"
+msgstr ":code:`Axon Ivy: Stop BPM Engine of Project`"
 
 #: ../../source/designer/commands/index.rst:360
 msgid "Stops the BPM Engine associated with the selected project. This will terminate all running simulations in that project."
@@ -960,7 +960,7 @@ msgstr "ローカルソースファイルからAxon Ivy Market製品をインス
 
 #: ../../source/designer/commands/index.rst:421
 msgid "Miscellaneous"
-msgstr "ツイート"
+msgstr "その他"
 
 #: ../../source/designer/commands/index.rst:423
 msgid "**Activate Process Animation**"
@@ -968,7 +968,7 @@ msgstr "**プロセスアニメーションを有効化**"
 
 #: ../../source/designer/commands/index.rst:424
 msgid ":code:`Axon Ivy: Activate Process Animation`"
-msgstr ":code:`アクティベートプロセスアニメーション`"
+msgstr ":code:`Axon Ivy: Activate Process Animation`"
 
 #: ../../source/designer/commands/index.rst:426
 msgid "Activates process animation in the Axon Ivy Engine."
@@ -980,7 +980,7 @@ msgstr "**プロセスアニメーションを無効化**"
 
 #: ../../source/designer/commands/index.rst:429
 msgid ":code:`Axon Ivy: Deactivate Process Animation`"
-msgstr ":code:`アクソンアイビー:非アクティブ化プロセスアニメーション`"
+msgstr ":code:`Axon Ivy: Deactivate Process Animation`"
 
 #: ../../source/designer/commands/index.rst:431
 msgid "Deactivates process animation in the Axon Ivy Engine."
@@ -992,7 +992,7 @@ msgstr "**プロセスデバッガーを接続**"
 
 #: ../../source/designer/commands/index.rst:434
 msgid ":code:`Axon Ivy: Attach Process Debugger`"
-msgstr ":code:`Axon Ivy:アタッチプロセスデバッガー`"
+msgstr ":code:`Axon Ivy: Attach Process Debugger`"
 
 #: ../../source/designer/commands/index.rst:436
 msgid "Attaches the process debugger, which allows you to debug your processes. Refer to the :ref:`debug-process` for more information about debugging."
@@ -1016,7 +1016,7 @@ msgstr "**ポータルを開く**"
 
 #: ../../source/designer/commands/index.rst:444
 msgid ":code:`Axon Ivy: Open Portal`"
-msgstr ":code:`Axon Ivy: オープンポータル`"
+msgstr ":code:`Axon Ivy: Open Portal`"
 
 #: ../../source/designer/commands/index.rst:446
 msgid "Opens the Axon Ivy portal."
@@ -1040,7 +1040,7 @@ msgstr "**Engine Cockpit を開く**"
 
 #: ../../source/designer/commands/index.rst:454
 msgid ":code:`Axon Ivy: Open Engine Cockpit`"
-msgstr ":code:`アクソンアイビー:オープンエンジンコックピット`"
+msgstr ":code:`Axon Ivy: Open Engine Cockpit`"
 
 #: ../../source/designer/commands/index.rst:456
 msgid "Opens the Axon Ivy Engine Cockpit."
@@ -1052,7 +1052,7 @@ msgstr "**ウェルカムページを開く**"
 
 #: ../../source/designer/commands/index.rst:459
 msgid ":code:`Axon Ivy: Open Welcome Page`"
-msgstr ":code:`アクソンアイビー:オープンウェルカムページ`"
+msgstr ":code:`Axon Ivy: Open Welcome Page`"
 
 #: ../../source/designer/commands/index.rst:461
 msgid "Opens the Axon Ivy welcome page."
@@ -1060,11 +1060,11 @@ msgstr "Axon Ivy のウェルカムページを開きます。"
 
 #: ../../source/designer/commands/index.rst:463
 msgid "**Refresh Project Explorer**"
-msgstr "**Refresh Project Explorer** を参照"
+msgstr "**プロジェクトエクスプローラーを更新**"
 
 #: ../../source/designer/commands/index.rst:464
 msgid ":code:`Axon Ivy: Refresh Project Explorer`"
-msgstr ":code:`Axon Ivy:プロジェクトエクスプローラをリフレッシュ`"
+msgstr ":code:`Axon Ivy: Refresh Project Explorer`"
 
 #: ../../source/designer/commands/index.rst:466
 msgid "Refreshes the :ref:`Axon Ivy Projects view <designer-basics-tree-view>`."
@@ -1072,11 +1072,11 @@ msgstr ":ref:`Axon Ivy プロジェクトビュー <designer-basics-tree-view>` 
 
 #: ../../source/designer/commands/index.rst:468
 msgid "**Switch Engine release train**"
-msgstr "**スイッチエンジンの解放の列車**"
+msgstr "**Engine のリリーストレインを切り替え**"
 
 #: ../../source/designer/commands/index.rst:469
 msgid ":code:`Axon Ivy: Switch Engine release train`"
-msgstr ":code:`Axon Ivy: スイッチエンジンリリース列車`"
+msgstr ":code:`Axon Ivy: Switch Engine release train`"
 
 #: ../../source/designer/commands/index.rst:471
 msgid "Switches the Axon Ivy Engine release train. For advanced use only, refer to :ref:`designer-advanced-setup` for more information."
@@ -1084,11 +1084,11 @@ msgstr "Axon Ivy Engine のリリーストレインを切り替えます。上�
 
 #: ../../source/designer/commands/index.rst:473
 msgid "**Reveal Project in File System**"
-msgstr "**ファイルシステムでのプロジェクト**"
+msgstr "**ファイルシステムでプロジェクトを表示**"
 
 #: ../../source/designer/commands/index.rst:474
 msgid ":code:`Axon Ivy: Reveal Project in File System`"
-msgstr ":code:`Axon Ivy:ファイルシステム` でRevealプロジェクト"
+msgstr ":code:`Axon Ivy: Reveal Project in File System`"
 
 #: ../../source/designer/commands/index.rst:476
 msgid "Reveals the selected Axon Ivy project or resource in the operating system's file system."
@@ -11116,15 +11116,15 @@ msgstr ":ref:`process-element-task-switch-event`"
 
 #: ../../source/getting-productive/process-modeling/process-modeling/index.rst:60
 msgid "Independent Subprocess (Callable)"
-msgstr "依存関係にあるサブプロセス（呼び出し可能）"
+msgstr "独立したサブプロセス（呼び出し可能）"
 
 #: ../../source/getting-productive/process-modeling/process-modeling/index.rst:62
 msgid "An independent subprocess (callable) is a process, that can be called from any other process with the *call subprocess element*. Independent subprocesses can be used to factor out frequently used functionality which can then be reused by any other process."
-msgstr "依存関係にあるサブプロセス（呼び出し可能）は、*サブプロセスの呼び出し要素* で他のプロセスから呼び出すことができるプロセスです。依存関係にあるサブプロセスを使用して、頻繁に使用される機能をくくり出し、他のプロセスで再利用できます。"
+msgstr "独立したサブプロセス（呼び出し可能）は、*サブプロセスの呼び出し要素* を使って他のプロセスから呼び出せるプロセスです。独立したサブプロセスに頻繁に使う機能を切り出すことで、他のプロセスでも再利用できます。"
 
 #: ../../source/getting-productive/process-modeling/process-modeling/index.rst:67
 msgid "Because *callables* are *independent* implementations of processes (or parts of process logic) they have an own Data Class which might not match the caller's data. Therefore parameters need to be mapped in both directions when entering and leaving an independent subprocess."
-msgstr "*呼び出し可能* なサブプロセスは、プロセス（またはプロセスロジックの一部）の *依存関係* の実装であることから、呼び出し可能なサブプロセスには、呼び出し元のデータと一致しない独自のデータクラスが設定されている場合があります。そのため、依存関係にあるサブプロセスに出入りする際は、双方向でパラメーターをマップする必要があります。"
+msgstr "*呼び出し可能* なサブプロセスは、プロセス（またはプロセスロジックの一部）の *独立した* 実装であるため、呼び出し元のデータと一致しない独自のデータクラスを持つ場合があります。そのため、独立したサブプロセスに入るときと出るときに、双方向でパラメーターをマッピングする必要があります。"
 
 #: ../../source/getting-productive/process-modeling/process-modeling/index.rst:76
 #: ../../source/reference/process/process-elements/process.rst:54
@@ -11133,11 +11133,11 @@ msgstr "Web サービスプロセス"
 
 #: ../../source/getting-productive/process-modeling/process-modeling/index.rst:78
 msgid "Web Service processes are a special case of *independent subprocesses*. A Web Service process can be started (i.e., called) from any other application (or from another process) by using the *Web Service call element* or any other SOAP web service compatible client."
-msgstr "Web サービスプロセスは、特殊な *依存関係にあるサブプロセス* です。*Web サービス呼び出し要素* または Web サービスと互換性のある他の SOAP クライアントを使用して、他のアプリケーションから（または他のプロセスから）Web サービスプロセスを開始する（呼び出す）ことができます。"
+msgstr "Web サービスプロセスは、特殊な *独立したサブプロセス* です。*Web サービス呼び出し要素* または Web サービスと互換性のある他の SOAP クライアントを使用して、他のアプリケーションから（または他のプロセスから）Web サービスプロセスを開始する（呼び出す）ことができます。"
 
 #: ../../source/getting-productive/process-modeling/process-modeling/index.rst:83
 msgid "A web service process will provide a web service with one or more operations, which are defined by the *Web Service Process Start* elements within the process. Each of these start elements have their own input and output parameters that will be mapped to and from the process data."
-msgstr "Web サービスプロセスは、プロセス内の*Web サービスプロセスの開始*要素で定義される、1 つまたは複数のオペレーションを Web サービスに提供します。これらの開始要素にはそれぞれ独自の入出力パラメーターが含まれ、プロセスデータとマッピングされます。"
+msgstr "Web サービスプロセスは、プロセス内の *Web サービスプロセスの開始* 要素で定義される、1 つまたは複数のオペレーションを提供します。各開始要素には独自の入出力パラメーターがあり、プロセスデータとの間でマッピングされます。"
 
 #: ../../source/getting-productive/process-modeling/process-modeling/index.rst:89
 msgid "Due to the nature of web services, which are intended to be called by other applications and not by a user directly, no user-interaction (HTML or User Dialogs) is allowed within such a process. If the process does contain user-interaction an exception will be thrown."
@@ -11149,7 +11149,7 @@ msgstr "ユーザーダイアログロジック"
 
 #: ../../source/getting-productive/process-modeling/process-modeling/index.rst:98
 msgid "User Dialog logic processes are the implementation of the behavior of User Dialogs, the :ref:`controller <user-dialogs>` in the MVC pattern. A whole new set of elements is available for this kind of processes (from the *User Dialog drawer* on the process editor palette), while other elements (such as *task switch* or *HTML page*) are not available for conceptual reasons."
-msgstr "ユーザーダイアログロジックプロセスは、ユーザーダイアログの動作、すなわち MVC パターン :ref:`コントローラー<user-dialogs>` 実装です。ユーザーダイアログロジックプロセスでは、まったく新しい要素を（プロセスエディターパレット *ユーザーダイアログドロワー* から）使用できます。ただし、それ以外の要素（ *タスクスイッチ* 、 *HTML ページ*など* ）は、コンセプト上の理由から使用できません。"
+msgstr "ユーザーダイアログロジックプロセスは、ユーザーダイアログの動作を実装するもので、MVC パターンにおける :ref:`コントローラー <user-dialogs>` に相当します。この種類のプロセスでは、プロセスエディターのパレットにある *ユーザーダイアログドロワー* から、新しい要素一式を利用できます。一方、概念上の理由から、*タスクスイッチ* や *HTML ページ* など、一部の要素は利用できません。"
 
 #: ../../source/getting-productive/process-modeling/process-modeling/index.rst:105
 msgid "A User Dialog logic process is invoked with a *User Dialog* element inside a *business process*. Its execution starts with an *init start* element and ends with a *dialog exit* element. The two elements do not need to have a direct connection (in fact they never have). Once a User Dialog process is running, it is driven by *user interface events* which will trigger individual sub processes."
@@ -18706,7 +18706,7 @@ msgstr "プロセスは、プロセスエディター領域で設計、描画、
 
 #: ../../source/reference/process/process-editor/index.rst:174
 msgid "Connectors are drawn between two elements by using the **Connector Tool** in the :ref:`process-editor-tool-bar` or clicking on the first element and select the **Connector Tool** over the :ref:`process-editor-quick-actions`. You can also add more bend waypoints to a connector or move them, by selecting the connector and dragging the handles. To reconnect an existing connector select the connector and move the target handle to another element."
-msgstr ":ref:`process-editor-tool-bar` にある**コネクターツール** を使用するか、最初の要素をクリックし、 :ref:`process-editor-quick-actions` で**コネクターツール** を選択して、2 つの要素の間にコネクターを描画します。また、コネクターにさらに多くの折れ線ウェイポイントを追加したり、コネクターを選択し、ハンドルをドラッグして、ウェイポイントを移動できます。既存のコネクターを再接続するには、コネクターを選択し、ハンドルを他の要素に移動します。"
+msgstr ":ref:`process-editor-tool-bar` にある **コネクターツール** を使用するか、最初の要素をクリックし、 :ref:`process-editor-quick-actions` で **コネクターツール** を選択して、2 つの要素の間にコネクターを描画します。また、コネクターにさらに多くの折れ線ウェイポイントを追加したり、コネクターを選択し、ハンドルをドラッグして、ウェイポイントを移動できます。既存のコネクターを再接続するには、コネクターを選択し、ハンドルを他の要素に移動します。"
 
 #: ../../source/reference/process/process-editor/index.rst:181
 msgid "On each element you have a :ref:`process-editor-quick-actions`, which provides useful actions to edit the element. If you select multiple elements, you have access to the :ref:`process-editor-quick-actions-multi`. And also on :ref:`connectors <process-editor-quick-actions-connector>` and :ref:`swimlanes <process-editor-quick-actions-lanes>` you will get a Quick Action Menu."
@@ -18714,7 +18714,7 @@ msgstr "要素ごと :ref:`process-editor-quick-actions` があり、要素を�
 
 #: ../../source/reference/process/process-editor/index.rst:187
 msgid "To scroll in the process editor simply drag the diagram. If you want to Zoom, use your mouse wheel. To undo/redo or copy/paste you can use the **Edit** menu of the IDE or use the default shortcuts (`Ctrl + C`, `Ctrl + V`, etc.)."
-msgstr "プロセスエディター内でスクロールするには、図をドラッグします。ズームするには、マウスホイールを使用します。IDE の**編集** メニューを使用するか、デフォルトのショートカット（「Ctrl + C」、「Ctrl + V」など）を使用して、直前の変更を元に戻したりやり直したり、コピーや貼り付けを行うことができます。"
+msgstr "プロセスエディター内でスクロールするには、図をドラッグします。ズームするには、マウスホイールを使用します。IDE の **編集** メニューを使用するか、デフォルトのショートカット（「Ctrl + C」、「Ctrl + V」など）を使用して、直前の変更を元に戻したりやり直したり、コピーや貼り付けを行うことができます。"
 
 #: ../../source/reference/process/process-editor/index.rst:198
 msgid "To open the **Quick Action Menu** simply select an element in the editor. The available actions can be different based on the element type:"
@@ -18802,7 +18802,7 @@ msgstr "goto-source-action"
 
 #: ../../source/reference/process/process-editor/index.rst:232
 msgid "|icon-action| Changes the icon of the process element. You can select a standard icon, reset to the default or choose an icon from the folder :code:`webContent/icons/` (supported formats are :code:`.svg`, :code:`.png`, :code:`.jpg`, :code:`.jpeg`, :code:`.gif`, :code:`.webp`)."
-msgstr "|icon-action| プロセス要素のアイコンを変更します。 標準のアイコンを選択し、デフォルトにリセットするか、フォルダー:code:`webContent/icons/`（サポートされている形式は :code:`.svg`、:code:`.png`、:code:`.jpg`、:code:`.jpeg`、:code:`.gif`、:code:`.webp`）から選択できます。"
+msgstr "|icon-action| プロセス要素のアイコンを変更します。標準アイコンを選択したり、デフォルトにリセットしたり、フォルダー :code:`webContent/icons/` から選択したりできます（対応形式は :code:`.svg`、:code:`.png`、:code:`.jpg`、:code:`.jpeg`、:code:`.gif`、:code:`.webp` です）。"
 
 #: ../../source/reference/process/process-editor/index.rst:270
 msgid "icon-action"
@@ -18859,7 +18859,7 @@ msgstr "複数選択クイックアクションメニュー"
 
 #: ../../source/reference/process/process-editor/index.rst:280
 msgid "If you select multiple elements, e.g with the **Marquee Tool** of the :ref:`process-editor-tool-bar`, you get access to a **Multi-Selection Quick Action Menu**. The following actions are available:"
-msgstr ":ref:`process-editor-tool-bar` の**マーキーツール** などで複数の要素を選択すると、**複数選択クイックアクションメニュー** にアクセスできます。以下のアクションを実行できます。"
+msgstr ":ref:`process-editor-tool-bar` の **マーキーツール** などで複数の要素を選択すると、**複数選択クイックアクションメニュー** にアクセスできます。以下のアクションを実行できます。"
 
 #: ../../source/reference/process/process-editor/index.rst:286
 msgid "|wrap-action| Wrap the current selection into an embedded process."
@@ -18887,7 +18887,7 @@ msgstr "**コネクタークイックアクションメニュー** を開くに�
 
 #: ../../source/reference/process/process-editor/index.rst:310
 msgid "|info-action| Information about the current selection (:ref:`problem markers <problems-view>`, :ref:`name <process-element-tab-general>`, :ref:`description <process-element-tab-general>`, PID, conditions, etc.)."
-msgstr "|info-action| 現在の選択に関する情報（:ref:`problem markers <problems-view>`、:ref:`name <process-element-tab-general>`、:ref:`description <process-element-tab-general>`、PID、条件など）。"
+msgstr "|info-action| 現在の選択に関する情報（:ref:`問題マーカー <problems-view>`、:ref:`名前 <process-element-tab-general>`、:ref:`説明 <process-element-tab-general>`、PID、条件など）。"
 
 #: ../../source/reference/process/process-editor/index.rst:314
 msgid "|straigten-action| Straighten: Change layout of the arrow path to a straight line."
