@@ -2075,7 +2075,7 @@ msgstr "問題ビュー"
 
 #: ../../source/designer/views/index.rst:20
 msgid "Command: ``Focus on Problems View``"
-msgstr "コマンド: ``問題のフォーカス ビュー``"
+msgstr "コマンド: ``Focus on Problems View``"
 
 #: ../../source/designer/views/index.rst:22
 msgid "The Problems view is normally located in the bottom-center panel. It is a built-in view."
@@ -18818,7 +18818,7 @@ msgstr "color-action"
 
 #: ../../source/reference/process/process-editor/_select-color-quick-action.rst:5
 msgid "To define new colors or edit existing ones, press the :guilabel:`plus` or the :guilabel:`edit` buttons in the color palette. Valid colors are every possible `css color <https://developer.mozilla.org/en-US/docs/Web/CSS/color>`__."
-msgstr "新しい色を定義したり、既存の色を編集したりするには、カラーパレットの :guilabel:`プラス` または :guilabel:`編集` ボタンを押します。すべての `CSS 色 <https://developer.mozilla.org/en-US/docs/Web/CSS/color>`__ が有効です。"
+msgstr "新しい色を定義したり、既存の色を編集したりするには、カラーパレットの :guilabel:`プラス` または :guilabel:`編集` ボタンを押します。すべての `CSS 色 <https://developer.mozilla.org/ja/docs/Web/CSS/Reference/Properties/color>`__ が有効です。"
 
 #: ../../source/reference/process/process-editor/index.rst:238
 msgid "Add Element:"
@@ -20591,7 +20591,7 @@ msgstr "``ch.ivyteam.ivy.process.eventstart.IProcessStartEventBean`` インタ�
 
 #: ../../source/reference/process/process-elements/program-start.rst:48
 msgid "Defines the role that is required to be able to start a process. The bean will set up an authorized session that calls the ``fireProcessStartEventRequest()`` from the ``eventRuntime`` to trigger a process."
-msgstr "プロセスを開始するのに必要なロールを定義します。Bean は、プロセスをトリガーするため、``eventRuntime`` から``fireProcessStartEventRequest()`` 呼び出す、許可されたセッションをセットアップします。"
+msgstr "プロセスを開始するのに必要なロールを定義します。Bean は、プロセスをトリガーするため、``eventRuntime`` から ``fireProcessStartEventRequest()`` を呼び出す、許可されたセッションをセットアップします。"
 
 #: ../../source/reference/process/process-elements/program-start.rst:70
 msgid "Existing Beans"
@@ -21288,7 +21288,7 @@ msgstr "この表で設定された値は情報提供のみで、このタスク
 
 #: ../../source/reference/process/process-elements/start.rst:283
 msgid "This is a post construct code block for the Task that is defined in this tab. The created Task is provided as variable called ``task`` (:ref:`process-element-tab-task`)."
-msgstr "このタブで定義されるタスクのポストコンストラクトコードブロックです。作成されたタスクは ``task`` という名前の変数として提供されます（ :ref:`process-element-tab-task` ）。"
+msgstr "このタブで定義されるタスクのポストコンストラクトコードブロックです。作成されたタスクは、という名前の変数として提供されます。詳細およびユースケースについては、:ref:`process-element-tab-task`\\ を参照してください。"
 
 #: ../../source/reference/process/process-elements/start.rst:290
 msgid "On this tab you can configure the Case created by this Start Request. See :ref:`process-element-tab-case` in the Common Tabs section."
@@ -21858,11 +21858,11 @@ msgstr "Web サービスプロセスの入力パラメーターの定義には�
 
 #: ../../source/reference/process/process-elements/web-service-process-start.rst:43
 msgid "**Do not use** the interface type ``Number`` as type for an input parameter. Instead use concrete types like ``Integer`` or ``Double``."
-msgstr "入力パラメーターの型として ``Number`` インタフェース型を**使用しないでください** 。``Integer`` や ``Double`` のような具象型を使用してください。"
+msgstr "入力パラメーターの型として ``Number`` インタフェース型を **使用しないでください**。``Integer`` や ``Double`` のような具象型を使用してください。"
 
 #: ../../source/reference/process/process-elements/web-service-process-start.rst:47
 msgid "**Do not use** complex types that contain a ``List`` attribute as input parameter (e.g., ``Employee`` with an attribute ``projects`` of type ``List<Project>``). Use a ``java.util.List`` (e.g. ``java.util.List<Project>``) as type for such attributes instead."
-msgstr "入力パラメーターとして、``List`` 属性を含む複合型（例：``List<Project>`` 型の``projects`` 属性を持つ ``Employee`` ）を使用しないでください。そのような属性には、``java.util.List``（例：``java.util.List<Project>``）を型として使用してください。"
+msgstr "入力パラメーターとして、``List`` 属性を含む複合型（例：``List<Project>`` 型の ``projects`` 属性を持つ ``Employee``）を使用しないでください。そのような属性には、``java.util.List``\\ （例：``java.util.List<Project>``）を型として使用してください。"
 
 #: ../../source/reference/process/process-elements/web-service-process-start.rst:52
 msgid "In both cases you can still map the incoming values to process attributes of type ``Number`` or ``List<?>`` in the mapping section."
@@ -21920,7 +21920,7 @@ msgstr "ここでは、タスクの優先度を選択します。"
 
 #: ../../source/reference/process/process-elements/web-service-process-start.rst:128
 msgid "This is a post construct code block for the Task that is defined in this tab. The created Task is provided as variable called Consult :ref:`process-element-tab-task` for details and use cases."
-msgstr "このタブで定義されるタスクのポストコンストラクトコードブロックです。作成されたタスクは ``task`` という名前の変数として提供されます。詳細およびユースケースについては、 :ref:`process-element-tab-task` 」を参照してください。"
+msgstr "このタブで定義されるタスクのポストコンストラクトコードブロックです。作成されたタスクは、という名前の変数として提供されます。詳細およびユースケースについては、:ref:`process-element-tab-task`\\ を参照してください。"
 
 #: ../../source/reference/process/process-elements/web-service-process-start.rst:135
 msgid "On this tab you can configure the Case created by this Web Service Process Start. See :ref:`process-element-tab-case`."
@@ -22011,7 +22011,7 @@ msgstr "このブラウザを使用して、 IvyScript 式を作成し、イン�
 
 #: ../../source/reference/process/process-inscription-view.rst:59
 msgid "A description of the accessible objects can be found in the section :ref:`ivy environment variables <ivyscript-reference-environmentvariable>`"
-msgstr "アクセス可能なオブジェクトの説明については、「:ref:`ivy environment variables <ivyscript-reference-environmentvariable>`」のセクションを参照してください。"
+msgstr "アクセス可能なオブジェクトの説明については、「:ref:`ivy 環境変数 <ivyscript-reference-environmentvariable>`」のセクションを参照してください。"
 
 #: ../../source/reference/process/process-inscription-view.rst:67
 msgid "Data Type Browser"
