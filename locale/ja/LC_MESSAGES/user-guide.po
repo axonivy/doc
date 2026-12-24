@@ -9015,7 +9015,6 @@ msgstr "Axon Ivy プロジェクトは、Maven Project Object Model（``pom.xml`
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:59
 msgid "However advanced Maven users can adjust this default configuration and use additional Maven plugins or dependencies in the pom.xml. But not all POM entries should be modified, some are required or limited in usage in Axon Ivy Projects:"
 msgstr "なお、Maven の上級ユーザーは、この初期設定を調整し、pom.xml で追加の Maven プラグインや依存関係を使用できます。ただし、すべての POM エントリを変更する必要はなく、Axon Ivy プロジェクトでは必須であったり、使用が制限されているものもあります。"
-
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:64
 msgid "``<groupId/>``\\ and ``<version/>``\\ Must be set in every Axon Ivy Project POM. It can not be inherited from a parent POM (even tough this is valid in plain Maven)."
 msgstr "``<groupId/>``\\および``<version/>``\\は、すべてのAxon IvyプロジェクトPOM 設定する必要があります。親POMから継承することはできません（プレーンなMavenでは有効です）。"
@@ -19775,7 +19774,7 @@ msgstr "非標準の SQL が必要な場合や、 *クエリ定義* マスクで
 
 #: ../../source/reference/process/process-elements/database-activity.rst:45
 msgid "The use of the **Any Query** option can lead to `SQL injection <https://en.wikipedia.org/wiki/SQL_injection>`__ vulnerabilities if not used carefully."
-msgstr "**Any クエリ** オプションを不用意に使用した場合、`SQL インジェクション<https://en.wikipedia.org/wiki/SQL_injection>` 脆弱性につながる可能性があります。"
+msgstr "**Any クエリ** オプションを不用意に使用した場合、`SQL インジェクション <https://en.wikipedia.org/wiki/SQL_injection>`__ 脆弱性につながる可能性があります。"
 
 #: ../../source/reference/process/process-elements/database-activity.rst:49
 msgid "E.g., if a ``String`` variable is passed into a query then an attacker could provide a valid partial SQL statement which is then executed in the context of the query."
@@ -20391,15 +20390,15 @@ msgstr "ワークフロー内で Java コードを呼び出すだけであれば
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:23
 msgid "If not only Java code must be called, but process logic, too, you are better off with calling a re-usable :ref:`Callable SubProcesses <process-kind-callable>` that wraps your complex logic."
-msgstr "Java コードだけでなく、プロセスロジックも呼び出す必要がある場合は、複雑なロジックをラップする再利用可能 :ref:`呼び出し可能なサブプロセス<process-kind-callable>` 呼び出すことを推奨します。"
+msgstr "Java コードだけでなく、プロセスロジックも呼び出す必要がある場合は、複雑なロジックをラップする再利用可能な :ref:`呼び出し可能なサブプロセス <process-kind-callable>` を呼び出すことを推奨します。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:27
 msgid "Furthermore, :ref:`Callable SubProcess Start <process-element-tab-start>` elements contain an expressive input/output parameter descriptor. This infrastructure often makes the need for a hand-crafted configuration Editor obsolete. In addition, these starts can be enriched with an illustrative logo and will appear prominently as connectors in the palette if tagged as such."
-msgstr "さらに :ref:`呼び出し可能なサブプロセスの開始<process-element-tab-start>` 素には、表現豊かな入力／出力パラメーター記述子が含まれます。多くの場合、手作業で設定を行うエディターはもはや不要です。さらに、これらの開始要素にイラストのロゴを入れることもできます。開始要素がタグ付けされると、パレットにコネクターとして表示されます。"
+msgstr "さらに、:ref:`呼び出し可能なサブプロセスの開始 <process-element-tab-start>` 要素には、表現力豊かな入力／出力パラメーター記述子が含まれます。このインフラストラクチャにより、多くの場合、独自の設定エディターを作成する必要がなくなります。また、これらの開始要素には内容を表すロゴを追加でき、コネクターとしてタグ付けすると、パレットに目立つように表示されます。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:33
 msgid "Still, there might be edge cases where you prefer the programmable element infrastructure. For instance as you like the style, and already built up knowledge on it while implementing a :ref:`process-element-program-start` or a :ref:`process-element-wait-program-intermediate-event` bean."
-msgstr "それでも、スタイルの方が作業しやすい、 :ref:`process-element-program-start`  :ref:`process-element-wait-program-intermediate-event` Bean の実装で知識を習得してきたなど、要素の設定にプログラマブルインフラストラクチャを使用したい場合は、引き続き使用できます。"
+msgstr "それでも、プログラマブル要素のインフラストラクチャを使用したいエッジケースもあるかもしれません。たとえば、そのスタイルが好みで、:ref:`process-element-program-start` または :ref:`process-element-wait-program-intermediate-event` の Bean を実装する中で、すでに知識を身につけている場合などです。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:43
 #: ../../source/reference/process/process-elements/program-start.rst:34
@@ -21441,7 +21440,7 @@ msgstr "タスクタブ"
 
 #: ../../source/reference/process/process-elements/task-switch-gateway.rst:68
 msgid "On this tab you can configure the Tasks of this Gateway. See :ref:`process-element-tab-task` for a more detailed description. The only difference in comparison to the referenced Task tab is, that the Task Switch Gateway can have multiple configurable tasks."
-msgstr "このタブでは、このゲートウェイのタスクを設定できます。詳細については、 :ref:`process-element-tab-task` 」を参照してください。参照先のタスクタブとの違いは、タスクスイッチゲートウェイには複数のタスクを設定できる点のみです。"
+msgstr "このタブでは、このゲートウェイのタスクを設定できます。詳細については、 :ref:`process-element-tab-task` を参照してください。参照先のタスクタブとの違いは、タスクスイッチゲートウェイには複数のタスクを設定できる点のみです。"
 
 #: ../../source/reference/process/process-elements/task-switch-gateway.rst:74
 #: ../../source/reference/process/process-elements/task-switch-gateway.rst:77
@@ -21462,7 +21461,7 @@ msgstr "ページが定義されていない場合は、タスクリストが表
 
 #: ../../source/reference/process/process-elements/task-switch-gateway.rst:91
 msgid "If no task is created because *skip task list* is enabled (see :ref:`process-element-tab-task`) the case will continue without displaying a page or the task list."
-msgstr "［*タスクリストをスキップ*］が有効で（ :ref:`process-element-tab-task` 」を参照）、タスクが作成されない場合は、ページやタスクリストが表示されずに、ケースが続行されます。"
+msgstr "［*タスクリストをスキップ*］が有効で（ :ref:`process-element-tab-task` を参照）、タスクが作成されない場合は、ページやタスクリストが表示されずに、ケースが続行されます。"
 
 #: ../../source/reference/process/process-elements/task-switch-gateway.rst:95
 msgid "For more information about this tab, please have a look at the :ref:`process-element-end-page` element."
