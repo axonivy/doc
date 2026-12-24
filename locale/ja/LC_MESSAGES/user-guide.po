@@ -20042,8 +20042,8 @@ msgid "The execution of an activity can be aborted with an error. The execution 
 msgstr "アクティビティの実行が中止され、エラーが発生した場合、実行はこのエラー境界イベント要素にリダイレクトされ、そこから実行が継続されます。後続のフローのプロセスは、補償ステップまたはユーザーアクティビティを実行して、エラーを処理できます。"
 
 #: ../../source/reference/process/process-elements/error-boundary-event.rst:17
-msgid "See the `Error Handling <#ivy.concepts.error.catch.boundary>`__ concept for sample use cases."
-msgstr "サンプルユースケースの`エラー処理<#ivy.concepts.error.catch.boundary>`__ のコンセプトを参照してください。"
+msgid "See the :ref:`Error Handling <error-handling>` concept for sample use cases."
+msgstr "サンプルのユースケースについては、:ref:`エラー処理 <error-handling>` のコンセプトを参照してください。"
 
 #: ../../source/reference/process/process-elements/error-boundary-event.rst:28
 msgid "On this tab you can configure the Error Code that the Boundary Event will catch."
@@ -33578,3 +33578,6 @@ msgstr "Axon Ivy Engine は定期的に新しいバージョンを確認し、�
 
 #~ msgid "Since Axon Ivy Engine 14.0.3, the IvyFileServlet requires authentication by default when downloading application files. Access to case documents is also restricted to users involved in the corresponding case. If you need to preserve anonymous access, set :code:`WebServer.Servlet.IvyFileServlet.RequireAuthentication` to :code:`false` in the Engine's :ref:`ivy-yaml` configuration. This weakens the security of file downloads and is not recommended."
 #~ msgstr ""
+
+#~ msgid "See the `Error Handling <#ivy.concepts.error.catch.boundary>`__ concept for sample use cases."
+#~ msgstr "サンプルユースケースの`エラー処理<#ivy.concepts.error.catch.boundary>`__ のコンセプトを参照してください。"
