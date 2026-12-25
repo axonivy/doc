@@ -219,8 +219,8 @@ msgid "The agentic chat does not enforce a specific model or subscription. Just 
 msgstr "エージェントチャットは特定のモデルやサブスクリプションを強制しません。 モデルプロバイダの構成により、選択したベンダーから独自のモデルを持参してください。 独自のモデル <https://code.visualstudio.com/docs/agent-customization/language-models#_bring-your-own-language-model-key>`  を参照."
 
 #: ../../source/designer/ai-development.rst:78
-msgid "The copilot chat is the best default integrated AI harness. However, you can use any third-party harness like Claude Code or Copilot CLI. To bring the ivy development power into any third-party harness, you need to configure our `MCP <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/mcp/mcp.md>`_ for tool provisioning, and also install our `skills <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/skills/skills.md>`_."
-msgstr "Copilot Chat は、統合 AI 環境として最適な既定の選択肢です。ただし、Claude Code や Copilot CLI など、任意のサードパーティ製環境も使用できます。サードパーティ製環境で Ivy の開発機能を利用するには、ツールを提供するための `MCP <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/mcp/mcp.md>`_ を設定し、`skills <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/skills/skills.md>`_ もインストールする必要があります。"
+msgid "The copilot chat is the best default integrated AI harness. However, you can use any third-party harness like Claude Code or Copilot CLI. To bring the ivy development power into any third-party harness, you need to configure our `MCP <https://github.com/axonivy/vscode-designer/blob/release/15.1/doc/mcp/mcp.md>`_ for tool provisioning, and also install our `skills <https://github.com/axonivy/vscode-designer/blob/release/15.1/doc/skills/skills.md>`_."
+msgstr "Copilot Chat は、統合 AI ハーネスの既定の選択肢として最適です。ただし、Claude Code や Copilot CLI など、任意のサードパーティ製ハーネスも使用できます。サードパーティ製ハーネスで Ivy の開発機能を利用するには、ツールを提供するための `MCP <https://github.com/axonivy/vscode-designer/blob/release/15.1/doc/mcp/mcp.md>`_ を設定し、`スキル <https://github.com/axonivy/vscode-designer/blob/release/15.1/doc/skills/skills.md>`_ もインストールする必要があります。"
 
 #: ../../source/designer/commands/index.rst:4
 msgid "Commands"
@@ -4715,8 +4715,8 @@ msgid "Deploy a project"
 msgstr "プロジェクトの展開"
 
 #: ../../source/engine-guide/installation/windows/deploy.rst:4
-msgid "Let's deploy an Axon Ivy project to the Axon Ivy Engine. Download the :dev-url:`demo application </maven/com.axonivy.demo/ivy-demos-app/14.0/zip>` and drop it in :file:`[engineDir]/deploy` folder. Refresh the main page of the Axon Ivy Engine. There will be a new section for this deployed app."
-msgstr "Axon IvyプロジェクトをAxon Ivy Engineに展開してみましょう。:dev-url:`demo application </maven/com.axonivy.demo/ivy-demos-app/14.0/zip>` をダウンロードし、:file:`[engineDir]/deploy` フォルダーに配置します。Axon Ivy Engineのメインページを更新してください。この展開されたアプリ用の新しいセクションが表示されます。"
+msgid "Let's deploy an Axon Ivy project to the Axon Ivy Engine. Download the :dev-url:`demo application </maven/com.axonivy.demo/ivy-demos-app/15.1/zip>` and drop it in :file:`[engineDir]/deploy` folder. Refresh the main page of the Axon Ivy Engine. There will be a new section for this deployed app."
+msgstr "Axon Ivy プロジェクトを Axon Ivy Engine にデプロイしてみましょう。:dev-url:`デモアプリケーション </maven/com.axonivy.demo/ivy-demos-app/15.1/zip>` をダウンロードし、:file:`[engineDir]/deploy` フォルダーに配置します。Axon Ivy Engine のメインページを更新すると、デプロイしたアプリケーションの新しいセクションが表示されます。"
 
 #: ../../source/engine-guide/installation/windows/deploy.rst:9
 msgid "Congratulations, you have installed and configured your first Axon Ivy Engine and deployed your first Axon Ivy project."
@@ -5244,7 +5244,7 @@ msgid "Click on :guilabel:`Add`"
 msgstr ":guilabel:`追加` をクリックします。"
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-entra-id/microsoft-entra-id-app.rst:30
-#: ../../source/reference/process/process-elements/program-start.rst:36
+#: ../../source/reference/process/process-elements/program-start.rst:47
 msgid "Permission"
 msgstr "権限"
 
@@ -8741,8 +8741,8 @@ msgid "Rate limits control the number of requests a certain client can do in a c
 msgstr "レート制限は、特定のクライアントが一定時間内に行うことができるリクエストの数を制御します。クライアントが許容数を超えるリクエストを行った場合、一定時間ブロックされるか、エラーになります（503 Service Temporary Unavailable など）。"
 
 #: ../../source/engine-guide/security/dos-brute-force-attack-prevention.rst:16
-msgid "Have a look at our `ivy-reverse-proxy-ngnix-fail2ban docker examples <https://github.com/axonivy/docker-samples/tree/master/ivy-reverse-proxy-nginx-fail2ban>`_ to see how rate limits can be configured with :ref:`NGINX reverse proxy <reverse-proxy-nginx>`."
-msgstr ":ref:`NGINX リバースプロキシ<reverse-proxy-nginx>` でレート制限を設定する方法については、 `ivy-reverse-proxy-ngnix-fail2ban Docker の例 <https://github.com/axonivy/docker-samples/tree/master/ivy-reverse-proxy-nginx-fail2ban>`_ を参照してください。"
+msgid "Have a look at our `ivy-reverse-proxy-ngnix-fail2ban docker examples <https://github.com/axonivy/docker-samples/tree/main/ivy-reverse-proxy-nginx-fail2ban>`_ to see how rate limits can be configured with :ref:`NGINX reverse proxy <reverse-proxy-nginx>`."
+msgstr ":ref:`NGINX リバースプロキシ <reverse-proxy-nginx>` でレート制限を設定する方法については、 `ivy-reverse-proxy-ngnix-fail2ban Docker の例 <https://github.com/axonivy/docker-samples/tree/main/ivy-reverse-proxy-nginx-fail2ban>`_ を参照してください。"
 
 #: ../../source/engine-guide/security/dos-brute-force-attack-prevention.rst:20
 msgid "Network Banning"
@@ -8753,8 +8753,8 @@ msgid "Some tools can analyze log files from a :ref:`reverse proxy server <rever
 msgstr "いくつかのツールは、 :ref:`リバースプロキシサーバー<reverse-proxy>` からのログファイルを分析し、不正な行動をするクライアントを BAN できます。不正なクライアントの IP アドレスを停止するネットワークレベル、またはアプリケーションレベルで BAN することができます。"
 
 #: ../../source/engine-guide/security/dos-brute-force-attack-prevention.rst:25
-msgid "Have a look at our `ivy-reverse-proxy-ngnix-fail2ban docker examples <https://github.com/axonivy/docker-samples/tree/master/ivy-reverse-proxy-nginx-fail2ban>`_ to see how to configure network banning with `fail2ban <https://github.com/fail2ban/fail2ban>`_."
-msgstr "`fail2ban <https://github.com/fail2ban/fail2ban>`_ を使用してネットワークの使用禁止を設定する方法については、 `ivy-reverse-proxy-ngnix-fail2ban Docker の例 <https://github.com/axonivy/docker-samples/tree/master/ivy-reverse-proxy-nginx-fail2ban>`_ を参照してください。"
+msgid "Have a look at our `ivy-reverse-proxy-ngnix-fail2ban docker examples <https://github.com/axonivy/docker-samples/tree/main/ivy-reverse-proxy-nginx-fail2ban>`_ to see how to configure network banning with `fail2ban <https://github.com/fail2ban/fail2ban>`_."
+msgstr "`fail2ban <https://github.com/fail2ban/fail2ban>`_ を使用してネットワークのアクセス禁止を設定する方法については、 `ivy-reverse-proxy-ngnix-fail2ban Docker の例 <https://github.com/axonivy/docker-samples/tree/main/ivy-reverse-proxy-nginx-fail2ban>`_ を参照してください。"
 
 #: ../../source/engine-guide/security/dos-brute-force-attack-prevention.rst:29
 msgid "Axon Ivy Login Pages (Brute Force Attack)"
@@ -9569,8 +9569,8 @@ msgid "Place your production project and its test project at the root of your wo
 msgstr "本番プロジェクトとそのテストプロジェクトをワークスペースのルートに配置します。この例では、プロジェクト名は ``crm`` と ``crmIntegrationTests`` です。"
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:189
-msgid "Create a :file:`pom.xml` at the workspace root. You can also refer to the `pom.xml in the project-build-examples repository <https://github.com/axonivy/project-build-examples/blob/master/compile-test/pom.xml>`__. In the **modules** section, add a **module** entry for each project using its path relative to the workspace root. The example below uses ``crm`` and ``crmIntegrationTests``:"
-msgstr "ワークスペースのルートに :file:`pom.xml` を作成します。`project-build-examples リポジトリ内の pom.xml <https://github.com/axonivy/project-build-examples/blob/master/compile-test/pom.xml>`__ も参照できます。**modules** セクションに、ワークスペースのルートからの相対パスを使って各プロジェクトの **module** エントリを追加します。以下の例では ``crm`` と ``crmIntegrationTests`` を使用します。"
+msgid "Create a :file:`pom.xml` at the workspace root. You can also refer to the `pom.xml in the project-build-examples repository <https://github.com/axonivy/project-build-examples/blob/main/compile-test/pom.xml>`__. In the **modules** section, add a **module** entry for each project using its path relative to the workspace root. The example below uses ``crm`` and ``crmIntegrationTests``:"
+msgstr "ワークスペースのルートに :file:`pom.xml` を作成します。`project-build-examples リポジトリ内の pom.xml <https://github.com/axonivy/project-build-examples/blob/main/compile-test/pom.xml>`__ も参照できます。**modules** セクションで、ワークスペースのルートからの相対パスを使って各プロジェクトの **module** エントリを追加します。以下の例では ``crm`` と ``crmIntegrationTests`` を使用します。"
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:199
 msgid "For this example, the folder structure looks as follows:"
@@ -11449,7 +11449,7 @@ msgstr "例えば、ユーザーがタスクを完了すると、自分のタス
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:16
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:79
-#: ../../source/reference/process/process-elements/program-start.rst:69
+#: ../../source/reference/process/process-elements/program-start.rst:80
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:80
 msgid "Implementation"
 msgstr "実装"
@@ -19027,7 +19027,7 @@ msgstr "代替ゲートウェイ要素は、終了条件の評価に応じて、
 #: ../../source/reference/process/process-elements/process-end-page.rst:15
 #: ../../source/reference/process/process-elements/process-end.rst:15
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:40
-#: ../../source/reference/process/process-elements/program-start.rst:17
+#: ../../source/reference/process/process-elements/program-start.rst:28
 #: ../../source/reference/process/process-elements/rest-client-activity.rst:15
 #: ../../source/reference/process/process-elements/script-step.rst:24
 #: ../../source/reference/process/process-elements/signal-boundary-event.rst:18
@@ -20374,7 +20374,7 @@ msgid "|element| The *Program Interface Activity* element is located in the *Act
 msgstr "|element| *プログラムインターフェースアクティビティ* 要素は、プロセスエディターパレットの *アクティビティ* ドロワーにあります。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:133
-#: ../../source/reference/process/process-elements/program-start.rst:121
+#: ../../source/reference/process/process-elements/program-start.rst:132
 #: ../../source/reference/process/process-elements/user-dialog.rst:39
 #: ../../source/reference/process/process-elements/user-task.rst:51
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:134
@@ -20402,24 +20402,24 @@ msgid "Still, there might be edge cases where you prefer the programmable elemen
 msgstr "それでも、スタイルの方が作業しやすい、 :ref:`process-element-program-start`  :ref:`process-element-wait-program-intermediate-event` Bean の実装で知識を習得してきたなど、要素の設定にプログラマブルインフラストラクチャを使用したい場合は、引き続き使用できます。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:43
-#: ../../source/reference/process/process-elements/program-start.rst:23
+#: ../../source/reference/process/process-elements/program-start.rst:34
 msgid "Java Bean Tab"
 msgstr "Java Bean タブ"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:45
-#: ../../source/reference/process/process-elements/program-start.rst:25
+#: ../../source/reference/process/process-elements/program-start.rst:36
 msgid "On this tab you define the Java class to be executed."
 msgstr "このタブでは、実行する Java クラスを定義します。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:47
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:50
-#: ../../source/reference/process/process-elements/program-start.rst:27
-#: ../../source/reference/process/process-elements/program-start.rst:30
+#: ../../source/reference/process/process-elements/program-start.rst:38
+#: ../../source/reference/process/process-elements/program-start.rst:41
 msgid "Start tab"
 msgstr "開始タブ"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:52
-#: ../../source/reference/process/process-elements/program-start.rst:32
+#: ../../source/reference/process/process-elements/program-start.rst:43
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:36
 msgid "Java Class"
 msgstr "Java クラス"
@@ -20446,14 +20446,14 @@ msgid "Defines a timeout for the return call to the Java PI class. A timeout err
 msgstr "Java PI クラスの return 呼び出しのタイムアウトを定義します。タイムアウトエラーは、エラーをキャッチす :ref:`process-element-error-start` により処理できます。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:66
-#: ../../source/reference/process/process-elements/program-start.rst:44
-#: ../../source/reference/process/process-elements/program-start.rst:50
+#: ../../source/reference/process/process-elements/program-start.rst:55
+#: ../../source/reference/process/process-elements/program-start.rst:61
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:61
 msgid "Configuration Tab"
 msgstr "設定タブ"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:68
-#: ../../source/reference/process/process-elements/program-start.rst:46
+#: ../../source/reference/process/process-elements/program-start.rst:57
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:63
 msgid "The custom editor UI provided by the implementation of :code:`ch.ivyteam.ivy.process.program.ui.ProgramEditorUi` allows to configure its execution."
 msgstr ":code:`ch.ivyteam.ivy.process.program.ui.ProgramEditorUi` の実装が提供するカスタムエディター UI で、実行方法を設定できます。"
@@ -20464,7 +20464,7 @@ msgid "Editor Tab"
 msgstr "エディターのタブ"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:75
-#: ../../source/reference/process/process-elements/program-start.rst:53
+#: ../../source/reference/process/process-elements/program-start.rst:64
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:70
 msgid "A custom editor example"
 msgstr "カスタムエディターの例"
@@ -20478,7 +20478,7 @@ msgid "In order to supply a Program implementation, additional API is needed. Ad
 msgstr "Program 実装を提供するには、追加の API が必要です。取得するには、プロジェクトの :file:`pom.xml` に次の依存関係を追加します。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:84
-#: ../../source/reference/process/process-elements/program-start.rst:74
+#: ../../source/reference/process/process-elements/program-start.rst:85
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:85
 msgid "API reference"
 msgstr "API について"
@@ -20564,7 +20564,7 @@ msgid "Implementing the :code:`ProgramIconDecorator` is highly recommended for P
 msgstr ":ref:`market` でコネクターとして配布する Program Interface Activity には、:code:`ProgramIconDecorator` の実装を強く推奨します。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:126
-#: ../../source/reference/process/process-elements/program-start.rst:114
+#: ../../source/reference/process/process-elements/program-start.rst:125
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:126
 msgid "Example implementation"
 msgstr "実装の例"
@@ -20577,76 +20577,84 @@ msgstr "|element| *エラー開始イベント* 要素は、プロセスエデ�
 msgid "The Program Start element allows you to start a process by a custom trigger. Therefore, it is perfect to integrate legacy-systems or any java-implementation you can think of being useful in starting workflow-cases."
 msgstr "プログラム開始要素を使用して、カスタムトリガーによりプロセスを開始できます。ワークフローケースの開始に有用だと思うレガシーシステムや Java 実装を統合するのに最適です。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:33
+#: ../../source/reference/process/process-elements/program-start.rst:17
+msgid "VS Code Designer"
+msgstr "VS Code Designer"
+
+#: ../../source/reference/process/process-elements/program-start.rst:19
+msgid "In the VS Code Designer, Program Starts are disabled by default. This prevents them from firing start signals during development and interrupting the developer. To activate a Program Start, select the element in the process editor and click the \"Activate Program Start\" button. The Program Start is activated and will fire as soon as its custom trigger fires. It will remain active until the application is restarted."
+msgstr "VS Code Designer では、プログラム開始はデフォルトで無効になっています。これにより、開発中に開始シグナルが発生して開発者の作業が中断されるのを防ぎます。プログラム開始を有効にするには、プロセスエディターで要素を選択し、「プログラム開始を有効化」ボタンをクリックします。プログラム開始が有効になり、カスタムトリガーが発生すると実行されます。アプリケーションが再起動されるまで有効な状態が続きます。"
+
+#: ../../source/reference/process/process-elements/program-start.rst:44
 msgid "Fully qualified name of the Java class that implements the ``ch.ivyteam.ivy.process.eventstart.IProcessStartEventBean`` interface."
 msgstr "``ch.ivyteam.ivy.process.eventstart.IProcessStartEventBean`` インターフェースを実装する Java クラスの完全修飾名。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:37
+#: ../../source/reference/process/process-elements/program-start.rst:48
 msgid "Defines the role that is required to be able to start a process. The bean will set up an authorized session that calls the ``fireProcessStartEventRequest()`` from the ``eventRuntime`` to trigger a process."
 msgstr "プロセスを開始するのに必要なロールを定義します。Bean は、プロセスをトリガーするため、``eventRuntime`` から``fireProcessStartEventRequest()`` 呼び出す、許可されたセッションをセットアップします。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:59
+#: ../../source/reference/process/process-elements/program-start.rst:70
 msgid "Existing Beans"
 msgstr "既存の Bean"
 
-#: ../../source/reference/process/process-elements/program-start.rst:61
+#: ../../source/reference/process/process-elements/program-start.rst:72
 msgid "TimerBean"
 msgstr "TimerBean"
 
-#: ../../source/reference/process/process-elements/program-start.rst:62
+#: ../../source/reference/process/process-elements/program-start.rst:73
 msgid "A bean that starts processes periodically with a defined delay or at certain times defined by a daily time or standard CRON expression. The configuration can either be configured directly or indirectly via a variable. If the variable changes the bean is reconfigured automatically."
 msgstr "定義された遅延で、または時刻や標準的な CRON 式で定義された時間に定期的にプロセスを開始する Bean。設定は直接、または変数により間接的に行うことができます。変数が変わると、Beam は自動的に再設定されます。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:76
+#: ../../source/reference/process/process-elements/program-start.rst:87
 msgid "The Program Start consumes a Java class that implements the :code:`ch.ivyteam.ivy.process.eventstart.IProcessStartEventBean` interface."
 msgstr "Program Start は、:code:`ch.ivyteam.ivy.process.eventstart.IProcessStartEventBean` インターフェースを実装する Java クラスを使用します。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:80
+#: ../../source/reference/process/process-elements/program-start.rst:91
 msgid "The common way to implement a Program Start is:"
 msgstr "プログラム開始を実装する一般的な方法は:"
 
-#: ../../source/reference/process/process-elements/program-start.rst:82
+#: ../../source/reference/process/process-elements/program-start.rst:93
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:93
 msgid "Implement the :code:`initialize()` method:"
 msgstr ":code:`initialize()` メソッドを実行します"
 
-#: ../../source/reference/process/process-elements/program-start.rst:84
+#: ../../source/reference/process/process-elements/program-start.rst:95
 msgid "fetch the :code:`IProcessStartEventBeanRuntime` and keep it in a member variable for later use"
 msgstr ":code:`IProcessStartEventBeanRuntime` を取得し、後で使用するためにメンバー変数に保存します"
 
-#: ../../source/reference/process/process-elements/program-start.rst:85
+#: ../../source/reference/process/process-elements/program-start.rst:96
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:96
 msgid "define the polling interval to check for new runs"
 msgstr "新しい実行を確認するポーリング間隔を定義します"
 
-#: ../../source/reference/process/process-elements/program-start.rst:86
+#: ../../source/reference/process/process-elements/program-start.rst:97
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:97
 msgid "(optional) read configuration parameters from custom widgets"
 msgstr "（任意）カスタムウィジェットから構成パラメーターを読み取ります"
 
-#: ../../source/reference/process/process-elements/program-start.rst:88
+#: ../../source/reference/process/process-elements/program-start.rst:99
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:99
 msgid "Implement the :code:`poll()` method:"
 msgstr ":code:`poll()` メソッドを実装します。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:90
+#: ../../source/reference/process/process-elements/program-start.rst:101
 msgid "check for new runs and call the method :code:`fireProcessStartEventRequest()` of :code:`IProcessStartEventBeanRuntime` to start a new process instance"
 msgstr "新しい実行を確認し、 :code:`IProcessStartEventBeanRuntime` の :code:`fireProcessStartEventRequest()` メソッドを呼び出して、新しいプロセスインスタンスを開始します。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:93
+#: ../../source/reference/process/process-elements/program-start.rst:104
 msgid "If you use an Axon Ivy Cluster, you may mark your implementation with the :public-api:`IMultiNodeCapable </ch/ivyteam/ivy/process/beans/IMultiNodeCapable.html>` interface. This will enable your Program Start not only on the master node, but on all available nodes."
 msgstr "Axon Ivy Cluster を使用する場合、:public-api:`IMultiNodeCapable </ch/ivyteam/ivy/process/beans/IMultiNodeCapable.html>` インターフェースで実装をマークできます。これにより、マスターノードだけでなく、使用可能なすべてのノードでプログラム開始が有効になります。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:99
+#: ../../source/reference/process/process-elements/program-start.rst:110
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:111
 msgid "Custom configuration"
 msgstr "カスタム設定"
 
-#: ../../source/reference/process/process-elements/program-start.rst:101
+#: ../../source/reference/process/process-elements/program-start.rst:112
 msgid "Very likely your Program Start implementation will accept configuration parameters to define the local environment. For instance a system specific file path to look for files being produced by a legacy system."
 msgstr "プログラムインターフェースアクティビティの実装では、レガシーシステムで作成されるファイルを検索するシステム固有のファイルパスなど、ローカル環境を定義する設定パラメーターを受け入れる可能性が高いです。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:105
+#: ../../source/reference/process/process-elements/program-start.rst:116
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:117
 msgid "We help you with these configs by providing an accessor to statically configured element configuration via :code:`ch.ivyteam.ivy.process.extension.ProgramConfig` which is provided in the :code:`initialize()` method."
 msgstr ":public-api:`getConfig() </ch/ivyteam/ivy/process/eventstart/AbstractProcessStartEventBean.html#getConfig()>` から静的に設定された要素を設定するためのアクセサを提供して、そのような設定を行うことができます。"
@@ -26502,8 +26510,8 @@ msgid "Docker's infrastructure enables you to automate various kinds of infrastr
 msgstr "Docker のインフラストラクチャでは、さまざまなインフラストラクチャのセットアップを自動化できます。そのため、主な移行手順もさまざまで、実際のセットアップに大きく依存します。ここでは、Docker ベースの Axon Ivy Engine を別のメジャーバージョンに移行する際の主な手順を紹介します。"
 
 #: ../../source/technical-info/migration/major/docker.rst:12
-msgid "All changes to the official Docker images are documented in the `CHANGELOG <https://github.com/axonivy/docker-image/blob/master/CHANGELOG.md>`_. In particular, changes to paths or volumes are important to ensure a smooth migration process."
-msgstr "公式 Docker イメージの変更点はすべて `CHANGELOG <https://github.com/axonivy/docker-image/blob/master/CHANGELOG.md>`_ に記載されています。特に、パスやボリュームの変更は移行を円滑に進めるうえで重要です。"
+msgid "All changes to the official Docker images are documented in the `CHANGELOG <https://github.com/axonivy/docker-image/blob/main/CHANGELOG.md>`_. In particular, changes to paths or volumes are important to ensure a smooth migration process."
+msgstr "公式 Docker イメージの変更点はすべて `CHANGELOG <https://github.com/axonivy/docker-image/blob/main/CHANGELOG.md>`_ に記載されています。特に、パスやボリュームの変更は移行を円滑に進めるうえで重要です。"
 
 #: ../../source/technical-info/migration/major/docker.rst:18
 #: ../../source/technical-info/migration/major/linux.rst:10
