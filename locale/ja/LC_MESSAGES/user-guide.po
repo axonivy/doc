@@ -7536,7 +7536,7 @@ msgstr "**ヘルスチェック** ビューには、すべてのヘルスチェ�
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:605
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:438
 msgid "Workflow"
-msgstr "Workflow"
+msgstr "ワークフロー"
 
 #: ../../source/engine-guide/reference/engine-cockpit/monitor.rst:188
 msgid "**Documents**: Workflow and case documents"
@@ -10483,7 +10483,7 @@ msgstr "インターフェイスの実装は Axon Ivy によって自動的に�
 
 #: ../../source/getting-productive/data-modeling/persistence/entity-classes.rst:6
 msgid "Entity Classes are like global :ref:`data-classes` but with additional information about where and how to store the data of a class and its attributes in a relational database. An Entity Class is mapped directly to a database table and the attributes of an Entity Class are mapped directly to the fields of a database table. Therefore the :ref:`database schema can be generated <persistence-generate-database-schema>` directly out of an Entity Class. It is possible to create, read, update, and delete (CRUD) entity objects directly from/to the database using either the :ref:`persistence-api` or more conveniently with the entity's :ref:`data-repository-api`."
-msgstr "エンティティクラスはグローバル :ref:`data-classes` に似ていますが、クラスのデータとその属性をリレーショナルデータベースに格納する場所と方法に関する追加情報を保持しています。エンティティクラスはデータベーステーブルに直接マッピングされ、エンティティクラスの属性はデータベーステーブルのフィールドに直接マッピングされます。したがって、:ref:`database schema can be generated <persistence-generate-database-schema>` はエンティティクラスから直接生成できます。データベースに対してエンティティオブジェクトの作成、読み取り、更新、削除（CRUD）を直接実行することが可能です。これは、 :ref:`persistence-api` を使用するか、より便利な方法としてエンティティの :ref:`data-repository-api` を利用して行えます。"
+msgstr "エンティティクラスはグローバル :ref:`data-classes` に似ていますが、クラスのデータとその属性をリレーショナルデータベースに格納する場所と方法に関する追加情報を保持しています。エンティティクラスはデータベーステーブルに直接マッピングされ、エンティティクラスの属性はデータベーステーブルのフィールドに直接マッピングされます。したがって、エンティティクラスから直接 :ref:`データベーススキーマを生成できます <persistence-generate-database-schema>`。データベースに対するエンティティオブジェクトの作成、読み取り、更新、削除（CRUD）は、:ref:`persistence-api` を使用するか、より手軽にはエンティティの :ref:`data-repository-api` を使用して直接実行できます。"
 
 #: ../../source/getting-productive/data-modeling/persistence/entity-classes.rst:16
 msgid "Entity Classes can be edited in the :ref:`persistence-entity-class-editor`. It is similar to the wizard and editor for regular Data Classes but allows for the specification of additional settings necessary for automated persistence."
@@ -10549,7 +10549,7 @@ msgstr "Jakarta Persistence API の実装ライブラリである Hibernate は�
 
 #: ../../source/getting-productive/data-modeling/persistence/index.rst:6
 msgid "This chapter introduces the :ref:`persistence-configuration-editor` and the :ref:`persistence-api` of Axon Ivy. The persistence framework is based on the `Jakarta Persistence API <https://jakarta.ee/specifications/persistence>`__ (also known as the Java Persistence API or JPA) and the `Jakarta Data API <https://jakarta.ee/specifications/data/>`__. It offers support for storing and retrieving business objects to and from a database."
-msgstr "この章では、Axon Ivy の :ref:`persistence-configuration-editor` および :ref:`persistence-api` を紹介します。永続性フレームワークは `Jakarta Persistence API <https://jakarta.ee/specifications/persistence>`__（Java Persistence API または JPA としても知られる）および `Jakarta Data API <https://jakarta.ee/specifications/data/>`__ をベースにしており、ビジネスオブジェクトのデータベースへの格納とデータベースからの読み込みをサポートします。"
+msgstr "この章では、Axon Ivy の :ref:`persistence-configuration-editor` および :ref:`persistence-api` を紹介します。永続性フレームワークは `Jakarta Persistence API <https://jakarta.ee/specifications/persistence>`__ （Java Persistence API または JPA としても知られる）および `Jakarta Data API <https://jakarta.ee/specifications/data/>`__ をベースにしており、ビジネスオブジェクトのデータベースへの格納とデータベースからの読み込みをサポートします。"
 
 #: ../../source/getting-productive/data-modeling/persistence/index.rst:13
 msgid "To use automated persistence in your business or User Dialog processes, you need to define :ref:`persistence-entity-classes` first. An entity class is similar to a data class (i.e., a business object) but holds additional information that is used to map the class to a database table and its attributes to database table columns."
@@ -11272,7 +11272,7 @@ msgstr "エンジンのブランディング"
 
 #: ../../source/getting-productive/user-interface/branding/branding-engine.rst:6
 msgid "To make the engine branding work with your :ref:`html-dialogs`, be sure they are supporting the :ref:`branding-user-interface` or are based on the latest :ref:`default templates <html-dialog-layouts>`."
-msgstr "エンジンのブランディングを :ref:`html-dialogs` で機能させるには、HTML ダイアログ :ref:`branding-user-interface` をサポートしているか、最新 :ref:`デフォルトのテンプレート<html-dialog-layouts>` ベースに作成されている必要があります。"
+msgstr "エンジンのブランディングを :ref:`html-dialogs` で機能させるには、HTML ダイアログが :ref:`branding-user-interface` をサポートしているか、最新の :ref:`デフォルトのテンプレート <html-dialog-layouts>` をベースに作成されている必要があります。"
 
 #: ../../source/getting-productive/user-interface/branding/branding-engine.rst:12
 msgid "Engine Cockpit Branding View"
@@ -11280,11 +11280,11 @@ msgstr "エンジンコックピットのブランディングビュー"
 
 #: ../../source/getting-productive/user-interface/branding/branding-engine.rst:14
 msgid "If you want to have an overview of your current branding resources or you want to change them at runtime, please have a look at the :ref:`Engine Cockpit Branding <engine-cockpit-branding>` view."
-msgstr "現在のブランディングのリソースの概要を確認したり、実行時に変更したい場合は :ref:`エンジンコックピットのブランディング<engine-cockpit-branding>` ューをチェックしてください。"
+msgstr "現在のブランディングのリソースの概要を確認したり、実行時に変更したい場合は :ref:`エンジンコックピットのブランディング <engine-cockpit-branding>` ビューをチェックしてください。"
 
 #: ../../source/getting-productive/user-interface/branding/branding-engine.rst:23
 msgid "Like the :ref:`app-yaml`, you can change Branding resources at runtime in the :file:`configuration/applications/<APPNAME>/branding` directory. This is also the directory that is used by the :ref:`Engine Cockpit <engine-cockpit-branding>`."
-msgstr ":ref:`app-yaml` と同様、実行時に:file:`configuration/applications/<APPNAME>/branding` ディレクトリでブランディングのリソースを変更できます。このディレクトリは :ref:`エンジンコックピット<engine-cockpit-branding>` も使用されます。"
+msgstr ":ref:`app-yaml` と同様、実行時に :file:`configuration/applications/<APPNAME>/branding` ディレクトリでブランディングのリソースを変更できます。このディレクトリは :ref:`Engine Cockpit <engine-cockpit-branding>` でも使用されます。"
 
 #: ../../source/getting-productive/user-interface/branding/branding-engine.rst:44
 msgid "As detailed in the general application :ref:`deployment`, you may deploy Branding resources within an :ref:`app.zip <deployment-prepare>` in :file:`config/branding`."
@@ -11296,7 +11296,7 @@ msgstr "デフォルトのブランディング"
 
 #: ../../source/getting-productive/user-interface/branding/branding-engine.rst:67
 msgid "If your app has no Branding resources :ref:`deployed <branding-app-deploy>` or :ref:`configured <branding-configuration>`, the default Axon Ivy Branding resources are used to generate your interfaces."
-msgstr "アプリケーションにブランディングのリソースが :ref:`展開<branding-app-deploy>`  :ref:`設定<branding-configuration>` れていない場合は、デフォルトの Axon Ivy のブランディングのリソースを使用して、インターフェースが生成されます。"
+msgstr "アプリケーションにブランディングのリソースが :ref:`展開 <branding-app-deploy>` または :ref:`設定 <branding-configuration>` されていない場合は、デフォルトの Axon Ivy のブランディングのリソースを使用して、インターフェースが生成されます。"
 
 #: ../../source/getting-productive/user-interface/branding/branding-engine.rst:71
 msgid "If you use multiple applications in a security context, they all share the same branding. So it is enough to provide one with branding resources."
@@ -11487,7 +11487,7 @@ msgstr "プロセス開始シグネチャ"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:45
 msgid "**Application Home Page** as the entry page to the application."
-msgstr "アプリケーションの開始ページである**アプリケーションのホームページ**"
+msgstr "アプリケーションの開始ページである **アプリケーションのホームページ**"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:45
 msgid "DefaultApplicationHomePage()"
@@ -11495,7 +11495,7 @@ msgstr "DefaultApplicationHomePage()"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:47
 msgid "**Task List** with all tasks the current user can work on."
-msgstr "現在のユーザーが作業できるすべてのタスクを含む**タスクリスト**"
+msgstr "現在のユーザーが作業できるすべてのタスクを含む **タスクリスト**"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:47
 msgid "DefaultTaskListPage()"
@@ -11503,7 +11503,7 @@ msgstr "DefaultTaskListPage()"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:49
 msgid "**Task Detail Page** with detailed information about a task."
-msgstr "タスクに関する詳細が表示される**タスクの詳細ページ**"
+msgstr "タスクに関する詳細が表示される **タスクの詳細ページ**"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:49
 msgid "DefaultTaskDetailPage(String id)"
@@ -11511,7 +11511,7 @@ msgstr "DefaultTaskDetailPage(文字列 ID)"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:51
 msgid "**Case Detail Page** with detailed information about a case."
-msgstr "ケースに関する詳細が表示される**ケースの詳細ページ**"
+msgstr "ケースに関する詳細が表示される **ケースの詳細ページ**"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:51
 msgid "DefaultCaseDetailPage(String id)"
@@ -11519,7 +11519,7 @@ msgstr "DefaultCaseDetailPage(文字列 ID)"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:53
 msgid "**Process Start List** with all processes which the current user can start."
-msgstr "現在のユーザーが開始できるすべてのプロセスを含む**プロセス開始リスト**"
+msgstr "現在のユーザーが開始できるすべてのプロセスを含む **プロセス開始リスト**"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:53
 msgid "DefaultProcessStartListPage()"
@@ -11527,7 +11527,7 @@ msgstr "DefaultProcessStartListPage()"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:55
 msgid "**End Page** which will be displayed to the user after a task or process is completed."
-msgstr "タスクまたはプロセスの完了後にユーザーに表示される**終了ページ**"
+msgstr "タスクまたはプロセスの完了後にユーザーに表示される **終了ページ**"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:55
 msgid "DefaultEndPage(Number endedTaskId)"
@@ -11535,7 +11535,7 @@ msgstr "DefaultEndPage(数値の終了したタスク ID)"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:57
 msgid "**Login Page** which comes up whenever authentication is needed."
-msgstr "認証が必要な場合に必ず表示される**ログインページ**"
+msgstr "認証が必要な場合に必ず表示される **ログインページ**"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:57
 msgid "DefaultLoginPage(String originalUrl)"
@@ -11543,7 +11543,7 @@ msgstr "DefaultLoginPage(文字列のオリジナルの URL)"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:59
 msgid "**User Notification Settings Page** allows to change notification settings of the current user."
-msgstr "現在のユーザーの通知設定を変更できる**ユーザー通知設定ページ**"
+msgstr "現在のユーザーの通知設定を変更できる **ユーザー通知設定ページ**"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:59
 msgid "DefaultUserNotificationSettingsPage()"
@@ -11551,7 +11551,7 @@ msgstr "DefaultUserNotificationSettingsPage()"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:61
 msgid "**Error Page** which visualizes error on the front end"
-msgstr "エラーを最前面に表示する**エラーページ**"
+msgstr "エラーを最前面に表示する **エラーページ**"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:61
 msgid "no signature: globally defined in :ref:`web-xml`"
@@ -11559,7 +11559,7 @@ msgstr "シグネチャなし： :ref:`web-xml` でグローバルに定義"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:63
 msgid "**Frame Page** as the entry page to embed a given URL in a frame."
-msgstr "特定の URL をフレームに埋め込むための開始ページである**フレームページ**"
+msgstr "特定の URL をフレームに埋め込むための開始ページである **フレームページ**"
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:63
 msgid "DefaultFramePage(String relativeUrl, Number runningTaskId)"
@@ -11647,7 +11647,7 @@ msgstr "コンバーター"
 
 #: ../../source/getting-productive/user-interface/user-dialogs/html-dialog-converters.rst:4
 msgid "Converters are used to convert number or date/time values for string representation and vice versa. If you want to display a ``Number`` or ``Date``/``DateTime`` process data attribute well-formatted in an input widget then use the basic converters provided by the JSF core framework: **convertNumber** and **convertDateTime**."
-msgstr "コンバーターを使用して、数値や日時の値を文字列に変換したり、文字列を数値や日時の値に変換します。整ったフォーマットで ``Number`` または ``Date``/``DateTime`` プロセスデータ属性を入力ウィジェットに表示したい場合は、JSF のコアフレームワークで提供される基本コンバーターである **convertNumber** と ** convertDateTime** を使用します。"
+msgstr "コンバーターは、数値や日時の値を文字列に変換したり、文字列を数値や日時の値に変換したりするために使用します。整ったフォーマットで ``Number`` または ``Date``/``DateTime`` プロセスデータ属性を入力ウィジェットに表示したい場合は、JSF のコアフレームワークで提供される基本コンバーターである **convertNumber** と **convertDateTime** を使用します。"
 
 #: ../../source/getting-productive/user-interface/user-dialogs/html-dialog-converters.rst:10
 msgid "See this code fragment from an input form:"
@@ -11828,7 +11828,7 @@ msgstr "ビューが複数ある HTML ダイアログ"
 
 #: ../../source/getting-productive/user-interface/user-dialogs/html-dialog-multiple-views.rst:6
 msgid "To implement a user interaction that consists of several pages (for example a wizard), one HTML Dialog can have multiple views (.xhtml files). This allows you to enclose a complex user interaction in one HTML Dialog and abstract it from the business process."
-msgstr "複数のページで構成されるユーザーインタラクション（ウィザードなど）を実装する場合、1 つの HTML ダイアログに複数のビュー（.xhtml ファイル）を設定できます。これにより、複雑なユーザーインタラクションを 1 つの HTML ダイアログに入れ、ビジネスプロセスから取り出すことができます。"
+msgstr "複数のページで構成されるユーザーインタラクション（ウィザードなど）を実装する場合、1 つの HTML ダイアログに複数のビュー（.xhtml ファイル）を設定できます。これにより、複雑なユーザーインタラクションを 1 つの HTML ダイアログ内にまとめ、ビジネスプロセスから切り離して抽象化できます。"
 
 #: ../../source/getting-productive/user-interface/user-dialogs/html-dialog-multiple-views.rst:11
 msgid "You find an example of a multi-view HTML Dialog in the :ref:`HTMLDialogDemos project <demo-projects>`."
@@ -11872,7 +11872,7 @@ msgstr "プレビューではダイアログロジックが実行される点に
 
 #: ../../source/getting-productive/user-interface/user-dialogs/html-dialog-preview.rst:31
 msgid "If you have a :ref:`form-editor` or a :ref:`xhtml-editor` open and focused, a new button appears in the Toolbar :code:`Open Dialog Preview`. Or use the :code:`Play` button in the :ref:`Form Editor Toolbar <form-editor-tool-bar>`."
-msgstr ":ref:`form-editor` または :ref:`xhtml-editor` を開いてフォーカスしている場合、:code:`Open Dialog Preview` ツールバーに新しいボタンが表示されます。または、:ref:`Form Editor Toolbar <form-editor-tool-bar>` にある :code:`Play` ボタンを使用することもできます。"
+msgstr ":ref:`form-editor` または :ref:`xhtml-editor` を開いてフォーカスしている場合、ツールバーに新しいボタン :code:`Open Dialog Preview` が表示されます。または、:ref:`フォームエディターのツールバー <form-editor-tool-bar>` にある :code:`Play` ボタンを使用することもできます。"
 
 #: ../../source/getting-productive/user-interface/user-dialogs/html-dialog-preview.rst:40
 msgid "Auto-Refresh"
@@ -11949,7 +11949,7 @@ msgstr "PrimeFlex"
 
 #: ../../source/getting-productive/user-interface/user-dialogs/html-dialog-themes.rst:84
 msgid "PrimeFaces has an additional library `PrimeFlex <https://www.primefaces.org/showcase/primeflex/setup.xhtml>`__, which allows to use `FlexBox <https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox>`__ with PrimeFaces widgets (e.g., by using :code:`<p:panelGrid layout=\"flex\">`). Additionally, we recommend to reference :file:`primeflex-3.min.css` in your template."
-msgstr "PrimeFaces には、`PrimeFlex <https://www.primefaces.org/showcase/primeflex/setup.xhtml>`__ という名前の追加ライブラリがあり、（例えば、 :code:`<p:panelGrid layout=\"flex\">` を使用して）`FlexBox <https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox>`__ を PrimeFaces のウィジェットと一緒に使用できます。さらに、テンプレートで :file:`primeflex-3.min.css` を参照することを推奨します。"
+msgstr "PrimeFaces には、`PrimeFlex <https://www.primefaces.org/showcase/primeflex/setup.xhtml>`__ という名前の追加ライブラリがあり、（例えば、 :code:`<p:panelGrid layout=\"flex\">` を使用して） `FlexBox <https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox>`__ を PrimeFaces のウィジェットと一緒に使用できます。さらに、テンプレートで :file:`primeflex-3.min.css` を参照することを推奨します。"
 
 #: ../../source/getting-productive/user-interface/user-dialogs/html-dialog-themes.rst:92
 msgid "PrimeFlex is provided by the core in version 3 and is by default referenced in new layouts (templates). You can also add it to your template as follows:"
@@ -12216,7 +12216,7 @@ msgstr "ユーザーダイアログ"
 
 #: ../../source/getting-productive/user-interface/user-dialogs/index.rst:6
 msgid "A User Dialog is one of the two possibilities to interact with the user in a process. The other is a simple :ref:`user-interface-web-page`. User Dialogs are based on Java Server Faces (JSF) technology."
-msgstr "ユーザーダイアログは、プロセス内のユーザーとやり取りする 2 つの方法のうちの 1 つです。もう 1 つの方法は、単純 :ref:`user-interface-web-page` です。ユーザーダイアログは、Java Server Faces（JSF）テクノロジーをベースにしています。"
+msgstr "ユーザーダイアログは、プロセス内でユーザーとやり取りする 2 つの方法のうちの 1 つです。もう 1 つの方法は、単純な :ref:`user-interface-web-page` です。ユーザーダイアログは、Java Server Faces（JSF）テクノロジーをベースにしています。"
 
 #: ../../source/getting-productive/user-interface/user-dialogs/index.rst:10
 msgid "In Axon Ivy, we use :ref:`html-dialogs` - or HD for short - as the name for a User Dialog Component built with JSF."
@@ -15055,7 +15055,7 @@ msgstr "言語ツール"
 
 #: ../../source/reference/cms/cms-editor.rst:42
 msgid "|language-manager-icon| Language Manager: Add or remove languages for your project."
-msgstr "|language-manager-icon| Language Manager：プロジェクトの言語を追加または削除します。"
+msgstr "|language-manager-icon| 言語マネージャー：プロジェクトの言語を追加または削除します。"
 
 #: ../../source/reference/cms/cms-editor.rst:45
 msgid "language-manager-icon"
@@ -15064,20 +15064,20 @@ msgstr "language-manager-icon"
 #: ../../source/reference/cms/cms-editor.rst:48
 #: ../../source/reference/cms/cms-editor.rst:51
 msgid "Language Manager"
-msgstr "Language Manager"
+msgstr "言語マネージャー"
 
 #: ../../source/reference/cms/cms-editor.rst:55
 msgid "|language-icon| Translation Wizard: Quickly fill values of the selected Content Objects with machine translations."
-msgstr "|language-icon| Translation Wizard：選択したコンテンツオブジェクトの値に機械翻訳を簡単に入力します。"
+msgstr "|language-icon| 翻訳ウィザード：選択したコンテンツオブジェクトの値に機械翻訳を簡単に入力します。"
 
 #: ../../source/reference/cms/cms-editor.rst:58
 #: ../../source/reference/cms/cms-editor.rst:61
 msgid "Translation Wizard"
-msgstr "Translation Wizard"
+msgstr "翻訳ウィザード"
 
 #: ../../source/reference/cms/cms-editor.rst:65
 msgid "To use the Translation Wizard, the :ref:`translation-service` must be configured on the Axon Ivy Engine."
-msgstr "Translation Wizardを使用するには、Axon Ivy Engineで :ref:`translation-service` を設定する必要があります。"
+msgstr "翻訳ウィザードを使用するには、Axon Ivy Engine で :ref:`translation-service` を設定する必要があります。"
 
 #: ../../source/reference/cms/display.rst:4
 msgid "Display Content"
@@ -15093,7 +15093,7 @@ msgstr "コンテンツ"
 
 #: ../../source/reference/cms/display.rst:15
 msgid "You can load the content with :code:`ivy.cm.co` and use it for example as a label in your user dialog or as text in your mail. The language-specific value is loaded according to the :ref:`content resolution principle <cms-content-resolution>`."
-msgstr ":code:`ivy.cm.co` でコンテンツを読み込み、例えばユーザーダイアログのラベルやメールのテキストとして使用できます。言語固有の値は :ref:`コンテンツ解決の原則<cms-content-resolution>` に従って読み込まれます。"
+msgstr ":code:`ivy.cm.co` でコンテンツを読み込み、例えばユーザーダイアログのラベルやメールのテキストとして使用できます。言語固有の値は :ref:`コンテンツ解決の原則 <cms-content-resolution>` に従って読み込まれます。"
 
 #: ../../source/reference/cms/display.rst:20
 msgid "**Example** :code:`ivy.cm.co(\"/labels/birthday\")`"
@@ -15262,7 +15262,7 @@ msgstr "**ファイル** は、CMS フォルダーに直接保存されている
 
 #: ../../source/reference/cms/structure.rst:12
 msgid "A content object can be uniquely addressed via a path (e.g. :code:`/test/label`), which in turn represents the hierarchical structure. Content objects (except folders) have **content object values**, where each value is bound to a locale."
-msgstr "コンテンツオブジェクトはパス（例： :code:`/test/label` ）で一意にアドレス指定でき、パスが階層構造を表します。コンテンツオブジェクト（フォルダーを除く）は**コンテンツオブジェクト値** を持ち、各値はロケールにバインドされています。"
+msgstr "コンテンツオブジェクトはパス（例： :code:`/test/label` ）で一意にアドレス指定でき、パスが階層構造を表します。コンテンツオブジェクト（フォルダーを除く）は **コンテンツオブジェクト値** を持ち、各値はロケールにバインドされています。"
 
 #: ../../source/reference/cms/structure.rst:17
 msgid "A locale defines the language and optionally the region. This allows you to define values for different languages and even for different regions. You can define a value for English :code:`en` or be more specific for US-English with :code:`en_US` or British-English with :code:`en_GB`."
@@ -15712,11 +15712,11 @@ msgstr "永続性ユニットのプロパティを指定します。プロパテ
 
 #: ../../source/reference/configuration/rest-clients.rst:7
 msgid "The REST clients configuration contains the definition of all REST services, to be consumed by an Axon Ivy process."
-msgstr "REST クライアントの設定には、Axon Ivy プロセスによって消費されるすべての REST サービスの定義が含まれます。"
+msgstr "REST クライアント設定には、Axon Ivy プロセスで利用するすべての REST サービスの定義が含まれています。"
 
 #: ../../source/reference/configuration/rest-clients.rst:12
 msgid "Before you create a new REST client, take a look at the :ref:`Axon Ivy Market <market>`. There, you may find a suitable connector already."
-msgstr "新しい REST クライアントを作成する前に、 :ref:`Axon Ivy Market<market>` をチェックしてみてください。適切なコネクタが見つかるかもしれません。"
+msgstr "新しい REST クライアントを作成する前に、:ref:`Axon Ivy Market <market>` を確認してください。適切なコネクターがすでに見つかるかもしれません。"
 
 #: ../../source/reference/configuration/rest-clients.rst:17
 msgid "REST Client"
@@ -15728,7 +15728,7 @@ msgstr "REST クライアントは、名前または UUID（Universally Unique I
 
 #: ../../source/reference/configuration/rest-clients.rst:25
 msgid "Find additional information on using REST clients in the chapter :ref:`integration-rest`."
-msgstr "REST クライアントの使用に関する追加情報については、「 :ref:`integration-rest` 」の章を参照してください。"
+msgstr "REST クライアントの使用方法については、:ref:`integration-rest` を参照してください。"
 
 #: ../../source/reference/configuration/rest-clients.rst:31
 #: ../../source/reference/configuration/rest-clients.rst:35
@@ -15742,7 +15742,7 @@ msgstr "REST クライアントエディターを使用して、REST クライ�
 
 #: ../../source/reference/configuration/rest-clients.rst:42
 msgid "The left side of the REST editor contains all the clients. A click on one of the clients will show the properties of the selected client on the right side of the editor."
-msgstr "ロールエディターの左側は、すべてのロールを階層的に表示するツリーで構成されています。ロールの 1 つをクリックすると、選択されたロールのプロパティがエディターの右側に表示されます。ロールをドラッグして階層内の新しい位置にドロップして、ロールの階層を操作できます。"
+msgstr "REST エディターの左側にはすべてのクライアントが表示されます。クライアントをクリックすると、選択したクライアントのプロパティがエディターの右側に表示されます。"
 
 #: ../../source/reference/configuration/rest-clients.rst:45
 msgid "Press |add-client-icon| to add a new REST client."
@@ -15751,7 +15751,7 @@ msgstr "|add-client-icon| をクリックして、新しい REST クライアン
 #: ../../source/reference/configuration/rest-clients.rst:49
 #: ../../source/reference/configuration/webservice-clients.rst:19
 msgid "Add Client"
-msgstr "クライアント"
+msgstr "クライアントを追加"
 
 #: ../../source/reference/configuration/rest-clients.rst:46
 msgid "Press |delete-client-icon| to delete the selected REST client."
@@ -15760,7 +15760,7 @@ msgstr "|delete-client-icon| をクリックして、選択した REST クライ
 #: ../../source/reference/configuration/rest-clients.rst:54
 #: ../../source/reference/configuration/webservice-clients.rst:24
 msgid "Delete Client"
-msgstr "REST クライアント"
+msgstr "クライアントを削除"
 
 #: ../../source/reference/configuration/rest-clients.rst:61
 msgid "REST Client Details Editor"
@@ -15810,7 +15810,7 @@ msgstr ":guilabel:`HTTP Digest` HTTP Digest 認証のサポートを追加しま
 
 #: ../../source/reference/configuration/rest-clients.rst:103
 msgid ":guilabel:`NTLM` Adds support for NTLM (Windows) authentication. Optionally, you can configure the ``NTLM.domain`` and the ``NTLM.workstation`` in the properties section. This feature is deprecated and will be removed in a future version. Microsoft recommends using more modern and secure authentication methods such as Basic or Digest Authentication combined with TLS."
-msgstr ":guilabel:`NTLM` NTLM（Windows）認証のサポートを追加します。任意で、プロパティセクションで ``NTLM.domain`` と ``NTLM.workstation`` を設定できます。"
+msgstr ":guilabel:`NTLM` NTLM（Windows）認証をサポートします。必要に応じて、プロパティセクションで ``NTLM.domain`` と ``NTLM.workstation`` を設定できます。この機能は非推奨であり、将来のバージョンで削除される予定です。Microsoft は、TLS と組み合わせた Basic 認証や Digest 認証など、より新しく安全な認証方法の使用を推奨しています。"
 
 #: ../../source/reference/configuration/rest-clients.rst:109
 msgid ":guilabel:`Username` The name of the user used to authenticate the client with the service."
@@ -15831,7 +15831,7 @@ msgstr "設定されている「features」クラスを表示します。ここ�
 
 #: ../../source/reference/configuration/rest-clients.rst:125
 msgid "E.g. add the :code:`JsonFeature` that maps Java objects to JSON for requests and JSON to Java objects for responses."
-msgstr ":guilabel:`JSON` リクエストでは Java オブジェクトを JSON に、レスポンスでは JSON を Java オブジェクトにマッピングする機能を追加します。"
+msgstr "例えば、リクエストでは Java オブジェクトを JSON に、レスポンスでは JSON を Java オブジェクトにマッピングする :code:`JsonFeature` を追加します。"
 
 #: ../../source/reference/configuration/rest-clients.rst:132
 #: ../../source/reference/configuration/webservice-clients.rst:97
@@ -15845,7 +15845,7 @@ msgstr "プロパティを使用して、REST クライアントまたはその�
 #: ../../source/reference/configuration/rest-clients.rst:139
 #: ../../source/reference/configuration/webservice-clients.rst:105
 msgid "Change a property to a password to hide its value in the configuration and store it encrypted. This is especially useful for properties that contain sensitive information like credentials."
-msgstr "プロパティをパスワードに変更して、その値が設定で非表示にし、暗号化を保存します。 これは、特に資格情報などの機密情報を含むプロパティに便利です."
+msgstr "プロパティをパスワードとして設定すると、その値は設定画面で非表示になり、暗号化して保存されます。資格情報などの機密情報を含むプロパティに特に便利です。"
 
 #: ../../source/reference/configuration/rest-clients.rst:143
 msgid "**Client Properties**"
@@ -15857,7 +15857,7 @@ msgstr "REST クライアントの主要なプロパティは、`org.glassfish.j
 
 #: ../../source/reference/configuration/rest-clients.rst:148
 msgid "To configure SSL client authentication for a REST client call, specify the property :code:`SSL.keyAlias`. The value of this alias needs to correspond with a key alias available in the client keystore configured under :ref:`engine-cockpit-ssl`."
-msgstr "REST クライアント呼び出しの SSL クライアント認証を設定するには、*SSL.keyAlias* プロパティを指定します。このエイリアスの値は :ref:`engine-cockpit-ssl` で設定されたクライアントキーストアで利用可能なキーエイリアスに対応する必要があります。"
+msgstr "REST クライアント呼び出しの SSL クライアント認証を設定するには、プロパティ :code:`SSL.keyAlias` を指定します。このエイリアスの値は、:ref:`engine-cockpit-ssl` で設定したクライアントキーストア内のキーエイリアスと一致している必要があります。"
 
 #: ../../source/reference/configuration/rest-clients.rst:153
 msgid "**JSON Properties**"
@@ -15865,7 +15865,7 @@ msgstr "**JSON のプロパティ**"
 
 #: ../../source/reference/configuration/rest-clients.rst:155
 msgid "The :code:`JsonFeature` knows many properties that customize the serialization from JSON to Java objects and vice versa."
-msgstr "JSON 機能は、JSON から Java オブジェクト、Java オブジェクトから JSON へのシリアライズをカスタマイズする多くのプロパティを識別できます。"
+msgstr ":code:`JsonFeature` には、JSON と Java オブジェクト間のシリアライズをカスタマイズするためのさまざまなプロパティがあります。"
 
 #: ../../source/reference/configuration/rest-clients.rst:158
 msgid "It is possible to read a very complex JSON object with many fields back to a Java object that contains only a subset of these fields. To allow this incomplete but efficient mapping, the property ``Deserialization.FAIL_ON_UNKNOWN_PROPERTIES`` must be set to ``false``."
@@ -15890,7 +15890,7 @@ msgstr "**パスのプロパティ**"
 #: ../../source/reference/configuration/rest-clients.rst:174
 #, python-brace-format
 msgid "Properties can be defined as :code:`Path Properties`. Those are used in resource paths on calling activities. If your target resources contain templates like ``{api.version}`` which re-occur on every instance of a call activity, you should set it as a global path property in the REST Client, rather than re-declaring it on every instance of the calling element."
-msgstr "プレフィックスに ``PATH.`` が付いたプロパティは、アクティビティを呼び出す際のリソースパスで使用されます。ターゲットリソースに ``{api.version}`` のようなテンプレートが含まれており、呼び出しアクティビティのインスタンスごとに再表示される場合は、呼び出し元の要素のインスタンスごとに宣言し直すのではなく、REST クライアントでグローバルパスのプロパティとして設定する必要があります。"
+msgstr "プロパティは :code:`Path Properties` として定義できます。これらは呼び出しアクティビティのリソースパスで使用されます。対象リソースに ``{api.version}`` のようなテンプレートが含まれ、それが呼び出しアクティビティの各インスタンスで繰り返し使われる場合は、呼び出し要素の各インスタンスで再定義するのではなく、REST クライアントのグローバルなパスプロパティとして設定してください。"
 
 #: ../../source/reference/configuration/rest-clients.rst:184
 #, python-brace-format
@@ -15912,7 +15912,7 @@ msgstr "値"
 
 #: ../../source/reference/configuration/rest-clients.rst:192
 msgid "api.version"
-msgstr "PATH.api.version"
+msgstr "api.version"
 
 #: ../../source/reference/configuration/rest-clients.rst:192
 msgid "2"
@@ -15941,7 +15941,7 @@ msgstr "複数の実行環境のプロパティ値を調整しなければなら
 #: ../../source/reference/configuration/rest-clients.rst:222
 #, python-brace-format
 msgid "If you anticipate this need, then you can simplify these configuration adjustments for operations by using :ref:`dynamic-config` expressions in both properties and other configuration values. E.g., the property ``appId=${ivy.var.cloudAppId}`` is evaluated at runtime and has the value of the variable called ``cloudAppId``. Thus, your database name is now configurable using variable ``cloudAppId``. Operations need to set this variable correctly; they do not need to dive into the configuration of this external database."
-msgstr "このようなニーズが予想される場合は、プロパティとその他の設定値の両方 :ref:`dynamic-config` 式を使用することで、これらのオペレーションの設定調整を簡素化できます。例えば、``appId=${ivy.var.cloudAppId}``  というプロパティは実行時に評価され、 ``cloudAppId`` という名前の変数の値を持ちます。そのため、データベース名は ``cloudAppId`` 変数を使用して設定可能です。オペレーションはこの変数を正しく設定する必要がありますが、この外部データベースの設定を行う必要はありません。"
+msgstr "このようなニーズが想定される場合は、プロパティやその他の設定値に :ref:`dynamic-config` 式を使用すると、運用時の設定変更を簡素化できます。例えば、プロパティ ``appId=${ivy.var.cloudAppId}`` は実行時に評価され、``cloudAppId`` という変数の値になります。そのため、データベース名を ``cloudAppId`` 変数で設定できます。運用担当者はこの変数を正しく設定する必要がありますが、外部データベースの設定を直接変更する必要はありません。"
 
 #: ../../source/reference/configuration/rest-clients.rst:234
 msgid "OpenAPI Client Generator"
@@ -15949,7 +15949,7 @@ msgstr "OpenAPI クライアントジェネレーター"
 
 #: ../../source/reference/configuration/rest-clients.rst:236
 msgid "The OpenAPI client generator wizard provides validation and inscription editor simplification features for specific calls with a :ref:`process-element-rest-client-activity`. Press |generate-icon| to open the OpenAPI client generator wizard."
-msgstr "OpenAPI クライアントジェネレーターウィザードは :ref:`process-element-rest-client-activity` を含む特定の呼び出しの検証エディターとインスクリプションエディターの簡易機能を提供します。 *REST クラスの作成* ボタンをクリックすると、ウィザードが開始されます。"
+msgstr "OpenAPI クライアントジェネレーターウィザードは、:ref:`process-element-rest-client-activity` を使用する特定の呼び出しに対して、入力内容の検証機能とインスクリプションエディターを簡素化する機能を提供します。|generate-icon| を押すと、ウィザードが開きます。"
 
 #: ../../source/reference/configuration/rest-clients.rst:245
 msgid "**OpenAPI Clients**"
@@ -15957,11 +15957,11 @@ msgstr "**OpenAPI クライアント**"
 
 #: ../../source/reference/configuration/rest-clients.rst:247
 msgid "expose valid resource+method combos and their documentation"
-msgstr "有効なリソースとメソッドの組み合わせとそのドキュメントを公開します。"
+msgstr "有効なリソースとメソッドの組み合わせ、およびそのドキュメントを表示します。"
 
 #: ../../source/reference/configuration/rest-clients.rst:248
 msgid "display and validate typed query- and path parameters"
-msgstr "入力されたクエリパラメーターとパスパラメーターを表示、検証します。"
+msgstr "型が指定されたクエリパラメーターとパスパラメーターを表示し、検証します。"
 
 #: ../../source/reference/configuration/rest-clients.rst:249
 msgid "are aware of the payloads sent to and fro and generate Java objects for them"
@@ -15982,7 +15982,7 @@ msgstr "レガシーな Swagger 2.0 の openapi.json フォーマットもクラ
 #: ../../source/reference/configuration/rest-clients.rst:257
 #: ../../source/reference/configuration/rest-clients.rst:261
 msgid "OpenAPI Client Generator Wizard"
-msgstr "OpenAPI クライアントジェネレーター"
+msgstr "OpenAPI クライアントジェネレーターウィザード"
 
 #: ../../source/reference/configuration/rest-clients.rst:265
 msgid "**Migrate to OpenAPI**"
@@ -15994,11 +15994,11 @@ msgstr "REST サービスの機能を記述するための一般的なフォー�
 
 #: ../../source/reference/configuration/rest-clients.rst:269
 msgid "If you need to integrate an `OData service <https://www.odata.org/>`__, you can convert your OData service description with our `OData converter <http://odata-converter.axonivy.com>`__. The service description is usually available under the given service URL ending with :code:`$metadata` e.g. :code:`https://myService/cars/$metadata`"
-msgstr "`OData service <https://www.odata.org/>`__を統合する必要がある場合は、`OData converter <http://odata-converter.axonivy.com>`__を使用してODataサービス記述を変換できます。通常、サービス記述は、:code:`$metadata`で終わる指定されたサービスURL（例： :code:`https://myService/cars/$metadata`）で参照できます。"
+msgstr "`OData サービス <https://www.odata.org/>`__ を統合する必要がある場合は、当社の `OData コンバーター <http://odata-converter.axonivy.com>`__ を使用して OData サービス記述を変換できます。通常、サービス記述は、指定されたサービス URL の末尾が :code:`$metadata` の URL で参照できます（例：:code:`https://myService/cars/$metadata`）。"
 
 #: ../../source/reference/configuration/rest-clients.rst:275
 msgid "If you have other types of service descriptions, you may have a look at `lucybot <https://lucybot-inc.github.io/api-spec-converter/>`__. It is able to convert many other specification types to OpenAPI."
-msgstr "他のタイプのサービス記述がある場合は、 `lucybot <https://lucybot-inc.github.io/api-spec-converter/>`__ をチェックしてみてください。他の多くの仕様のタイプをOpenAPIに変換できます。"
+msgstr "その他の種類のサービス記述を扱う場合は、`lucybot <https://lucybot-inc.github.io/api-spec-converter/>`__ を参照してください。多くの仕様形式を OpenAPI に変換できます。"
 
 #: ../../source/reference/configuration/roles-users.rst:2
 msgid "Roles and Users"
@@ -16062,7 +16062,7 @@ msgstr "ロールエディターでは、ロールを作成、編集、削除し
 
 #: ../../source/reference/configuration/roles-users.rst:87
 msgid "The left side of the Role editor contains all the roles. A click on one of the roles will show the properties of the selected role on the right side of the editor."
-msgstr "ロールエディターの左側は、すべてのロールを階層的に表示するツリーで構成されています。ロールの 1 つをクリックすると、選択されたロールのプロパティがエディターの右側に表示されます。ロールをドラッグして階層内の新しい位置にドロップして、ロールの階層を操作できます。"
+msgstr "ロールエディターの左側には、すべてのロールが表示されます。ロールの 1 つをクリックすると、選択したロールのプロパティがエディターの右側に表示されます。"
 
 #: ../../source/reference/configuration/roles-users.rst:90
 msgid "Press |add-role-icon| to add a new Role."
@@ -16348,7 +16348,7 @@ msgstr ":guilabel:`追加` 新しい機能クラスをリストに追加しま�
 
 #: ../../source/reference/configuration/webservice-clients.rst:99
 msgid "Properties configure the web service client and its features. Some well known properties are documented here: `javax.xml.ws.BindingProvider <https://docs.oracle.com/javase/9/docs/api/javax/xml/ws/BindingProvider.html>`__"
-msgstr "Web サービスクライアントとその機能を設定します。主要なプロパティは、：javax.xml.ws.BindingProvider <https://docs.oracle.com/javase/9/docs/api/javax/xml/ws/BindingProvider.html>`__ に記載されています。"
+msgstr "プロパティで Web サービスクライアントとその機能を設定します。よく知られたプロパティの一部は、こちらに記載されています: `javax.xml.ws.BindingProvider <https://docs.oracle.com/javase/9/docs/api/javax/xml/ws/BindingProvider.html>`__"
 
 #: ../../source/reference/configuration/webservice-clients.rst:110
 msgid "In order to configure SSL client authentication for a web service, you need to specify the property *SSL.keyAlias*. The value of this alias needs to correspond with a key alias available in the client keystore configured in :ref:`engine-cockpit-ssl`."
@@ -16385,7 +16385,7 @@ msgstr "動的なエンドポイント URI"
 #: ../../source/reference/configuration/webservice-clients.rst:145
 #, python-brace-format
 msgid "You may need to adapt the endpoint URI to call according to your runtime environment. E.g., you may have different endpoints for staging and production. Therefore, we support :ref:`dynamic-config` expressions in URIs. An endpoint URI defined as  ``http://${ivy.var.erpHost}/soap/service`` will consume the host to call from the variable named ``erpHost``."
-msgstr "ランタイム環境に応じて、呼び出すエンドポイント URI を変更しなければならないことがあります。例えば、ステージング用と本番用でエンドポイントが異なる場合を想定し :ref:`dynamic-config` 式をサポートしています。http://${ivy.var.erpHost}/soap/service` ` として定義されたエンドポイント URI は、``erpHost`` という名前の変数から呼び出すホストを消費します。"
+msgstr "ランタイム環境に応じて、呼び出すエンドポイント URI を変更する必要がある場合があります。例えば、ステージング用と本番用でエンドポイントが異なる場合があります。そのため、URI では :ref:`dynamic-config` の式がサポートされています。``http://${ivy.var.erpHost}/soap/service`` として定義されたエンドポイント URI は、呼び出し先のホストを ``erpHost`` という名前の変数から取得します。"
 
 #: ../../source/reference/configuration/webservice-clients.rst:151
 msgid "The same mechanisms also work in properties alike, so you can also re-use a variable to inject the credentials used to authenticate the service call."
@@ -16401,7 +16401,7 @@ msgstr "OpenAPI クライアントジェネレーター"
 
 #: ../../source/reference/configuration/webservice-clients.rst:163
 msgid "Some service details and classes will be generated using a WSDL specification. First of all, you have to specify the :guilabel:`WSDL URL` (Please **use protocol prefixes** like: :code:`https://myserver.ch/hello.wsdl` or :code:`file:/c:/temp/myWis.wsdl`). Then define your :guilabel:`Namespace` and click the :guilabel:`Generate` button to start the generation process."
-msgstr ":guilabel:`WSDL URL` サービスの詳細とクラスは、ここで指定された WSDL を使用して生成されます。https://myserver.ch/hello.wsdl、file:/c:/temp/myWis.wsdl のような**プロトコルのプレフィックスを使用** してください。"
+msgstr ":guilabel:`WSDL URL` サービスの詳細とクラスは、ここで指定された WSDL を使用して生成されます。https://myserver.ch/hello.wsdl、file:/c:/temp/myWis.wsdl のような **プロトコルのプレフィックスを使用** してください。"
 
 #: ../../source/reference/configuration/webservice-clients.rst:168
 msgid "The generated files are compiled and packaged into a jar file. The generated jar file is located in the :file:`lib_ws/client` folder of the Axon Ivy project and automatically added to the project libraries."
@@ -16417,7 +16417,7 @@ msgstr "エンティティクラスを開くと、追加のプロパティをこ
 
 #: ../../source/reference/data/index.rst:21
 msgid "If you are familiar with the Data Class editor from previous versions, you can still use it by selecting *Open With > Data Class Editor (Classic)* in the context menu of the Data Class."
-msgstr "旧バージョンのデータクラスエディターを使用していた場合は、データクラスのコンテキストメニューで*［エディターで開く］、［Data Class Editor（クラシック）］を選択して、引き続き使用できます。"
+msgstr "旧バージョンのデータクラスエディターに慣れている場合は、データクラスのコンテキストメニューで *エディターで開く > データクラスエディター（クラシック）* を選択して、引き続き使用できます。"
 
 #: ../../source/reference/data/index.rst:28
 msgid "When you have no attribute selected, you can view and edit the properties of the Data Class."
@@ -16704,7 +16704,7 @@ msgstr "Remove orphans が無効の場合：たとえエンティティが再度
 
 #: ../../source/reference/data/index.rst:224
 msgid "Internally, the Jakarta Persistence API is used to implement Entity Classes and their relations. For further details, please refer to the official `Jakarta Persistence API documentation <https://jakarta.ee/learn/docs/jakartaee-tutorial/current/persist/persistence-intro/persistence-intro.html>`_."
-msgstr "内部的には、Java Persistence APIはエンティティクラスとその関係を実装するのに使用されます。詳細については、公式の`Jakarta Persistence API documentation <https://jakarta.ee/learn/docs/jakartaee-tutorial/current/persist/persistence-intro/persistence-intro.html>`_を参照してください。"
+msgstr "内部的には、エンティティクラスとその関係の実装に Jakarta Persistence API が使用されています。詳細については、公式の `Jakarta Persistence API ドキュメント <https://jakarta.ee/learn/docs/jakartaee-tutorial/current/persist/persistence-intro/persistence-intro.html>`_ を参照してください。"
 
 #: ../../source/reference/dialog/form-editor.rst:6
 msgid "The Form Editor allows you to build User Interfaces fast with minimal technical knowledge. It is based on different sections:"
@@ -17688,7 +17688,7 @@ msgstr "Ivy の型"
 #: ../../source/reference/process/ivyscript/java-integration.rst:47
 #: ../../source/reference/process/ivyscript/java-integration.rst:111
 msgid "JDBC (SQL) ``Timestamp``"
-msgstr "JDBC（SQL）``Timestamp``"
+msgstr "JDBC（SQL） ``Timestamp``"
 
 #: ../../source/reference/process/ivyscript/java-integration.rst:47
 #: ../../source/reference/process/ivyscript/java-integration.rst:53
@@ -17700,7 +17700,7 @@ msgstr "Ivy ``DateTime``"
 #: ../../source/reference/process/ivyscript/java-integration.rst:49
 #: ../../source/reference/process/ivyscript/java-integration.rst:113
 msgid "JDBC (SQL) ``Date``"
-msgstr "JDBC（SQL）``Date``"
+msgstr "JDBC（SQL） ``Date``"
 
 #: ../../source/reference/process/ivyscript/java-integration.rst:49
 #: ../../source/reference/process/ivyscript/java-integration.rst:113
@@ -17711,7 +17711,7 @@ msgstr "Ivy ``Date``"
 #: ../../source/reference/process/ivyscript/java-integration.rst:51
 #: ../../source/reference/process/ivyscript/java-integration.rst:115
 msgid "JDBC (SQL) ``Time``"
-msgstr "JDBC（SQL）``Time``"
+msgstr "JDBC（SQL） ``Time``"
 
 #: ../../source/reference/process/ivyscript/java-integration.rst:51
 #: ../../source/reference/process/ivyscript/java-integration.rst:115
@@ -17783,7 +17783,7 @@ msgstr "``aType[]``"
 
 #: ../../source/reference/process/ivyscript/java-integration.rst:125
 msgid "Ivy ``List<aType>>``"
-msgstr "Ivy``List<aType>>``"
+msgstr "Ivy ``List<aType>>``"
 
 #: ../../source/reference/process/ivyscript/language.rst:2
 msgid "IvyScript Language"
@@ -20394,7 +20394,7 @@ msgstr "Java コードだけでなく、プロセスロジックも呼び出す�
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:27
 msgid "Furthermore, :ref:`Callable SubProcess Start <process-element-tab-start>` elements contain an expressive input/output parameter descriptor. This infrastructure often makes the need for a hand-crafted configuration Editor obsolete. In addition, these starts can be enriched with an illustrative logo and will appear prominently as connectors in the palette if tagged as such."
-msgstr "さらに、:ref:`呼び出し可能なサブプロセスの開始 <process-element-tab-start>` 要素には、表現力豊かな入力／出力パラメーター記述子が含まれます。このインフラストラクチャにより、多くの場合、独自の設定エディターを作成する必要がなくなります。また、これらの開始要素には内容を表すロゴを追加でき、コネクターとしてタグ付けすると、パレットに目立つように表示されます。"
+msgstr "さらに :ref:`呼び出し可能なサブプロセスの開始 <process-element-tab-start>` 要素には、柔軟性の高い入力／出力パラメーター記述子が含まれます。多くの場合、手作業で設定を行うエディターはもはや不要です。さらに、これらの開始要素にイラストのロゴを入れることもできます。開始要素がタグ付けされると、パレットにコネクターとして表示されます。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:33
 msgid "Still, there might be edge cases where you prefer the programmable element infrastructure. For instance as you like the style, and already built up knowledge on it while implementing a :ref:`process-element-program-start` or a :ref:`process-element-wait-program-intermediate-event` bean."
@@ -20858,7 +20858,7 @@ msgstr "**JAX-RS の例** ："
 
 #: ../../source/reference/process/process-elements/rest-client-activity.rst:260
 msgid "REST Response objects must be closed to avoid blocked connection pools. You must do it by calling close() or readEntity() on a Response, that was created by calling any method on the ``Invocation.Builder`` class (e.g. ``client.request().put(...)``) that returns a ``Response`` object."
-msgstr "接続プールのブロックを防ぐため、REST 応答オブジェクトを閉じる必要があります。 ``応答`` オブジェクトを返す ``Invocation.Builder`` クラス（ ``client.request().put(...)`` など）で任意のメソッドを呼び出して作成された応答で、close() または readEntity() を呼び出してください。"
+msgstr "接続プールのブロックを防ぐため、REST の Response オブジェクトは閉じる必要があります。``Response`` オブジェクトを返す ``Invocation.Builder`` クラスのメソッド（``client.request().put(...)`` など）を呼び出して作成した Response は、close() または readEntity() を呼び出して閉じてください。"
 
 #: ../../source/reference/process/process-elements/rest-client-activity.rst:265
 #, python-brace-format
@@ -21058,7 +21058,7 @@ msgstr "これら 2 つのタイプの開始は個別に有効／無効にする
 
 #: ../../source/reference/process/process-elements/start.rst:49
 msgid "On this tab you can define a name and parameters (which results in a so called Signature) to start the process. See :ref:`process-element-tab-start` for a more detailed description."
-msgstr "このタブでは、プロセスを開始する名前とパラメーター（いわゆるシグネチャ）を定義できます。詳細については、 :ref:`process-element-tab-start` 」を参照してください。"
+msgstr "このタブでは、プロセスを開始するための名前とパラメーター（いわゆるシグネチャ）を定義できます。詳細については、「:ref:`process-element-tab-start`」を参照してください。"
 
 #: ../../source/reference/process/process-elements/start.rst:55
 msgid "To submit parameters with a HTTP-Request you can simply add them to the URL."
@@ -21609,7 +21609,7 @@ msgstr "このタブを使用して、この要素のプロセスで実装され
 
 #: ../../source/reference/process/process-elements/user-dialog-method-start.rst:31
 msgid "This tab is used to define the values that will be returned to the caller when the method process finishes. See :ref:`process-element-tab-result` for a more detailed description."
-msgstr "このタブを使用して、メソッドのプロセスの終了時に呼び出し元に返される値を定義します。詳細については、 :ref:`process-element-tab-result` 」を参照してください。"
+msgstr "このタブを使用して、メソッドのプロセスの終了時に呼び出し元に返される値を定義します。詳細については、「:ref:`process-element-tab-result`」を参照してください。"
 
 #: ../../source/reference/process/process-elements/user-dialog-method-start.rst:35
 msgid "Method"
