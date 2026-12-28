@@ -2709,7 +2709,7 @@ msgstr "YAML ファイルの設定項目をオペレーティングシステム�
 
 #: ../../source/engine-guide/configuration/advanced-configuration.rst:176
 msgid "So to overwrite the :code:`SystemDb:Url` of the :ref:`ivy-yaml` file, the environment variable :code:`IVY_SYSTEMDB_URL` must be set."
-msgstr "そのため、 :ref:`ivy-yaml` ファイルの :code:` SystemDb:Url` を上書きするには、環境変数 :code:`IVY_SYSTEMDB_URL` を設定する必要があります。"
+msgstr "そのため、:ref:`ivy-yaml` ファイルの :code:`SystemDb:Url` を上書きするには、環境変数 :code:`IVY_SYSTEMDB_URL` を設定する必要があります。"
 
 #: ../../source/engine-guide/configuration/docker-container.rst:2
 msgid "Docker Containers"
@@ -2717,7 +2717,7 @@ msgstr "Docker コンテナ"
 
 #: ../../source/engine-guide/configuration/docker-container.rst:4
 msgid "Container technology empowers you to pull up reproducible, documented and complete isolated infrastructures. Axon Ivy fully supports container environments such as `Docker <https://www.docker.com/>`_, `Kubernetes <https://kubernetes.io/>`_ or `OpenShift <https://openshift.io/>`_. You can easily customize the configuration of an Axon Ivy Engine by using system environment variables or by providing configuration files like the :ref:`ivy-yaml` file."
-msgstr "コンテナテクノロジーにより、再現性のある、ドキュメント化された、完全な分離されたインフラストラクチャを実現できます。Axon Ivy は、`Docker <https://www.docker.com/>`_ 、`Kubernetes <https://kubernetes.io/>`_ 、`OpenShift <https://openshift.io/>`_ などのコンテナ環境をフルサポートします。システムの環境変数を使用したり :ref:`ivy-yaml` ファイルなどの設定ファイルを提供して、Axon Ivy Engine の設定を簡単にカスタマイズできます。"
+msgstr "コンテナテクノロジーにより、再現性のある、ドキュメント化された、完全な分離されたインフラストラクチャを実現できます。Axon Ivy は、`Docker <https://www.docker.com/ja-jp>`_ 、`Kubernetes <https://kubernetes.io/ja>`_ 、`OpenShift <https://openshift.io/>`_ などのコンテナ環境をフルサポートします。システムの環境変数を使用したり :ref:`ivy-yaml` ファイルなどの設定ファイルを提供して、Axon Ivy Engine の設定を簡単にカスタマイズできます。"
 
 #: ../../source/engine-guide/configuration/docker-container.rst:12
 msgid "The following example will override the URL of the system database configuration using environment variables:"
@@ -2968,7 +2968,7 @@ msgstr "独自の設定の作成"
 
 #: ../../source/engine-guide/configuration/index.rst:18
 msgid "To craft your own configuration you would typically copy values from our **reference** files, located under :file:`[engineDir]/configuration/reference` or see the :ref:`configuration-file-reference` and adjust them according to your needs. Alternatively, you can also copy and modify whole **templates**, which are provided under :file:`[enginDir]/configuration/templates`."
-msgstr "一般的には、独自の設定を作成するには、:file:`[エンジンのディレクトリ]/configuration/reference` にある**リファレンス** ファイルから値をコピーするか :ref:`configuration-file-reference` をニーズに合わせて調整します。または、 :file:`[エンジンのディレクトリ]/configuration/templates` で提供される**テンプレート** 全体をコピーして修正することもできます。"
+msgstr "一般的には、独自の設定を作成するには、:file:`[エンジンのディレクトリ]/configuration/reference` にある **リファレンス** ファイルから値をコピーするか、:ref:`configuration-file-reference` を参照して、ニーズに合わせて調整します。または、:file:`[エンジンのディレクトリ]/configuration/templates` で提供される **テンプレート** 全体をコピーして修正することもできます。"
 
 #: ../../source/engine-guide/configuration/index.rst:24
 msgid "As an Editor for the files, we recommend VS-Code or the engine-cockpit :ref:`engine-cockpit-config-editor`. Note that, most settings can also be adjusted with a UI in our :ref:`engine-cockpit`."
@@ -3086,11 +3086,11 @@ msgstr "このチャネルを有効にする場合は、次も行う必要があ
 
 #: ../../source/engine-guide/configuration/notification/microsoft-teams.rst:8
 msgid "Create a technical :ref:`user in the Microsoft Entra ID<microsoft-teams-notifications-technical-user>`."
-msgstr "技術的 :ref:`user in the Microsoft Entra ID<microsoft-teams-notifications-technical-user>` を作成します。"
+msgstr "Microsoft Entra ID 内の技術的 :ref:`ユーザー<microsoft-teams-notifications-technical-user>` を作成します。"
 
 #: ../../source/engine-guide/configuration/notification/microsoft-teams.rst:9
 msgid "Create an :ref:`application in the Microsoft Entra ID<microsoft-teams-notifications-application>` where the technical user can log in and send messages through."
-msgstr "技術ユーザーがログインしてメッセージを送信できるようにするため、:ref:`application in the Microsoft Entra ID<microsoft-teams-notifications-application>` を作成します。"
+msgstr "技術ユーザーがログインしてメッセージを送信できるように、Microsoft Entra ID 内の :ref:`アプリケーション<microsoft-teams-notifications-application>` を作成します。"
 
 #: ../../source/engine-guide/configuration/notification/microsoft-teams.rst:10
 msgid "Users who shall be notified need to be synced with :ref:`Microsoft Entra ID <microsoft-entra-id>` or have a valid email address configured."
@@ -3141,7 +3141,7 @@ msgstr "アプリケーション"
 
 #: ../../source/engine-guide/configuration/notification/microsoft-teams.rst:64
 msgid "Visit the `Microsoft Entra admin center <https://entra.microsoft.com/>`_ and follow `these instructions <https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app>`_ to register an application with the Microsoft identity platform. On step 5, choose **Accounts in this organizational directory only**."
-msgstr "`Microsoft Entra 管理センター <https://entra.microsoft.com/>`_ にアクセスし、`説明 <https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app>`_ に従って、アプリケーションを Microsoft ID プラットフォームに登録します。ステップ 5 で、［ **この組織ディレクトリのみに含まれるアカウント** ］を選択します。"
+msgstr "`Microsoft Entra 管理センター <https://entra.microsoft.com/>`_ にアクセスし、`説明 <https://learn.microsoft.com/ja-jp/entra/identity-platform/quickstart-register-app>`_ に従って、アプリケーションを Microsoft ID プラットフォームに登録します。ステップ 5 で、［ **この組織ディレクトリのみに含まれるアカウント** ］を選択します。"
 
 #: ../../source/engine-guide/configuration/notification/microsoft-teams.rst:70
 msgid "Register an application"
@@ -3483,7 +3483,7 @@ msgstr "特定の機能を使用するには、Axon Ivy Engine の統合翻訳�
 
 #: ../../source/engine-guide/configuration/translation-service/index.rst:9
 msgid "For example, translating Content Objects with the :ref:`Translation Wizard <translation-wizard>` in the :ref:`cms-editor` or translating text fields when creating :ref:`Portal <portal-guide>` components."
-msgstr "たとえば、:ref:`cms-editor` 内の :ref:`Translation Wizard <translation-wizard>` を使用してコンテンツオブジェクトを翻訳したり、:ref:`Portal <portal-guide>` コンポーネントを作成する際にテキストフィールドを翻訳したりする場合です。"
+msgstr "たとえば、:ref:`cms-editor` 内の :ref:`翻訳ウィザード<translation-wizard>` を使用してコンテンツオブジェクトを翻訳したり、:ref:`Portal <portal-guide>` コンポーネントを作成する際にテキストフィールドを翻訳したりする場合です。"
 
 #: ../../source/engine-guide/configuration/translation-service/index.rst:13
 msgid "The Translation Service can be configured in the :file:`ivy.yaml` per Security System. To enable these features, the `DefaultInstance` must be defined, and the config of the respective instance must be configured correctly."
@@ -3660,7 +3660,7 @@ msgstr "展開"
 
 #: ../../source/engine-guide/deployment/deploy/index.rst:6
 msgid "The Axon Ivy Engine provides various ways in which Axon Ivy projects can be deployed. We strongly recommend to **automate the deployment** in a CI/CD pipeline."
-msgstr "Axon Ivy Engine では、さまざまな方法で Axon Ivy プロジェクトを展開できます。CI/CD パイプラインで**展開を自動化する** ことを強くお勧めします。"
+msgstr "Axon Ivy Engine では、さまざまな方法で Axon Ivy プロジェクトをデプロイできます。CI/CD パイプラインで **デプロイを自動化する** ことを強くお勧めします。"
 
 #: ../../source/engine-guide/deployment/deploy/index.rst:9
 msgid "**Engine-Cockpit**: In the :ref:`Engine Cockpit <deployment-engine-cockpit>` projects can be deployed manually via a user interface."
@@ -3748,7 +3748,7 @@ msgstr "Maven ライフサイクルへのバインド"
 
 #: ../../source/engine-guide/deployment/deploy/maven-plugin/index.rst:98
 msgid "To deploy an ivy-archive (IAR) during its maven build `lifecycle <https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html>`_, configure an :code:`execution` which binds the :code:`deploy-to-engine` goal to a lifecycle phase."
-msgstr "Maven ビルドの`ライフサイクル<https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html>`_中にIvy Archive（IAR）を展開するには、:code:`deploy-to-engine` ゴールをライフサイクルフェーズにバインドする :code:`execution` を設定します。"
+msgstr "Maven ビルドの `ライフサイクル <https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html>`_ 中に Ivy Archive（IAR）をデプロイするには、:code:`deploy-to-engine` ゴールをライフサイクルフェーズにバインドする :code:`execution` を設定します。"
 
 #: ../../source/engine-guide/deployment/deploy/maven-plugin/index.rst:106
 msgid "Execute the maven lifecycle in the directory where the :file:`pom.xml` file is located:"
@@ -3756,7 +3756,7 @@ msgstr ":file:`pom.xml` ファイルが配置されているディレクトリ�
 
 #: ../../source/engine-guide/deployment/deploy/maven-plugin/index.rst:112
 msgid "Further examples are documented on GitHub in the :link-url:`project-build-examples <build-examples>` repository."
-msgstr "GitHub の:link-url:`project-build-examples <build-examples>` ポジトリには、さらなる例がドキュメント化されています。"
+msgstr "GitHub の :link-url:`project-build-examples <build-examples>` リポジトリには、さらなる例がドキュメント化されています。"
 
 #: ../../source/engine-guide/deployment/deploy/rest-api/index.rst:4
 #: ../../source/getting-productive/workflow/case-task/api.rst:64
@@ -4174,7 +4174,7 @@ msgstr "ライセンスをインストールしましょう。:file:`*.lic` ラ�
 
 #: ../../source/engine-guide/installation/linux/configure.rst:31
 msgid "To configure the system database, use the :code:`config-db` command of the **EngineConfigCli** tool. Replace **yourdatabaseserver** with the hostname of the server running your DBMS system. Replace **dbuser** and **password** with the credentials of a database user with the permissions to create a new database and its structures (i.e., DDL permissions) on the database server."
-msgstr "システムデータベースを設定するには、**EngineConfigCli** ツールの :code:`config-db` コマンドを使用します。**yourdatabaseserver** を、DBMS システムを実行しているサーバーのホスト名に置き換えます。**dbuser** と ** password** を、データベースサーバーで新しいデータベースとその構造を作成する権限（DDL 権限）を持つデータベースユーザーの資格情報に置き換えます。"
+msgstr "システムデータベースを設定するには、**EngineConfigCli** ツールの :code:`config-db` コマンドを使用します。**yourdatabaseserver** を、DBMS システムを実行しているサーバーのホスト名に置き換えます。**dbuser** と **password** を、データベースサーバーで新しいデータベースとその構造を作成する権限（DDL 権限）を持つデータベースユーザーの資格情報に置き換えます。"
 
 #: ../../source/engine-guide/installation/linux/configure.rst:43
 msgid "Now, let's create the system database with the :code:`create-db` command."
@@ -4182,7 +4182,7 @@ msgstr ":code:`create-db` コマンドでシステムデータベースを作成
 
 #: ../../source/engine-guide/installation/linux/configure.rst:50
 msgid "The Axon Ivy Engine uses the system database to store **master data** like users, user attributes, roles, etc. as well as **runtime data** like applications, projects, cases, tasks, and **process data**."
-msgstr "Axon Ivy Engine はシステムデータベースを使用して、ユーザー、ユーザー属性、ロールなどの**マスターデータ**に加え、アプリケーション、プロジェクト、ケース、タスクなどの**ランタイムデータ**と**プロセスデータ**を保存します。"
+msgstr "Axon Ivy Engine はシステムデータベースを使用して、ユーザー、ユーザー属性、ロールなどの **マスターデータ** に加え、アプリケーション、プロジェクト、ケース、タスクなどの **ランタイムデータ** と **プロセスデータ** を保存します。"
 
 #: ../../source/engine-guide/installation/linux/configure.rst:54
 msgid "Next, define an Axon Ivy Engine administrator by modifying :ref:`ivy-yaml` in directory :file:`/opt/ivy/engine/configuration/` as detailed below:"
@@ -4384,7 +4384,7 @@ msgstr "あらかじめ定義されたデモユーザー（**demo** 、**guest**
 
 #: ../../source/engine-guide/installation/_use-the-engine.rst:25
 msgid "Fill in the leave request form. Choose the **Portal Guest User** as **Approver**."
-msgstr "休暇申請フォームに入力します。**承認者** として**ポータルゲストユーザー** を選択します。"
+msgstr "休暇申請フォームに入力します。**Approver** として **Portal Guest User** を選択します。"
 
 #: ../../source/engine-guide/installation/_use-the-engine.rst:29
 msgid "Press **Submit leave request** button. Your leave request is being submitted and you will be redirected back to the **Portal Dashboard**."
@@ -4404,7 +4404,7 @@ msgstr "最初のプロセスを正常に開始し、そのすべてのタスク
 
 #: ../../source/engine-guide/installation/_use-the-engine.rst:45
 msgid "In Axon Ivy, a task is a piece of work (a part of a process) assigned to a user or a role. A user can work on a task if this task is assigned to him or if he has the role that the task is assigned to. When a user works on a task, the task disappears from the task list of other users who would be able to work on the task, too. Only one user can work on a task at a time. In a process, it is possible to define parallel tasks. Therefore, two or more users may work in parallel on different tasks of the same process instance. In Axon Ivy, a process instance is called a **case**."
-msgstr "Axon Ivy では、タスクはユーザーまたはロールに割り当てられる作業（プロセス）です。タスクがユーザーに割り当てられているか、タスクが割り当てられたロールをユーザーが持っている場合、ユーザーはタスクを処理できます。ユーザーがタスクに着手すると、そのタスクを処理できる他のユーザーのタスクリストからタスクが消えます。プロセスでは、並列タスクを定義できます。そのため、2 人以上のユーザーが同じプロセスインスタンスの異なるタスクを並行して処理する可能性があります。Axon Ivy では、プロセスインスタンスは**ケース** と呼ばれます。"
+msgstr "Axon Ivy では、タスクはユーザーまたはロールに割り当てられる作業単位（プロセスの一部）です。タスクがユーザーに割り当てられているか、タスクが割り当てられたロールをユーザーが持っている場合、ユーザーはタスクを処理できます。ユーザーがタスクに着手すると、そのタスクを処理できる他のユーザーのタスクリストからタスクが消えます。1 つのタスクを同時に処理できるのは 1 人のユーザーだけです。プロセスでは、並列タスクを定義できます。そのため、2 人以上のユーザーが同じプロセスインスタンスの異なるタスクを並行して処理する可能性があります。Axon Ivy では、プロセスインスタンスは **ケース** と呼ばれます。"
 
 #: ../../source/engine-guide/installation/system-requirements.rst:4
 msgid "Engine System Requirements"
@@ -4772,7 +4772,7 @@ msgstr "エンジンのダウンロード（Windows）"
 
 #: ../../source/engine-guide/installation/windows/prepare.rst:10
 msgid ":dev-url:`Download </download>` the Windows package of Axon Ivy Engine and save the :file:`AxonIvyEngine\\*.zip` file to your temporary download folder."
-msgstr "Axon Ivy Engine の Windows パッケージを:dev-url:`ダウンロード</download>` 、:file:`AxonIvyEngine\\*.zip` ファイルを一時ダウンロードフォルダーに保存します。"
+msgstr "Axon Ivy Engine の Windows パッケージを :dev-url:`ダウンロード</download>`、:file:`AxonIvyEngine\\*.zip` ファイルを一時ダウンロードフォルダーに保存します。"
 
 #: ../../source/engine-guide/installation/windows/start.rst:2
 msgid "Start the Engine (Windows)"
@@ -4874,7 +4874,7 @@ msgstr "変更"
 
 #: ../../source/engine-guide/integration/cluster/configuration/index.rst:19
 msgid "If you make configuration changes on one cluster node—for example, using the :ref:`Engine Cockpit <engine-cockpit>` - the other nodes in the cluster will be notified and will attempt to reload the updated configuration. However, proper reloading on the other nodes only works if all nodes share the same configuration sources (e.g., configuration files)."
-msgstr "クラスタノードの 1 つで（たとえば :ref:`Engine Cockpit <engine-cockpit>` を使用して）設定変更を行った場合、クラスタ内の他のノードに通知され、更新された設定を再読み込みしようとします。ただし、他のノードで正しく再読み込みが行われるのは、すべてのノードが同じ設定ソース（例：設定ファイル）を共有している場合に限られます。"
+msgstr "クラスタノードの 1 つで（たとえば :ref:`エンジンコックピット<engine-cockpit>` を使用して）設定変更を行った場合、クラスタ内の他のノードに通知され、更新された設定を再読み込みしようとします。ただし、他のノードで正しく再読み込みが行われるのは、すべてのノードが同じ設定ソース（例：設定ファイル）を共有している場合に限られます。"
 
 #: ../../source/engine-guide/integration/cluster/configuration/index.rst:26
 msgid "Cluster Name"
@@ -4909,7 +4909,7 @@ msgstr "ケースドキュメントについては、:ref:`documents-s3` で説�
 
 #: ../../source/engine-guide/integration/cluster/deployment/index.rst:6
 msgid "Axon Ivy Engine Enterprise Editions support all available :ref:`deployment methods <deployment-deploying>`. However, the application directory must be shared. In container environments, when using the official Axon Ivy Docker image, you need to provide a persistent volume for the application directory, which is by default located at :code:`/ivy/applications`."
-msgstr "Axon Ivy Engine Enterprise Edition は、利用可能なすべての :ref:`deployment methods <deployment-deploying>` をサポートしています。ただし、アプリケーションディレクトリは共有されている必要があります。コンテナ環境では、公式の Axon Ivy Docker イメージを使用する場合、アプリケーションディレクトリ（デフォルトでは :code:`/ivy/applications`）に対して永続性ボリュームを提供する必要があります。"
+msgstr "Axon Ivy Engine Enterprise Edition は、利用可能なすべての :ref:`デプロイ方法<deployment-deploying>` をサポートしています。ただし、アプリケーションディレクトリは共有されている必要があります。コンテナ環境では、公式の Axon Ivy Docker イメージを使用する場合、アプリケーションディレクトリ（デフォルトでは :code:`/ivy/applications`）に対して永続ボリュームを提供する必要があります。"
 
 #: ../../source/engine-guide/integration/cluster/index.rst:4
 #: ../../source/engine-guide/reference/engine-cockpit/system.rst:262
@@ -4930,7 +4930,7 @@ msgstr "**高可用性** ：Axon Ivy Engine Enterprise Edition インストレ�
 
 #: ../../source/engine-guide/integration/cluster/index.rst:23
 msgid "Compared to a single node setup, the cluster is a more **complex** system, has higher **hardware costs** and **license fees**: You need an :ref:`enterprise-license`."
-msgstr "1 つのノードのセットアップと比較して、クラスタはより **複雑な** システムで、**ハードウェアコスト** と ** ライセンス料** が高くなり、:ref:`enterprise-license` が必要になります。"
+msgstr "1 つのノードのセットアップと比較して、クラスタはより **複雑な** システムで、**ハードウェアコスト** と **ライセンス料** が高くなり、:ref:`enterprise-license` が必要になります。"
 
 #: ../../source/engine-guide/integration/cluster/index.rst:27
 msgid "The diagram below shows an Axon Ivy Engine Cluster setup. A user accesses the Axon Ivy Engine Cluster via a :ref:`load balancer <cluster-load-balancer>` that routes the traffic to the :ref:`nodes <cluster-configuration>` of the cluster. All cluster nodes share the same system database and OpenSearch server."
@@ -5307,11 +5307,11 @@ msgstr ":ref:`reverse-proxy` ：セキュリティを強化するため、ユー
 
 #: ../../source/engine-guide/integration/index.rst:21
 msgid ":ref:`User Management <configuration-security-system>`: Users can be imported from an external user management system like Microsoft Active Directory or Novell eDirectory."
-msgstr ":ref:`User Management <configuration-security-system>`：Microsoft Active Directory、Novell eDirectory などの外部ユーザー管理システムからユーザーをインポートできます。"
+msgstr ":ref:`ユーザー管理<configuration-security-system>`：Microsoft Active Directory、Novell eDirectory などの外部ユーザー管理システムからユーザーをインポートできます。"
 
 #: ../../source/engine-guide/integration/index.rst:24
 msgid ":ref:`Cluster <cluster>`: For scalability, to increase performance and provide high availability, you can cluster the Axon Ivy Engine."
-msgstr ":ref:`Cluster <cluster>`：スケーラビリティを確保し、パフォーマンスを向上して高可用性を実現するため、Axon Ivy Engine をクラスタ化できます。"
+msgstr ":ref:`クラスタ<cluster>`：スケーラビリティを確保し、パフォーマンスを向上して高可用性を実現するため、Axon Ivy Engine をクラスタ化できます。"
 
 #: ../../source/engine-guide/integration/index.rst:27
 msgid ":ref:`OpenSearch <opensearch>`: An OpenSearch server is bundled with the Axon Ivy Engine. For systems with high loads, consider to install the OpenSearch Server on a dedicated node, or even to run an OpenSearch cluster."
@@ -5527,7 +5527,7 @@ msgstr "ポート"
 
 #: ../../source/engine-guide/integration/reverse-proxy/secure-setup/port.rst:6
 msgid "It is very important that the communication between the reverse proxy and the Axon Ivy Engine is **exclusive** or restricted for administrators - especially when :ref:`Single Sign-on <single-sign-on>` is activated. This means no one else should be able to communicate directly with the Axon Ivy Engine using its ports e.g. 8080, 8443 or 8009 from the outside. How to configure this properly depends on the setup."
-msgstr "リバースプロキシと Axon Ivy Engine の間の通信は :ref:`シングルサインオン<single-sign-on>` アクティブ化されている場合は特に、管理者**専用** とする（管理者に制限する）ことが非常に重要です。つまり、外部から 8080、8443、8009 などのポートを使用して、Axon Ivy Engine と直接通信できないようにします。この設定方法はセットアップによって異なります。"
+msgstr "リバースプロキシと Axon Ivy Engine の間の通信は、特に :ref:`シングルサインオン<single-sign-on>` が有効化されている場合は、管理者 **専用** とする（管理者に制限する）ことが非常に重要です。つまり、外部から 8080、8443、8009 などのポートを使用して、Axon Ivy Engine と直接通信できないようにします。この設定方法はセットアップによって異なります。"
 
 #: ../../source/engine-guide/integration/reverse-proxy/secure-setup/port.rst:15
 msgid "Same host"
@@ -5604,7 +5604,7 @@ msgstr "HTTPS を使用する場合は、 :ref:`web-xml` でセッション Cook
 
 #: ../../source/engine-guide/integration/reverse-proxy/secure-setup/protocol.rst:33
 msgid "Enable HTTP Strict Transport Security (HSTS) (with the httpHeaderSecurity filter in the :ref:`web-xml` or in the configuration of the reverse proxy server)."
-msgstr "（ :ref:`web-xml` の httpHeaderSecurity フィルターを使用するか、リバースプロキシサーバーの設定で）HSTS（HTTP Strict Transport Security）を有効にしてください。"
+msgstr "HSTS（HTTP Strict Transport Security）を有効にしてください（ :ref:`web-xml` の httpHeaderSecurity フィルターを使用するか、リバースプロキシサーバーの設定で）。"
 
 #: ../../source/engine-guide/integration/single-sign-on/custom-solution.rst:4
 msgid "Custom SSO Solution"
@@ -5705,7 +5705,7 @@ msgstr "ヘルスメッセージは :ref:`engine-cockpit` の以下の場所に�
 
 #: ../../source/engine-guide/monitoring/health.rst:28
 msgid "The :guilabel:`Health` panel in the :ref:`engine-cockpit-dashboard`"
-msgstr ":ref:`engine-cockpit-dashboard` の:guilabel:`ヘルス` パネル"
+msgstr ":ref:`engine-cockpit-dashboard` の :guilabel:`ヘルス` パネル"
 
 #: ../../source/engine-guide/monitoring/health.rst:29
 msgid "The :ref:`engine-cockpit-top-menu`"
@@ -5950,7 +5950,7 @@ msgstr "プロセスとプロセス要素のパフォーマンスを最適化す
 
 #: ../../source/engine-guide/monitoring/process-element-performance.rst:14
 msgid "You can activate and analyze the results of the performance statistics in the :ref:`engine-cockpit-monitor-performance` view of the :ref:`engine-cockpit`."
-msgstr ":ref:`engine-cockpit`  :ref:`engine-cockpit-monitor-performance` ビューでパフォーマンス統計の結果をアクティブにして分析できます。"
+msgstr ":ref:`engine-cockpit` の :ref:`engine-cockpit-monitor-performance` ビューで、パフォーマンス統計を有効にして結果を分析できます。"
 
 #: ../../source/engine-guide/monitoring/process-element-performance.rst:20
 msgid "CSV Statistics File"
@@ -6265,7 +6265,7 @@ msgstr ":ref:`jvm-options` （:file:`[engineDir]/configuration/jvm.options`）�
 
 #: ../../source/engine-guide/monitoring/tracing.rst:72
 msgid "All properties can alternatively be supplied as environment variables using the `standard OTEL naming convention <https://opentelemetry.io/docs/specs/otel/configuration/sdk-environment-variables/>`_ (uppercase, dots replaced by underscores, e.g. ``OTEL_TRACES_EXPORTER=otlp``)."
-msgstr "すべてのプロパティは、`標準の OTEL 命名規則 <https://opentelemetry.io/docs/specs/otel/configuration/sdk-environment-variables/>`_（大文字で記述し、ドットをアンダースコアに置き換えます。例：``OTEL_TRACES_EXPORTER=otlp``）を使用して環境変数として指定することもできます。"
+msgstr "すべてのプロパティは、`標準の OTEL 命名規則 <https://opentelemetry.io/docs/specs/otel/configuration/sdk-environment-variables/>`_ （大文字で記述し、ドットをアンダースコアに置き換えます。例：``OTEL_TRACES_EXPORTER=otlp``）を使用して環境変数として指定することもできます。"
 
 #: ../../source/engine-guide/monitoring/tracing.rst:75
 msgid "Only the HTTP/protobuf transport is bundled; gRPC is not supported."
@@ -6326,7 +6326,7 @@ msgstr "X-Amzn-Trace-Id"
 
 #: ../../source/engine-guide/monitoring/tracing.rst:94
 msgid "`Amazon X-Ray <https://docs.aws.amazon.com/xray>`_"
-msgstr "`Amazon X-Ray <https://docs.aws.amazon.com/xray>`_"
+msgstr "`Amazon X-Ray <https://docs.aws.amazon.com/ja_jp/xray>`_"
 
 #: ../../source/engine-guide/monitoring/tracing.rst:95
 msgid "ot-tracer-traceid"
@@ -6877,7 +6877,7 @@ msgstr "名前付きユーザー"
 
 #: ../../source/engine-guide/reference/axonivy-engine/license.rst:37
 msgid "Registered users within an Axon Ivy Engine are called **named users (NU)**. These users have an account in the Axon Ivy Engine and thus can log in to the Axon Ivy Engine. Every user in the Axon Ivy Engine is considered a Named User. Deactivated users, administrators and the system user do not count as named users. All of this also applies to users on a cluster."
-msgstr "Axon Ivy Engine 内の登録ユーザーは**名前付きユーザー（NU）** と呼ばれます。これらのユーザーは Axon Ivy Engine のアカウントを持ち、Axon Ivy Engine にログインできます。Axon Ivy Engine の各ユーザーは名前付きユーザーと見なされます。非アクティブ化されたユーザー、管理者、システムユーザーは、名前付きユーザーとしてカウントされません。クラスタのユーザーも同様です。"
+msgstr "Axon Ivy Engine 内の登録ユーザーは **名前付きユーザー（NU）** と呼ばれます。これらのユーザーは Axon Ivy Engine のアカウントを持ち、Axon Ivy Engine にログインできます。Axon Ivy Engine の各ユーザーは名前付きユーザーと見なされます。非アクティブ化されたユーザー、管理者、システムユーザーは、名前付きユーザーとしてカウントされません。クラスタのユーザーも同様です。"
 
 #: ../../source/engine-guide/reference/axonivy-engine/license.rst:43
 msgid "Users with the same name, email address and external id over multiple security contexts are only counted as one Named User."
@@ -6889,7 +6889,7 @@ msgstr "同時ユーザー"
 
 #: ../../source/engine-guide/reference/axonivy-engine/license.rst:49
 msgid "The number of users concurrently working on the Axon Ivy Engine is known as **concurrent users (CU)**. The Axon Ivy Engine counts the number of concurrent users as follows:"
-msgstr "Axon Ivy Engine で同時に作業するユーザーが**同時ユーザー（CU）** です。Axon Ivy Engine は以下のように同時ユーザーの数をカウントします。"
+msgstr "Axon Ivy Engine で同時に作業しているユーザーの数は **同時ユーザー（CU）** と呼ばれます。Axon Ivy Engine は以下のように同時ユーザーの数をカウントします。"
 
 #: ../../source/engine-guide/reference/axonivy-engine/license.rst:53
 msgid "All sessions of one user counts as one concurrent user. Users with the same name, email address and external id over multiple security contexts are only counted as one concurrent user."
@@ -7006,7 +7006,7 @@ msgstr "エンジンのモード"
 
 #: ../../source/engine-guide/reference/axonivy-engine/modes.rst:3
 msgid "The Axon Ivy Engine runs in different modes. If you have configured your Axon Ivy Engine correctly it runs in :ref:`production-mode`. This is the standard mode. The :ref:`demo-mode` and the :ref:`maintenance-mode` are special modes in which your Axon Ivy Engine only runs if you have not yet configured it or there are problems with your configuration."
-msgstr "Axon Ivy Engine はさまざまなモードで動作します。Axon Ivy Engine を正しく設定すると :ref:`production-mode` で動作します。これが標準モードです。 :ref:`demo-mode`  :ref:`maintenance-mode` は特殊なモードで、Axon Ivy Engine を設定していない場合や設定に問題がある場合のみ、それらのモードで動作します。"
+msgstr "Axon Ivy Engine はさまざまなモードで動作します。Axon Ivy Engine を正しく設定すると :ref:`production-mode` で動作します。これが標準モードです。:ref:`demo-mode` と :ref:`maintenance-mode` は特殊なモードで、Axon Ivy Engine を設定していない場合や設定に問題がある場合のみ、それらのモードで動作します。"
 
 #: ../../source/engine-guide/reference/axonivy-engine/modes.rst:13
 msgid "Production Mode"
@@ -7261,7 +7261,7 @@ msgstr "**ビジネスカレンダー** には、設定されているすべて�
 
 #: ../../source/engine-guide/reference/engine-cockpit/configuration.rst:30
 msgid "By clicking on one of the calendars you get redirected to the calendar's detail view. The configurations are grouped by **Week configuration** and **Free Days**. Free days can contain fixed dates, dates repeating every year and days relative to Easter."
-msgstr "カレンダーをクリックすると、そのカレンダーの詳細ビューにリダイレクトされます。設定は、**週の設定** と** き日** にグループ化されます。 空き日には、固定日、毎年繰り返される日付、イースターを基準にした日数を含めることができます。"
+msgstr "カレンダーをクリックすると、そのカレンダーの詳細ビューにリダイレクトされます。設定は、**週の設定** と **空き日** にグループ化されます。空き日には、固定日、毎年繰り返される日付、イースターを基準にした日を含めることができます。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/configuration.rst:41
 #: ../../source/getting-productive/user-interface/branding/index.rst:4
@@ -7423,7 +7423,7 @@ msgstr "スレッド"
 
 #: ../../source/engine-guide/reference/engine-cockpit/monitor.rst:48
 msgid "The **Threads** view shows you an overview of all threads. For each thread, you see how much CPU and user time it consumes, in which states they are, and their priorities. If two threads are deadlocked the **State** of the threads is red and there is a warning icon nearby with more information about the deadlock. You can click on a thread to get more information about it like the current stack trace. Press on the **Save Thread Dump** icon on the top right to create a thread dump and download it to a file."
-msgstr "**スレッド** ビューには、すべてのスレッドの概要が表示されます。スレッドごとに消費された CPU 時間とユーザー時間、状態、プロパティが表示されます。2 つのスレッドがデッドロック状態にある場合、スレッドの**状態** が赤色になり、警告アイコンとデッドロックに関する詳細が表示されます。スレッドをクリックして、現在のスタックトレースなど、スレッドに関する詳細を確認できます。右上にある**スレッドダンプを保存** アイコンをクリックして、スレッドダンプを作成し、ファイルにダウンロードします。"
+msgstr "**スレッド** ビューには、すべてのスレッドの概要が表示されます。スレッドごとに消費された CPU 時間とユーザー時間、状態、優先度が表示されます。2 つのスレッドがデッドロック状態にある場合、スレッドの **状態** が赤色になり、警告アイコンとデッドロックに関する詳細が表示されます。スレッドをクリックして、現在のスタックトレースなど、スレッドに関する詳細を確認できます。右上にある **スレッドダンプを保存** アイコンをクリックして、スレッドダンプを作成し、ファイルにダウンロードします。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/monitor.rst:57
 msgid "Java Flight Recorder"
@@ -7515,7 +7515,7 @@ msgstr "**ヘルス** ビューには、現在の :ref:`ヘルスメッセージ
 
 #: ../../source/engine-guide/reference/engine-cockpit/monitor.rst:164
 msgid "The :guilabel:`Severity` column tells you how urgent the message is. `CRITICAL` messages should be addressed immediately. The :guilabel:`Message` and :guilabel:`Description` columns describe the problem and gives you hints about what needs to be done. Some health messages provide a link to another Engine Cockpit or setup page where you can either analyze or fix the problem."
-msgstr ":guilabel:`重大度` 列には、メッセージの緊急度が表示されます。重大度が `CRITICAL` のメッセージは直ちに対応する必要があります。:guilabel:`メッセージ` 列と:guilabel:`説明` 列には問題の内容と必要な措置に関するヒントが表示されます。ヘルスメッセージの中には、問題を分析または解決できるエンジンコックピットやセットアップページへのリンクが含まれているものもあります。"
+msgstr ":guilabel:`重大度` 列には、メッセージの緊急度が表示されます。重大度が `CRITICAL` のメッセージは直ちに対応する必要があります。:guilabel:`メッセージ` 列と :guilabel:`説明` 列には問題の内容と必要な措置に関するヒントが表示されます。ヘルスメッセージの中には、問題を分析または解決できるエンジンコックピットやセットアップページへのリンクが含まれているものもあります。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/monitor.rst:169
 msgid "Use the :guilabel:`Run Health Check` button to execute all health checks."
@@ -7527,7 +7527,7 @@ msgstr "使用可能なすべてのヘルスチェックを表示するには、
 
 #: ../../source/engine-guide/reference/engine-cockpit/monitor.rst:176
 msgid "On the **Health Checks** view a list of all health checks is displayed. You see when a check will be executed next. Use the :guilabel:`Disable` and :guilabel:`Enable` buttons to disable or enable a check. With the :guilabel:`Run check now` button you can immediately execute a check."
-msgstr "**ヘルスチェック** ビューには、すべてのヘルスチェックのリストが表示されます。次にチェックが実行される日時が表示されます。:guilabel:`無効` ボタンと:guilabel:`有効` ボタンを使用して、チェックを無効または有効にします。:guilabel:`今すぐチェックを実行` ボタンを使用して、すぐにチェックを実行できます。"
+msgstr "**ヘルスチェック** ビューには、すべてのヘルスチェックのリストが表示されます。次にチェックが実行される日時が表示されます。:guilabel:`無効` ボタンと :guilabel:`有効` ボタンを使用して、チェックを無効または有効にします。:guilabel:`今すぐチェックを実行` ボタンを使用して、すぐにチェックを実行できます。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/monitor.rst:186
 #: ../../source/getting-productive/ci-testing/process-testing.rst:263
@@ -7730,7 +7730,7 @@ msgstr "セキュリティレポートの生成"
 
 #: ../../source/engine-guide/reference/engine-cockpit/security.rst:57
 msgid "If you want a complete overview of your security system (e.g., for a security audit), you can download an Excel sheet with all the necessary information. To download the Excel, click on the :guilabel:`Download Security Report` button in the Security Systems tab. A dialog box will appear, click the :guilabel:`Generate` button, and the Excel file will be prepared. The Excel file contains detailed information on users, roles, user roles, role members, user permissions, and role permissions. It may take a few minutes to generate. When the Excel file is ready you can click :guilabel:`Download`."
-msgstr "セキュリティシステムの全体的な概要を確認したい場合は（セキュリティ監査など）、必要な情報がすべて記載された Excel シートをダウンロードできます。Excel をダウンロードするには、［セキュリティシステム］タブの:guilabel:`セキュリティレポートをダウンロード` ボタンをクリックします。ダイアログボックスが表示されたら、:guilabel:`生成` ボタンをクリックすると、Excel ファイルが作成されます。Excel ファイルには、ユーザー、ロール、ユーザーロール、ロールのメンバー、ユーザーの権限、ロールの権限に関する詳細が保存されます。作成には数分かかることがあります。Excel ファイルが作成されたら、:guilabel:`ダウンロード` をクリックできます。"
+msgstr "セキュリティ監査などでセキュリティシステムの全体的な概要を確認したい場合は、必要な情報がすべて記載された Excel シートをダウンロードできます。Excel をダウンロードするには、［セキュリティシステム］タブの :guilabel:`セキュリティレポートをダウンロード` ボタンをクリックします。ダイアログボックスが表示されたら、:guilabel:`生成` ボタンをクリックすると、Excel ファイルが作成されます。Excel ファイルには、ユーザー、ロール、ユーザーロール、ロールのメンバー、ユーザーの権限、ロールの権限に関する詳細が保存されます。作成には数分かかることがあります。Excel ファイルが作成されたら、:guilabel:`ダウンロード` をクリックできます。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/security.rst:68
 msgid "Depending on the chosen Identity Provider, additional settings are available with the :guilabel:`Edit` button."
@@ -7984,7 +7984,7 @@ msgstr "このビューには、Web サービスのすべての設定値が表�
 
 #: ../../source/engine-guide/reference/engine-cockpit/services.rst:90
 msgid "To test if an endpoint is accessible press on the :guilabel:`Arrow` button next to it. Please be aware that only *Http Basic* authentication is supported and the request is an empty *POST* message."
-msgstr "エンドポイントがアクセス可能かどうかテストするには、隣にある:guilabel:`矢印` ボタンをクリックします。サポートされているのは *HTTP Basic* 認証のみで、リクエストは空の *POST* メッセージであることに注意してください。"
+msgstr "エンドポイントがアクセス可能かどうかテストするには、隣にある :guilabel:`矢印` ボタンをクリックします。サポートされているのは *HTTP Basic* 認証のみで、リクエストは空の *POST* メッセージであることに注意してください。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/services.rst:95
 #: ../../source/engine-guide/reference/engine-cockpit/services.rst:128
@@ -8078,7 +8078,7 @@ msgstr "**ウェブサーバー** ビューでは、Tomcat コネクタやリバ
 
 #: ../../source/engine-guide/reference/engine-cockpit/system.rst:75
 msgid "You may also get some messages here. These appear if the URL of your browser and the **external base URL** or the configured **base URL** do not match. If this is the case please refer to how to properly set up a :ref:`reverse proxy <reverse-proxy>`."
-msgstr "また、いくつかのメッセージもここに表示されます。ブラウザの URL と **外部のベース URL** または設定された ** ベース URL** が一致しない場合にメッセージが表示されます。メッセージが表示された場合は、:ref:`reverse proxy <reverse-proxy>` の正しいセットアップ方法を参照してください。"
+msgstr "また、いくつかのメッセージもここに表示されます。ブラウザの URL と **外部のベース URL** または設定された **ベース URL** が一致しない場合にメッセージが表示されます。メッセージが表示された場合は、:ref:`リバースプロキシ<reverse-proxy>` の正しいセットアップ方法を参照してください。"
 
 #: ../../source/engine-guide/reference/engine-cockpit/system.rst:86
 msgid "System Configuration"
@@ -8463,7 +8463,7 @@ msgstr "上級ユーザーは、手動で :ref:`ivy-yaml` で設定を作成し�
 
 #: ../../source/engine-guide/reference/setup-wizard.rst:27
 msgid "Start the :ref:`axonivy-engine` using its launcher. If the engine runs in the :ref:`demo-mode` you see a warning on the info page with a link to the :ref:`setup-wizard`. E.g., http://myServer:myPort/system/engine-cockpit/faces/setup.xhtml"
-msgstr "ランチャーを使用して :ref:`axonivy-engine` を起動します。エンジンが :ref:`demo-mode` で動作している場合は、情報ページに警告と :ref:`setup-wizard` へのリンク（例： http://myServer:myPort/system/engine-cockpit/faces/setup.xhtml）が表示されます。"
+msgstr "ランチャーを使用して :ref:`axonivy-engine` を起動します。エンジンが :ref:`demo-mode` で動作している場合は、情報ページに警告と :ref:`setup-wizard` へのリンク（例：http://myServer:myPort/system/engine-cockpit/faces/setup.xhtml）が表示されます。"
 
 #: ../../source/engine-guide/reference/setup-wizard.rst:32
 msgid "If you are not able to start the Axon Ivy Engine anymore, you can remove the installed license file from the :file:`configuration` directory. The Axon Ivy Engine should now start up in :ref:`demo-mode`."
@@ -8585,7 +8585,7 @@ msgstr "新しいシステムデータベースの作成"
 
 #: ../../source/engine-guide/reference/setup-wizard.rst:138
 msgid "If the system database does not exist, use the :guilabel:`Create Database` button to create a new **system database**. During the creation of a new database the configured connection settings are used. Some additional information may be required. It has to be defined in the **creation dialog**. See :ref:`systemdb` to find what additional information is necessary for the chosen database system."
-msgstr "システムデータベースが存在しない場合、:guilabel:`データベースを作成` ボタンを使用して、新しい**システムデータベース** を作成します。新しいデータベースの作成中は、設定された接続設定が使用されます。追加の情報が必要になる場合があります。追加情報は、**作成ダイアログ** で定義する必要があります。選択したデータベースシステムで必要な追加情報については、「 :ref:`systemdb` 」を参照してください。"
+msgstr "システムデータベースが存在しない場合、:guilabel:`データベースを作成` ボタンを使用して、新しい **システムデータベース** を作成します。新しいデータベースの作成中は、設定された接続設定が使用されます。追加の情報が必要になる場合があります。追加情報は、**作成ダイアログ** で定義する必要があります。選択したデータベースシステムで必要な追加情報については、「 :ref:`systemdb` 」を参照してください。"
 
 #: ../../source/engine-guide/reference/setup-wizard.rst:146
 msgid "You can previously create an empty database/schema. In this case the wizard will only create the necessary tables into the given database/schema. If the database/schema doesn't exist already, the wizard creates it with a best practice configuration. In this case the applied db user needs the following privileges:"
@@ -8730,7 +8730,7 @@ msgstr "サービス拒否（DoS）攻撃および総当たり攻撃の防止"
 
 #: ../../source/engine-guide/security/dos-brute-force-attack-prevention.rst:6
 msgid "`Web application firewalls (WAF) <https://en.wikipedia.org/wiki/Web_application_firewal>`_ or :ref:`reverse proxy servers <reverse-proxy>` prevent DoS and brute force attacks by default or by additional configurations."
-msgstr "`Web application firewalls (WAF) <https://en.wikipedia.org/wiki/Web_application_firewal>`_ または :ref:`reverse proxy servers <reverse-proxy>` は、デフォルトで、または追加設定により、DoS 攻撃と総当たり攻撃を防ぎます。"
+msgstr "`Web application firewalls (WAF) <https://ja.wikipedia.org/wiki/Web_application_firewal>`_ または :ref:`reverse proxy servers <reverse-proxy>` は、デフォルトで、または追加設定により、DoS 攻撃と総当たり攻撃を防ぎます。"
 
 #: ../../source/engine-guide/security/dos-brute-force-attack-prevention.rst:10
 msgid "Rate Limits"
@@ -8806,7 +8806,7 @@ msgstr "今日、インターネットは戦場です。Axon Ivy Engine をイ�
 
 #: ../../source/engine-guide/security/index.rst:12
 msgid "Run the Axon Ivy Engine behind a fully patched `web application firewall (WAF) <https://en.wikipedia.org/wiki/Web_application_firewall>`_ or at least a :ref:`reverse proxy server <reverse-proxy>` (like NGINX, Apache HTTP Server, or IIS)."
-msgstr "すべてのパッチが適用された`ウェブアプリケーションファイアウォール（WAF）<https://en.wikipedia.org/wiki/Web_application_firewall>`_か、少なくと :ref:`リバースプロキシサーバー<reverse-proxy>` NGINX、Apache HTTP Server、IIS など）で Axon Ivy Engine を実行してください。"
+msgstr "すべてのパッチが適用された `ウェブアプリケーションファイアウォール（WAF） <https://en.wikipedia.org/wiki/Web_application_firewall>`_ か、少なくとも :ref:`リバースプロキシサーバー<reverse-proxy>` （NGINX、Apache HTTP Server、IIS など）で Axon Ivy Engine を実行してください。"
 
 #: ../../source/engine-guide/security/index.rst:14
 msgid ":ref:`Disable direct access <reverse-proxy-secure-port>` to the Axon Ivy Engine."
@@ -8834,7 +8834,7 @@ msgstr "サーバーセットアップを **ドキュメント化** し、**自�
 
 #: ../../source/engine-guide/security/index.rst:21
 msgid "Ensure that the operations provider performs **daily backups** (database, relevant engine folders) which can also be restored..."
-msgstr "オペレーションプロバイダーが復元可能な**日常バックアップ** （データベース、関連するエンジンのフォルダー）を実行するようにしてください。"
+msgstr "オペレーションプロバイダーが復元可能な **日常バックアップ** （データベース、関連するエンジンのフォルダー）を実行するようにしてください。"
 
 #: ../../source/engine-guide/security/index.rst:31
 msgid "Read more about other security tweaks which you can apply to your Axon Ivy Engine:"
@@ -8962,27 +8962,27 @@ msgstr "`project-build-plugin <https://axonivy.github.io/project-build-plugin>`_
 
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:20
 msgid "**Compilation** of Axon Ivy Projects"
-msgstr "Axon Ivy プロジェクトの**コンパイル**"
+msgstr "Axon Ivy プロジェクトの **コンパイル**"
 
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:22
 msgid "**Validation** of Axon Ivy processes and configurations"
-msgstr "Axon Ivy プロセスと設定の**検証**"
+msgstr "Axon Ivy プロセスと設定の **検証**"
 
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:24
 msgid "**Testing** of unit tests against an Axon Ivy Project or the Axon Ivy core classes"
-msgstr "Axon Ivy プロジェクトまたは Axon Ivy のコアクラスに対する単体テストの**テスト**"
+msgstr "Axon Ivy プロジェクトまたは Axon Ivy のコアクラスに対する単体テストの **テスト**"
 
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:27
 msgid "**Packaging** of built Axon Ivy Projects as IAR (ivy archive) artifacts"
-msgstr "IAR（ivy アーカイブ）のアーティファクトとしてビルドされた Axon Ivy プロジェクトの**パッケージ化**"
+msgstr "IAR（ivy アーカイブ）のアーティファクトとしてビルドされた Axon Ivy プロジェクトの **パッケージ化**"
 
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:29
 msgid "**Installation** of IAR artifacts into the local Maven repository"
-msgstr "IAR のアーティファクトの Maven のローカルリポジトリへの**インストール**"
+msgstr "IAR アーティファクトの Maven ローカルリポジトリへの **インストール**"
 
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:31
 msgid "**Deployment** of IAR artifacts to an Axon Ivy Engine"
-msgstr "IAR のアーティファクトの Axon Ivy Engine への展開"
+msgstr "IAR のアーティファクトの Axon Ivy Engine への **展開**"
 
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:35
 msgid "Runtime"
@@ -9053,7 +9053,7 @@ msgstr "テストはこのプロセスに不可欠です。テストコードの
 
 #: ../../source/getting-productive/ci-testing/index.rst:16
 msgid "Tests make the **functionality of software more reliable**."
-msgstr "テストにより、ソフトウェアの**機能の信頼性を高める**ことができます。"
+msgstr "テストにより、ソフトウェアの **機能の信頼性を高める** ことができます。"
 
 #: ../../source/getting-productive/ci-testing/index.rst:18
 msgid "Tests help maintain **quality** as the project evolves."
@@ -9065,7 +9065,7 @@ msgstr "**繰り返しの作業** を最小限に減らせます。コンピュ�
 
 #: ../../source/getting-productive/ci-testing/index.rst:22
 msgid "Tests ensure that your software **does what it is supposed to do**, even after a code change or platform update."
-msgstr "テストにより、コード変更後やプラットフォームの更新後でも、ソフトウェアが**期待どおりに動作する**ことを確認できます。"
+msgstr "テストにより、コード変更後やプラットフォームの更新後でも、ソフトウェアが **期待どおりに動作する** ことを確認できます。"
 
 #: ../../source/getting-productive/ci-testing/index.rst:28
 msgid "The following testing guide is based on a :link-url:`demo project <build-examples-test-project>` and uses the name ``crm`` for the project to be tested, ``crmTests`` for the :ref:`process-<process-testing>` and :ref:`unit-testing<unit-testing>` tests, and ``crmIntegrationTests`` for the :ref:`web-testing<web-testing>` tests."
@@ -9408,7 +9408,7 @@ msgstr "ここでは、``OrderUtil`` という名前のクラスをテストし�
 
 #: ../../source/getting-productive/ci-testing/unit-testing.rst:67
 msgid "Have a look at the :link-url:`demo project <build-examples-unit-tests>` to see what else is possible."
-msgstr "その他の機能については、link-url:`デモプロジェクト<build-examples-unit-tests>` 参照してください。"
+msgstr "その他の機能については、:link-url:`デモプロジェクト<build-examples-unit-tests>` を参照してください。"
 
 #: ../../source/getting-productive/ci-testing/unit-testing.rst:75
 #: ../../source/getting-productive/ci-testing/web-testing.rst:138
@@ -9477,15 +9477,15 @@ msgstr "それでは、このテストの仕組みを見てみましょう。基
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:67
 msgid "**Select** an element"
-msgstr "要素を**選択する**"
+msgstr "要素を **選択する**"
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:68
 msgid "**Do an action** on the selected element"
-msgstr "選択した要素で**アクションを実行する**"
+msgstr "選択した要素で **アクションを実行する**"
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:69
 msgid "**Check a condition** on the selected element"
-msgstr "選択された要素の**条件をチェックする**"
+msgstr "選択した要素の **条件をチェックする**"
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:75
 msgid "To work with a **single element** you need to first select the correct one. Usually you use the ``By.id`` selector to do this:"
@@ -9493,7 +9493,7 @@ msgstr "**単一の要素** を扱うには、最初に正しい要素を選択�
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:84
 msgid "To evaluate the real id of an element you can use your browser's **Developer Tools**."
-msgstr "要素の実際の ID を評価するには、ブラウザの**開発者ツール** を使用します。"
+msgstr "要素の実際の ID を確認するには、ブラウザの **開発者ツール** を使用します。"
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:87
 msgid "There are many more options to use selectors, e.g you can select multiple elements:"
@@ -9529,7 +9529,7 @@ msgstr "その他の活用方法については、:link-url:`デモプロジェ�
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:140
 msgid "For some test cases, you may need to run your web tests with a different user or you need another value for a variable or app configuration. In this case the `WebAppFixture` util can help you to achieve this. Unlike the :ref:`AppFixture <unit-testing-app-fixture>` of :ref:`unit-testing`, the changed values are **not** automatically reset after the test run. Let's have a look at it:"
-msgstr "テストケースによっては、別のユーザーでウェブテストを実行する必要があったり、変数やアプリの設定に別の値が必要になります。このような場合は、`WebAppFixture` ユーティリティを使用します。 :ref:`unit-testing` の :ref:`AppFixture<unit-testing-app-fixture>` と異なり、変更された値はテスト実行後に自動的にリセット**されません** 。それでは見てみましょう。"
+msgstr "テストケースによっては、別のユーザーでウェブテストを実行する必要があったり、変数やアプリの設定に別の値が必要になります。このような場合は、`WebAppFixture` ユーティリティを使用します。:ref:`unit-testing` の :ref:`AppFixture<unit-testing-app-fixture>` と異なり、変更された値はテスト実行後に自動的にリセット **されません** 。それでは見てみましょう。"
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:147
 msgid "You can change the current user or log out to an anonymous session:"
@@ -9771,7 +9771,7 @@ msgstr "コミュニティ"
 
 #: ../../source/getting-productive/connectivity/process-extensions.rst:91
 msgid "Proud of your work, you may `contribute <https://github.com/axonivy-market/market/wiki>`_ this Sub Process to the Axon Ivy `Market <https://market.axonivy.com/>`_. So the Axon Ivy community can reuse and profit from your work. You may choose to do so, to simplify your own maintenance efforts, as the Market offers you a rich ecosystem that manages versions, distributions, and automated test infrastructure for free."
-msgstr "自分の仕事に誇りを持って、作成したサブプロセスを Axon Ivy `Market <https://market.axonivy.com/>`_ に`公開<https://github.com/axonivy-market/market/wiki>`_してみてはいかがでしょうか。Axon Ivy コミュニティでは、投稿されたサブプロセスを便利に活用できます。マーケットでは、バージョン、ディストリビューション、自動テストインフラストラクチャを管理する豊富なエコシステムが無料で提供されており、メンテナンスの手間が簡略化されます。"
+msgstr "自分の仕事に誇りを持って、作成したサブプロセスを Axon Ivy `Market <https://market.axonivy.com/>`_ に `公開 <https://github.com/axonivy-market/market/wiki>`_ してみてはいかがでしょうか。Axon Ivy コミュニティでは、投稿されたサブプロセスを便利に活用できます。マーケットでは、バージョン、ディストリビューション、自動テストインフラストラクチャを管理する豊富なエコシステムが無料で提供されており、メンテナンスの手間が簡略化されます。"
 
 #: ../../source/getting-productive/connectivity/process-extensions.rst:99
 msgid "Limits"
@@ -9919,7 +9919,7 @@ msgstr "API ブラウザ"
 
 #: ../../source/getting-productive/connectivity/restapi.rst:122
 msgid "You can easily inspect all `OpenAPI <https://www.openapis.org/>`__ services with the API Browser. It gives consumers of your services not only a detailed service description, but a simple client to fire real calls against the services, too."
-msgstr "APIブラウザを使用して、すべての`OpenAPI <https://www.openapis.org/>`__サービスを簡単に調べることができます。APIブラウザは、サービスのコンシューマにサービスの詳細な説明を提供するだけでなく、サービスに対して実際の呼び出しを実行するためのシンプルなクライアントも提供します。"
+msgstr "APIブラウザを使用して、すべての `OpenAPI <https://www.openapis.org/>`__ サービスを簡単に調べることができます。APIブラウザは、サービスのコンシューマにサービスの詳細な説明を提供するだけでなく、サービスに対して実際の呼び出しを実行するためのシンプルなクライアントも提供します。"
 
 #: ../../source/getting-productive/connectivity/restapi.rst:126
 msgid "To access the API Browser, open the URL ``/system/api-browser``  with a web browser of your choice e.g., http://localhost:8080/system/api-browser"
@@ -12819,7 +12819,7 @@ msgstr "実世界のアジャイルプロセスの実行には、多くの異な
 
 #: ../../source/getting-productive/workflow/adaptive-case-management.rst:81
 msgid "The entity that can glue multiple process cases together is the :ref:`business-case`. All cases and tasks that belong to the same Business Case are presented to the user of a workflow screen as related cases. Therefore, triggerable- and signalable-process start must define whether they belong to the same Business Case as the invoking process case. This can be done with a simple configuration on these starts. See :ref:`process-element-signal-start` and :ref:`Trigger Start <process-element-start-request-trigger-tab>` inscription for details."
-msgstr "複数のプロセスケースを結合できるエンティティ :ref:`business-case` です。同じビジネスケースに属するすべてのケースとタスクが、関連するケースとしてユーザーのワークフロー画面に表示されます。そのため、トリガー可能なプロセスとシグナル可能なプロセスは、呼び出し側のプロセスケースと同じビジネスケースに属しているかどうかを定義する必要があります。この定義は、これらの開始に関する簡単な設定で行うことができます。詳細については :ref:`process-element-signal-start` :ref:`トリガーの開始<process-element-start-request-trigger-tab>` インスクリプションを参照してください。"
+msgstr "複数のプロセスケースを結合できるエンティティは :ref:`business-case` です。同じビジネスケースに属するすべてのケースとタスクが、関連するケースとしてユーザーのワークフロー画面に表示されます。そのため、トリガー可能なプロセス開始とシグナル可能なプロセス開始は、呼び出し側のプロセスケースと同じビジネスケースに属しているかどうかを定義する必要があります。この定義は、これらの開始に関する簡単な設定で行うことができます。詳細については :ref:`process-element-signal-start` と :ref:`トリガーの開始<process-element-start-request-trigger-tab>` インスクリプションを参照してください。"
 
 #: ../../source/getting-productive/workflow/adaptive-case-management.rst:90
 #: ../../source/getting-productive/workflow/case-task/dev-workflow-ui.rst:37
@@ -12954,7 +12954,7 @@ msgstr "ケースマップは、メインプロセスとその実行に関する
 
 #: ../../source/getting-productive/workflow/adaptive-case-management.rst:211
 msgid "A Case Map is divided into stages (in the sample above the stages are: Identification, Credit rating and Approval). Each stage defines a certain phase in the life cycle of a business process. A stage consists of processes (e.g. \"Collect personal data\"). The default flow (also known as the **happy path**) is from left to right and from top to bottom. If the last process of a stage has finished the flow continues on the stage to the right of the current stage. Stages typically have a name and icon. The idea is to reuse these icons in Workflow UIs and processes to give the end user a hint in which stage the current Business Case is."
-msgstr "ケースマップは、複数のステージ（上記の例では、本人確認、信用格付け、承認）に分けられます。各ステージは、ビジネスプロセスのライフサイクルにおける特定のフェーズを定義します。ステージはプロセス（例：「個人データの収集」）で構成されます。デフォルトのフロー（いわゆる**ハッピーパス** ）は、左から右、上から下の順になります。ステージの最後のプロセスが終了すると、フローは現在のステージの右側のステージに続きます。通常、ステージには名前とアイコンがあります。これらのアイコンをワークフロー UI やプロセスで再利用することで、エンドユーザーは現在のビジネスケースがどのステージにあるかを把握できます。"
+msgstr "ケースマップは、複数のステージ（上記の例では、本人確認、信用格付け、承認）に分けられます。各ステージは、ビジネスプロセスのライフサイクルにおける特定のフェーズを定義します。ステージはプロセス（例：「個人データの収集」）で構成されます。デフォルトのフロー（いわゆる **ハッピーパス** ）は、左から右、上から下の順になります。ステージの最後のプロセスが終了すると、フローは現在のステージの右側のステージに続きます。通常、ステージには名前とアイコンがあります。これらのアイコンをワークフロー UI やプロセスで再利用することで、エンドユーザーは現在のビジネスケースがどのステージにあるかを把握できます。"
 
 #: ../../source/getting-productive/workflow/adaptive-case-management.rst:223
 msgid "Besides processes a stage of a Case Map can contain Sidesteps. Sidesteps can be started manually by the workflow user during the ongoing Business Case. A typical Sidestep could be a process which aborts the business process (e.g., abort request). The use of Sidesteps can reduce the time spent on technical round trips, for modeling rare and costly edge cases."
@@ -13378,11 +13378,11 @@ msgstr "ビジネスケース"
 
 #: ../../source/getting-productive/workflow/case-task/business-case.rst:6
 msgid "Modern processes are loosely coupled and highly :ref:`adaptive <adaptive-case-management>`. Business processes can break out of the standard process flow and trigger asynchronous processes or send a :ref:`signal <signal-reference>` that starts various other processes. As every running process creates a new **Case**, it can get difficult for the workflow users to track the history and context of a **Task**."
-msgstr "最近のプロセスは疎結合で、高度 :ref:`アダプティブ<adaptive-case-management>` す。ビジネスプロセスは、標準的なプロセスフローだけでなく、非同期プロセスをトリガーしたり :ref:`シグナル<signal-reference>` を送信して他のさまざまなプロセスを開始したりすることができます。実行中のすべてのプロセスで新しい**ケース** が作成されるため、ワークフローユーザーが**タスク** の履歴とコンテキストを追跡するのは大変です。"
+msgstr "最近のプロセスは疎結合で、高度に :ref:`アダプティブ <adaptive-case-management>` です。ビジネスプロセスは、標準的なプロセスフローから外れて非同期プロセスをトリガーしたり、:ref:`シグナル <signal-reference>` を送信してさまざまな他のプロセスを開始したりすることができます。実行中のすべてのプロセスで新しい **ケース** が作成されるため、ワークフローユーザーが **タスク** の履歴とコンテキストを追跡するのは困難になることがあります。"
 
 #: ../../source/getting-productive/workflow/case-task/business-case.rst:13
 msgid "To clarify the workflow view, multiple **Cases** can be attached to a single **Business Case**. :ref:`Triggered <process-element-start-request-trigger-tab>` or :ref:`signaled <process-element-signal-start-tab-signal>` process-starts define in their inscription whether the started **Case** should be attached to the **Business Case** of the calling **Case**. Moreover, any **Case** can be attached to a **Business Case** using the API. If a case map is started, a **Business Case** is automatically created. See :ref:`casemap-execution`."
-msgstr "ワークフローを分かりやすく表示するため、複数の **ケース** を 1つの **ビジネスケース** に接続できます。:ref:`Triggered <process-element-start-request-trigger-tab>` または :ref:`signaled <process-element-signal-start-tab-signal>` プロセス開始要素は、そのインスクリプション内で、開始された **ケース** を呼び出し元の **ケース** の **ビジネスケース** に接続すべきかどうかを定義します。さらに、API を使用して、任意の **ケース** を **ビジネスケース** に接続できます。ケースマップが開始されると、自動的に **ビジネスケース** が作成されます。「 :ref:`casemap-execution` 」を参照してください。"
+msgstr "ワークフロービューを分かりやすくするため、複数の **ケース** を 1 つの **ビジネスケース** に接続できます。:ref:`トリガー <process-element-start-request-trigger-tab>` または :ref:`シグナル <process-element-signal-start-tab-signal>` によるプロセス開始要素は、開始される **ケース** を呼び出し元の **ケース** の **ビジネスケース** に接続するかどうかを、そのインスクリプションで定義します。さらに、API を使用して、任意の **ケース** を **ビジネスケース** に接続できます。ケースマップが開始されると、**ビジネスケース** が自動的に作成されます。詳細は :ref:`casemap-execution` を参照してください。"
 
 #: ../../source/getting-productive/workflow/case-task/cases-and-tasks.rst:3
 msgid "Cases and Tasks"
@@ -13398,7 +13398,7 @@ msgstr "ケースとタスクの多言語の名前と説明"
 
 #: ../../source/getting-productive/workflow/case-task/cases-and-tasks.rst:23
 msgid "You can define the name and description of a :ref:`case <process-element-tab-case>` or :ref:`task <process-element-tab-task>` using multilingual texts from the CMS. Because of performance and system database space reasons, name and description are only stored in the configured workflow languages and not for every language available in the current CMS. Configure available Workflow languages using :ref:`Security System <engine-cockpit-security-system-detail>` in the :ref:`Engine Cockpit <engine-cockpit>` or, for the Designer, in the :ref:`Language Settings <language-settings>`."
-msgstr "CMS の多言語テキストを使用して、 :ref:`ケース<process-element-tab-case>`  :ref:`タスク<process-element-tab-task>` 名前と説明を定義できます。パフォーマンスとシステムデータベース容量の理由から、名前と説明は設定されたワークフロー言語にのみ保存され、現在の CMS で利用可能なすべての言語には保存されません。利用可能なワークフロー言語の設定は :ref:`エンジンコックピット<engine-cockpit>` の :ref:`セキュリティシステム<engine-cockpit-security-system-detail>` またはデザイナーの :ref:`言語設定<language-settings>` で行います。"
+msgstr "CMS の多言語テキストを使用して、:ref:`ケース <process-element-tab-case>` または :ref:`タスク <process-element-tab-task>` の名前と説明を定義できます。パフォーマンスとシステムデータベースの容量の理由から、名前と説明は設定されたワークフロー言語にのみ保存され、現在の CMS で利用可能なすべての言語には保存されません。利用可能なワークフロー言語は、:ref:`エンジンコックピット <engine-cockpit>` の :ref:`セキュリティシステム <engine-cockpit-security-system-detail>` で設定するか、デザイナーの場合は :ref:`言語設定 <language-settings>` で設定します。"
 
 #: ../../source/getting-productive/workflow/case-task/cases-and-tasks.rst:33
 msgid "An end user sees the name and description of a case or task in his preferred language if that language is a supported workflow language. If not, the default workflow language is used. This same language is used when searching for and sorting the names and descriptions of cases and tasks."
@@ -13496,7 +13496,7 @@ msgstr "orderAmount - ケースに関連付けられた注文の金額"
 
 #: ../../source/getting-productive/workflow/case-task/custom-fields.rst:17
 msgid "The :ref:`developer workflow UI <dev-workflow-ui>` and the :ref:`Portal application <portal-guide>` will display custom fields on their task and case detail pages. In the :ref:`Portal application <portal-guide>`, custom fields can also be added as additional columns in :ref:`task <dev-workflow-ui-task-details>` and :ref:`case <dev-workflow-ui-case-details>` lists, as well as for filtering task- and case lists in dashboards. You can also use custom fields to search for task and cases."
-msgstr ":ref:`開発者ワークフロー UI <dev-workflow-ui>` :ref:`ポータルアプリケーション<portal-guide>` タスクとケースの詳細ページに、カスタムフィールドが表示されます。 :ref:`ポータルアプリケーション<portal-guide>` では、カスタムフィールドを :ref:`タスク<dev-workflow-ui-task-details>` リスト :ref:`ケース<dev-workflow-ui-case-details>` ストの追加列として追加し、ダッシュボードでタスクリストやケースリストをフィルタリングできます。また、カスタムフィールドを使用して、タスクやケースを検索できます。"
+msgstr ":ref:`開発者ワークフロー UI <dev-workflow-ui>` と :ref:`ポータルアプリケーション <portal-guide>` のタスクとケースの詳細ページに、カスタムフィールドが表示されます。:ref:`ポータルアプリケーション <portal-guide>` では、カスタムフィールドを :ref:`タスク <dev-workflow-ui-task-details>` リストおよび :ref:`ケース <dev-workflow-ui-case-details>` リストの追加列として表示できるほか、ダッシュボードでタスクやケースのリストをフィルタリングする際にも使用できます。また、カスタムフィールドを使用してタスクやケースを検索することもできます。"
 
 #: ../../source/getting-productive/workflow/case-task/custom-fields.rst:26
 msgid "Meta Information"
@@ -13747,7 +13747,7 @@ msgstr "タスクの状態"
 #: ../../source/getting-productive/workflow/case-task/states.rst:183
 #: ../../source/reference/data/index.rst:78
 msgid "Persistent"
-msgstr "Persistent"
+msgstr "永続"
 
 #: ../../source/getting-productive/workflow/case-task/states.rst:30
 #: ../../source/getting-productive/workflow/case-task/states.rst:49
@@ -14132,7 +14132,7 @@ msgstr "CMS の構造"
 
 #: ../../source/getting-productive/workflow/notification.rst:110
 msgid "The system CMS is in (:file:`[engineDir]/system/cms`). Here is an example CMS with a :code:`Default` template for the `mail` channel."
-msgstr "システムの CMS は :file:`[エンジンのディレクトリ]/system/cms` にあります。以下は `メール`チャネルの :code:`Default` テンプレートを持つ CMS の例です。"
+msgstr "システムの CMS は :file:`[エンジンのディレクトリ]/system/cms` にあります。以下は `mail` チャネルの :code:`Default` テンプレートを持つ CMS の例です。"
 
 #: ../../source/getting-productive/workflow/notification.rst:138
 msgid "Dynamic Macros"
@@ -14482,11 +14482,11 @@ msgstr "ケース"
 
 #: ../../source/glossary/glossary.rst:19
 msgid "A Case is one concrete instance of a :ref:`Process <glossar-process>`. It must not necessarily run through all :ref:`Steps <glossar-step>` of a :ref:`Process <glossar-process>`. A :ref:`Process <glossar-process>` may define a different handling for different Cases depending on the information of a Case. For example by using the :ref:`Alternative Element <process-element-alternative>`."
-msgstr "ケースは、 :ref:`プロセス<glossar-process>` の 1 つの具体的なインスタンスです。必ずしも :ref:`プロセス<glossar-process>` すべて :ref:`ステップ<glossar-step>` わたって実行される必要はありません :ref:`プロセス<glossar-process>` 、ケースの情報に従って、さまざまなケースのさまざまな処理を定義できます。例えば :ref:`代替要素<process-element-alternative>` 使用します。"
+msgstr "ケースは、:ref:`プロセス<glossar-process>` の 1 つの具体的なインスタンスです。必ずしも :ref:`プロセス<glossar-process>` のすべての :ref:`ステップ<glossar-step>` にわたって実行される必要はありません。:ref:`プロセス<glossar-process>` は、ケースの情報に応じて、さまざまなケースの処理方法を定義できます。例えば、:ref:`代替要素<process-element-alternative>` を使用します。"
 
 #: ../../source/glossary/glossary.rst:27
 msgid "A Case holds the information used to carry out the :ref:`Process <glossar-process>`. This is on the one hand information about the Case like the current position in the :ref:`Process <glossar-process>`. On the other hand this is information collected during the Case, which is passed from one :ref:`Step <glossar-step>` to the next in the form of the :ref:`Process Data <glossar-process-data>`"
-msgstr "ケースは、 :ref:`プロセス<glossar-process>` を実行するのに使用される情報を保持します。例えば :ref:`プロセス<glossar-process>` 現在位置など、ケースについての情報です。他方で、ケース中に収集される情報があり :ref:`プロセスデータ<glossar-process-data>` 形で一つの :ref:`ステップ<glossar-step>` から次のステップに受け渡されます。"
+msgstr "ケースは、:ref:`プロセス<glossar-process>` を実行するために使用される情報を保持します。例えば、:ref:`プロセス<glossar-process>` の現在位置など、ケースに関する情報です。一方、ケース中に収集される情報があり、:ref:`プロセスデータ<glossar-process-data>` の形で、ある :ref:`ステップ<glossar-step>` から次のステップに受け渡されます。"
 
 #: ../../source/glossary/glossary.rst:36
 msgid "Connector"
@@ -14494,7 +14494,7 @@ msgstr "コネクター"
 
 #: ../../source/glossary/glossary.rst:37
 msgid "A Connector connects two :ref:`Steps <glossar-step>` of a :ref:`Process <glossar-process>`. This defines the sequence of these two steps."
-msgstr "コネクターは、 :ref:`プロセス<glossar-process>` の 2 つ :ref:`ステップ<glossar-step>` 接続し、これら 2 つのステップのシーケンスを定義します。"
+msgstr "コネクターは、:ref:`プロセス<glossar-process>` の 2 つの :ref:`ステップ<glossar-step>` を接続し、これら 2 つのステップの順序を定義します。"
 
 #: ../../source/glossary/glossary.rst:41
 msgid "HTML Dialog"
@@ -14510,11 +14510,11 @@ msgstr "レイアウト"
 
 #: ../../source/glossary/glossary.rst:47
 msgid "A Layout contains the main structure of an HTML page (e.g., a header, content and footer section). For :ref:`Web Pages <user-interface-web-page>` the layouts are defined in the :ref:`CMS <cms>`. For :ref:`HTML Dialogs <html-dialogs>` the layouts are defined in the webContent folder."
-msgstr "レイアウトには、HTML ページの主構造（ヘッダー、コンテンツ、フッターセクションなど）が格納されます :ref:`ウェブページ<user-interface-web-page>` レイアウトは :ref:`CMS <cms>` で定義されます :ref:`HTML ダイアログ<html-dialogs>` レイアウトは webContent フォルダーで定義されます。"
+msgstr "レイアウトには、HTML ページの主要な構造（ヘッダー、コンテンツ、フッターセクションなど）が含まれます。:ref:`ウェブページ<user-interface-web-page>` のレイアウトは、:ref:`CMS <cms>` で定義されます。:ref:`HTML ダイアログ<html-dialogs>` のレイアウトは、webContent フォルダーで定義されます。"
 
 #: ../../source/glossary/glossary.rst:56
 msgid "A Process is an abstract description how a group of :ref:`Cases <glossar-case>` will be handled. It consists of :ref:`Process Elements <glossar-process-elements>` connected with each other. Every time a Process is started, a :ref:`Case <glossar-case>` and a :ref:`Task <glossar-task>` is created."
-msgstr "プロセスは、 :ref:`ケース<glossar-case>` のグループの処理方法についての要約で、互いに接続され :ref:`プロセス要素<glossar-process-elements>` 構成されます。プロセスが開始されるたびに :ref:`ケース<glossar-case>`  :ref:`タスク<glossar-task>` が作成されます。"
+msgstr "プロセスは、:ref:`ケース<glossar-case>` のグループをどのように処理するかを示す抽象的な説明です。互いに接続された :ref:`プロセス要素<glossar-process-elements>` で構成されます。プロセスが開始されるたびに、:ref:`ケース<glossar-case>` と :ref:`タスク<glossar-task>` が作成されます。"
 
 #: ../../source/glossary/glossary.rst:65
 #: ../../source/reference/process/process-elements/process.rst:17
@@ -14523,11 +14523,11 @@ msgstr "プロセスデータ"
 
 #: ../../source/glossary/glossary.rst:66
 msgid "The Process Data is the data passed from one :ref:`Step <glossar-step>` to the next. It's represented by a data class used for the whole process. Even though every :ref:`Step <glossar-step>` can create a new instance of this data class to be passed to the next :ref:`Step <glossar-step>` it will always be an instance of the same data class."
-msgstr "プロセスデータは、一つ :ref:`ステップ<glossar-step>` ら次のステップに受け渡されるデータで、プロセス全体で使用されるデータクラスによって表されます。  :ref:`ステップ<glossar-step>` 次 :ref:`ステップ<glossar-step>` 受け渡すこのデータクラスの新しいインスタンスを作成できますが、常に同じデータクラスのインスタンスになります。"
+msgstr "プロセスデータは、ある :ref:`ステップ<glossar-step>` から次のステップに受け渡されるデータで、プロセス全体で使用されるデータクラスによって表されます。各 :ref:`ステップ<glossar-step>` は、次の :ref:`ステップ<glossar-step>` に受け渡すために、このデータクラスの新しいインスタンスを作成できますが、常に同じデータクラスのインスタンスになります。"
 
 #: ../../source/glossary/glossary.rst:76
 msgid "Process Elements are the bricks a process is built of. Ordered with :ref:`Connectors <glossar-connector>` they become the :ref:`Step <glossar-step>` of a :ref:`Process <glossar-process>`."
-msgstr "プロセス要素は、プロセスを構築するレンガです :ref:`コネクター<glossar-connector>` 順番に並べられたプロセス要素は、 :ref:`プロセス<glossar-process>`  :ref:`ステップ<glossar-step>` なります。"
+msgstr "プロセス要素は、プロセスを構築するレンガです。:ref:`コネクター<glossar-connector>` で順番に並べられたプロセス要素は、:ref:`プロセス<glossar-process>` の :ref:`ステップ<glossar-step>` となります。"
 
 #: ../../source/glossary/glossary.rst:81
 msgid "There are 3 groups of process elements."
@@ -14539,7 +14539,7 @@ msgstr "アクティビティは、スクリプトを実行したり、 :ref:`us
 
 #: ../../source/glossary/glossary.rst:86
 msgid "Gateways structure a :ref:`Process <glossar-process>`. For example a :ref:`Alternative <process-element-alternative>` decides which way a :ref:`Case <glossar-case>` runs through the :ref:`Process <glossar-process>`."
-msgstr "ゲートウェイは :ref:`プロセス<glossar-process>` を構築します。例えば :ref:`代替<process-element-alternative>` 、 :ref:`プロセス<glossar-process>` におけ :ref:`ケース<glossar-case>` 経路を決定します。"
+msgstr "ゲートウェイは :ref:`プロセス<glossar-process>` を構築します。例えば、:ref:`代替<process-element-alternative>` は、:ref:`プロセス<glossar-process>` における :ref:`ケース<glossar-case>` の経路を決定します。"
 
 #: ../../source/glossary/glossary.rst:92
 msgid "Events are notifications of things that happen outside the process."
@@ -14593,19 +14593,19 @@ msgstr "ステップ"
 
 #: ../../source/glossary/glossary.rst:140
 msgid "A :ref:`Process Element <glossar-process-elements>` placed in a :ref:`Process <glossar-process>` becomes a Step of this :ref:`Process <glossar-process>`. The :ref:`Connectors <glossar-connector>` define the order of the Steps in a :ref:`Process <glossar-process>`."
-msgstr ":ref:`プロセス<glossar-process>` に配置され :ref:`プロセス要素<glossar-process-elements>` 、その :ref:`プロセス<glossar-process>` のステップになります :ref:`コネクター<glossar-connector>`  :ref:`プロセス<glossar-process>` のステップの順序を定義します。"
+msgstr ":ref:`プロセス<glossar-process>` に配置された :ref:`プロセス要素<glossar-process-elements>` は、その :ref:`プロセス<glossar-process>` のステップになります。:ref:`コネクター<glossar-connector>` は、:ref:`プロセス<glossar-process>` のステップの順序を定義します。"
 
 #: ../../source/glossary/glossary.rst:149
 msgid "A Task is a unit of work which is indivisible. It has to be carried out by one user in one piece. If anything goes wrong during the execution of a task, we must return to the beginning of the task."
-msgstr "タスクは、分けられない作業単位です。1 つの部品内で 1 人のユーザーによって実行される必要があります。タスクの実行中に問題が発生した場合、タスクの最初に戻る必要があります。"
+msgstr "タスクは、分割できない作業単位です。1 人のユーザーがひとまとまりの作業として実行する必要があります。タスクの実行中に問題が発生した場合、タスクの最初に戻る必要があります。"
 
 #: ../../source/glossary/glossary.rst:153
 msgid "It's not possible to work on a :ref:`Case <glossar-case>` without a Task. Every time a new :ref:`Case <glossar-case>` is started a Task will be created. While working on a :ref:`Case <glossar-case>` / Task new Tasks can be created. This allows to interrupt the work on a :ref:`Case <glossar-case>` and to hand it over to another user if necessary."
-msgstr "タスクなしで、 :ref:`ケース<glossar-case>` で作業を行うことはできません。新し :ref:`ケース<glossar-case>` 開始されるたびに、タスクが作成されます :ref:`ケース<glossar-case>` タスクでの作業中に、新しいタスクを作成できます。これにより、必要に応じ :ref:`ケース<glossar-case>` の作業を中断し、他のユーザーに引き渡すことができます。"
+msgstr "タスクなしでは、:ref:`ケース<glossar-case>` で作業できません。新しい :ref:`ケース<glossar-case>` が開始されるたびに、タスクが作成されます。ケースまたはタスクで作業している間に、新しいタスクを作成できます。これにより、必要に応じて :ref:`ケース<glossar-case>` の作業を中断し、他のユーザーに引き渡すことができます。"
 
 #: ../../source/glossary/glossary.rst:160
 msgid "A Task consists of one or multiple :ref:`Steps <glossar-step>`. It begins for example with a :ref:`Request Start <process-element-start-request>` or a :ref:`Task Switch <process-element-task-switch-event>` Element. And ends for example with the next :ref:`Task Switch <process-element-task-switch-event>` Element or at the :ref:`Process End <process-element-process-end>`."
-msgstr "タスクは 1 つ以上の :ref:`ステップ<glossar-step>` で構成されます。例えば :ref:`リクエスト開始<process-element-start-request>` :ref:`タスクスイッチ<process-element-task-switch-event>` 素で開始し、次 :ref:`タスクスイッチ<process-element-task-switch-event>` 素や :ref:`プロセス終了<process-element-process-end>` で終了します。"
+msgstr "タスクは 1 つ以上の :ref:`ステップ<glossar-step>` で構成されます。例えば、:ref:`リクエスト開始<process-element-start-request>` または :ref:`タスクスイッチ<process-element-task-switch-event>` 要素で開始し、次の :ref:`タスクスイッチ<process-element-task-switch-event>` 要素または :ref:`プロセス終了<process-element-process-end>` で終了します。"
 
 #: ../../source/glossary/glossary.rst:168
 msgid "Tasks can be assigned to a specific User, a Role or to Everybody."
@@ -14787,7 +14787,7 @@ msgstr "コマンドの実行方法がわからない場合は、:ref:`コマン
 
 #: ../../source/market/index.rst:17
 msgid "If you want to browse the available extensions in more detail check our market website: `Axon Ivy Market <https://market.axonivy.com>`_"
-msgstr "利用可能な拡張子を詳細に閲覧したい場合は、当社の市場ウェブサイト:`Axon Ivy Market <https://market.axonivy.com>`"
+msgstr "利用可能な拡張機能を詳しく知りたい場合は、当社のマーケットのウェブサイトをご覧ください：`Axon Ivy Market <https://market.axonivy.com>`_"
 
 #: ../../source/market/index.rst:21
 msgid "Install a Local artifact"
@@ -14827,7 +14827,7 @@ msgstr "**Axon Ivy スマートワークフロー**"
 
 #: ../../source/market/index.rst:38
 msgid "`Smart Workflow <https://market.axonivy.com/smart-workflow>`__ brings AI directly into Axon Ivy, so developers can build, run, and improve AI agents inside existing Axon processes. It lets business workflows leverage large language models to understand natural language, make autonomous decisions, and adapt to changing requirements — all without heavy architectural changes."
-msgstr "`Smart Workflow <https://market.axonivy.com/smart-workflow>`     は、Axon Ivy に直接 AI をもたらすので、開発者は既存の Axon プロセス内で AI エージェントを構築、実行、改善することができます。 ビジネスワークフローは、自然言語を理解し、自律的な決定を下し、変化する要件に適応するために、大国語モデルを活用し、大幅な建築変化なしにあらゆるニーズに対応します."
+msgstr "`Smart Workflow <https://market.axonivy.com/smart-workflow>`__ は AI を Axon Ivy に直接組み込むため、開発者は既存の Axon プロセス内で AI エージェントを構築、実行、改善できます。これにより、ビジネスワークフローは大規模言語モデルを活用して、自然言語の理解、自律的な意思決定、変化する要件への適応が可能になります。いずれも、アーキテクチャを大幅に変更する必要はありません。"
 
 #: ../../source/market/index.rst:45
 msgid "**Axon Ivy IDP**"
@@ -14835,7 +14835,7 @@ msgstr "**Axon Ivy IDP**"
 
 #: ../../source/market/index.rst:46
 msgid "`Axon Ivy IDP <https://market.axonivy.com/idp-utils>`__ is an Intelligent Document Processing solution that automates the extraction, classification, and analysis of unstructured data. It streamlines document-intensive processes such as invoice management, claims processing, and customer onboarding using AI-powered OCR, handwriting text recognition (HTR), and machine learning algorithms to increase the accuracy and efficiency in data management."
-msgstr "`Axon Ivy IDP <https://market.axonivy.com/idp-utils>`    は、構造化されていないデータの抽出、分類、解析を自動化するインテリジェントなドキュメント処理ソリューションです。 請求書管理、クレーム処理、顧客オンボーディングなどの文書集中プロセスをAI搭載OCR、手書きテキスト認識(HTR)、機械学習アルゴリズムを合理化し、データ管理の精度と効率性を高めます."
+msgstr "`Axon Ivy IDP <https://market.axonivy.com/idp-utils>`__ は、非構造化データの抽出、分類、解析を自動化するインテリジェントドキュメント処理ソリューションです。AI 搭載の OCR、手書き文字認識（HTR）、機械学習アルゴリズムを活用して、請求書管理、クレーム処理、顧客オンボーディングなどの文書処理の多い業務を効率化し、データ管理の精度と効率を高めます。"
 
 #: ../../source/market/index.rst:57
 msgid "Demo Projects"
@@ -15504,7 +15504,7 @@ msgstr "動的な設定"
 #: ../../source/reference/configuration/dynamic-configs.rst:6
 #, python-brace-format
 msgid "Use dynamic expressions in your configurations to simplify post installation configurations for different runtime environments. To do so, add dynamic references to :ref:`variables` into properties or URIs. E.g., for an endpoint URI defined as :code:`${ivy.var.myVariable}/resource` the value of the variable called `myVariable`  will be injected at runtime into the URI."
-msgstr "設定に動的な式を使用して、異なる実行環境でのインストール後の設定を簡素化できます。そのためには、プロパティや URI に :ref:`variables` への動的参照を追加します。例えば、 :code:` ${ivy.var.myVariable}/resource` として定義されたエンドポイント URI に対して、`myVariable` という名前の変数の値が実行時に URI に注入されます。"
+msgstr "設定に動的な式を使用して、異なる実行環境でのインストール後の設定を簡素化できます。そのためには、プロパティや URI に :ref:`variables` への動的参照を追加します。例えば、:code:`${ivy.var.myVariable}/resource` として定義されたエンドポイント URI に対して、`myVariable` という名前の変数の値が実行時に URI に注入されます。"
 
 #: ../../source/reference/configuration/dynamic-configs.rst:12
 msgid "We provide a set of expressions you can use to refer to the currently running Axon Ivy Engine Application to simplify calls from an Axon Ivy process to its own backend."
@@ -15603,7 +15603,7 @@ msgstr "``Number``：number、integer、currency、percent"
 
 #: ../../source/reference/configuration/formats.rst:23
 msgid "``Time``, ``Date`` and ``DateTime``: short, medium, long, full"
-msgstr "Time``、``Date``、``DateTime``：short、medium、long、full"
+msgstr "``Time``、``Date``、``DateTime``：short、medium、long、full"
 
 #: ../../source/reference/configuration/formats.rst:29
 msgid "Formats are defined in :file:`config/formats.yaml` of your project. The following listing shows all available properties:"
@@ -16034,7 +16034,7 @@ msgstr "ロールのコンセプト"
 
 #: ../../source/reference/configuration/roles-users.rst:22
 msgid "The hierarchy of the roles is built upon the principle of specialization. Each child role specializes on its ancestor role(s), i.e., a role **Team A** always implicitly contains its ancestor role(s). The role **Everybody** is the root for all other roles; all other roles are more specialized than Everybody. In the figure below, a member user of role **Team A** also has the roles **Development** and **Everybody**."
-msgstr "ロールの階層は、特殊化の原則に基づいて構築されています。子ロールはそれぞれ、その先祖ロールを特殊化します。つまり、**Team A**というロールは常に暗黙的にその先祖ロールを含みます。**Everybody**というロールは他のすべてのロールのルートであり、他のすべてのロールはEverybodyよりも特殊化されています。下の図で**Team A**ロールのメンバーユーザーは、** Development**ロールと** Everybody**ロールも持っています。"
+msgstr "ロールの階層は、特殊化の原則に基づいて構築されています。子ロールはそれぞれ、その先祖ロールを特殊化します。つまり、**Team A** というロールは、常に暗黙的にその先祖ロールを含みます。**Everybody** というロールは他のすべてのロールのルートであり、他のすべてのロールは Everybody よりも特殊化されています。下の図で **Team A** ロールのメンバーユーザーは、**Development** ロールと **Everybody** ロールも持っています。"
 
 #: ../../source/reference/configuration/roles-users.rst:29
 msgid "A typical Axon Ivy Role tree might look like this:"
@@ -19882,7 +19882,7 @@ msgstr "列ブラウザ"
 
 #: ../../source/reference/process/process-elements/_tab-data-cache.rst:4
 msgid "On this tab you can configure the settings for data cache access or invalidation. See :ref:`process-element-tab-data-cache` for a more detailed description."
-msgstr "このタブでは、データキャッシュへのアクセスや無効化の設定を行うことができます。詳細な説明については、 :ref:`process-element-tab-data-cache` 」を参照してください。"
+msgstr "このタブでは、データキャッシュへのアクセスや無効化の設定を行うことができます。詳細な説明については、:ref:`process-element-tab-data-cache` を参照してください。"
 
 #: ../../source/reference/process/process-elements/database-activity.rst:144
 #: ../../source/reference/process/process-elements/error-boundary-event.rst:26
@@ -21769,7 +21769,7 @@ msgstr "Web サービス呼び出しアクティビティ"
 
 #: ../../source/reference/process/process-elements/web-service-call-activity.rst:6
 msgid "|image0| The *Web Service Call Activity* element is located in the *Activity* drawer of the process editor palette."
-msgstr "|image0| *Web サービス呼び出しアクティビティ*要素は、プロセスエディターパレットの *アクティビティ* ドロワーにあります。"
+msgstr "|image0| *Web サービス呼び出しアクティビティ* 要素は、プロセスエディターパレットの *アクティビティ* ドロワーにあります。"
 
 #: ../../source/reference/process/process-elements/web-service-call-activity.rst:12
 msgid "Using the Web Service Call Activity you can invoke Web Services."
