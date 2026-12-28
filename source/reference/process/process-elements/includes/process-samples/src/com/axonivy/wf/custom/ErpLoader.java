@@ -52,7 +52,7 @@ public class ErpLoader implements ProgramExecutor, ProgramEditorUi, ProgramIconD
         .action("ivyProjects.installMarketProduct")
             .label("Install Excel support")
             .icon("edit")
-            .extension("axonivy.vscode-designer-15-1")
+            .extension("axonivy.vscode-designer-14")
             .args("excel")
             .create()
         .items(List.of(
