@@ -8729,8 +8729,8 @@ msgid "Denial of Service (DoS) and Brute Force Attack Prevention"
 msgstr "サービス拒否（DoS）攻撃および総当たり攻撃の防止"
 
 #: ../../source/engine-guide/security/dos-brute-force-attack-prevention.rst:6
-msgid "`Web application firewalls (WAF) <https://en.wikipedia.org/wiki/Web_application_firewal>`_ or :ref:`reverse proxy servers <reverse-proxy>` prevent DoS and brute force attacks by default or by additional configurations."
-msgstr "`Web application firewalls (WAF) <https://ja.wikipedia.org/wiki/Web_application_firewal>`_ または :ref:`reverse proxy servers <reverse-proxy>` は、デフォルトで、または追加設定により、DoS 攻撃と総当たり攻撃を防ぎます。"
+msgid "`Web application firewalls (WAF) <https://en.wikipedia.org/wiki/Web_application_firewall>`_ or :ref:`reverse proxy servers <reverse-proxy>` prevent DoS and brute force attacks by default or by additional configurations."
+msgstr "`Webアプリケーションファイアウォール (WAF) <https://en.wikipedia.org/wiki/Web_application_firewall>`_ または :ref:`リバースプロキシサーバー <reverse-proxy>` は、DoS 攻撃と総当たり攻撃をデフォルトで、または追加設定によって防ぎます。"
 
 #: ../../source/engine-guide/security/dos-brute-force-attack-prevention.rst:10
 msgid "Rate Limits"
@@ -9015,6 +9015,7 @@ msgstr "Axon Ivy プロジェクトは、Maven Project Object Model（``pom.xml`
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:59
 msgid "However advanced Maven users can adjust this default configuration and use additional Maven plugins or dependencies in the pom.xml. But not all POM entries should be modified, some are required or limited in usage in Axon Ivy Projects:"
 msgstr "なお、Maven の上級ユーザーは、この初期設定を調整し、pom.xml で追加の Maven プラグインや依存関係を使用できます。ただし、すべての POM エントリを変更する必要はなく、Axon Ivy プロジェクトでは必須であったり、使用が制限されているものもあります。"
+
 #: ../../source/getting-productive/ci-testing/continuous-integration.rst:64
 msgid "``<groupId/>``\\ and ``<version/>``\\ Must be set in every Axon Ivy Project POM. It can not be inherited from a parent POM (even tough this is valid in plain Maven)."
 msgstr "``<groupId/>``\\および``<version/>``\\は、すべてのAxon IvyプロジェクトPOM 設定する必要があります。親POMから継承することはできません（プレーンなMavenでは有効です）。"
