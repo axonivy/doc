@@ -21472,7 +21472,7 @@ msgstr "この表で設定された値は情報提供のみで、このタスク
 
 #: ../../source/reference/process/process-elements/start.rst:283
 msgid "This is a post construct code block for the Task that is defined in this tab. The created Task is provided as variable called ``task`` (:ref:`process-element-tab-task`)."
-msgstr "このタブで定義されるタスクのポストコンストラクトコードブロックです。作成されたタスクは、という名前の変数として提供されます。詳細およびユースケースについては、:ref:`process-element-tab-task`\\ を参照してください。"
+msgstr "このタブで定義されるタスクのポストコンストラクトコードブロックです。作成されたタスクは、``task`` という名前の変数として提供されます（:ref:`process-element-tab-task`）。"
 
 #: ../../source/reference/process/process-elements/start.rst:290
 msgid "On this tab you can configure the Case created by this Start Request. See :ref:`process-element-tab-case` in the Common Tabs section."
