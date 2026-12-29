@@ -14786,7 +14786,7 @@ msgstr "タスクは、分割できない作業単位です。1 人のユーザ�
 
 #: ../../source/glossary/glossary.rst:153
 msgid "It's not possible to work on a :ref:`Case <glossar-case>` without a Task. Every time a new :ref:`Case <glossar-case>` is started a Task will be created. While working on a :ref:`Case <glossar-case>` / Task new Tasks can be created. This allows to interrupt the work on a :ref:`Case <glossar-case>` and to hand it over to another user if necessary."
-msgstr "タスクなしでは、:ref:`ケース<glossar-case>` で作業できません。新しい :ref:`ケース<glossar-case>` が開始されるたびに、タスクが作成されます。ケースまたはタスクで作業している間に、新しいタスクを作成できます。これにより、必要に応じて :ref:`ケース<glossar-case>` の作業を中断し、他のユーザーに引き渡すことができます。"
+msgstr "タスクなしでは、:ref:`ケース<glossar-case>` で作業できません。新しい :ref:`ケース<glossar-case>` が開始されるたびに、タスクが作成されます。:ref:`ケース<glossar-case>` またはタスクで作業している間に、新しいタスクを作成できます。これにより、必要に応じて :ref:`ケース<glossar-case>` の作業を中断し、他のユーザーに引き渡すことができます。"
 
 #: ../../source/glossary/glossary.rst:160
 msgid "A Task consists of one or multiple :ref:`Steps <glossar-step>`. It begins for example with a :ref:`Request Start <process-element-start-request>` or a :ref:`Task Switch <process-element-task-switch-event>` Element. And ends for example with the next :ref:`Task Switch <process-element-task-switch-event>` Element or at the :ref:`Process End <process-element-process-end>`."
