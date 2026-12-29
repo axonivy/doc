@@ -57,3 +57,43 @@ directory. The command now fails if you still provide it.
     # now
     ./EngineConfigCli migrate-engine --use-temp-config-dir /ivy
     ./EngineConfigCli migrate-engine /opt/ivy/old-engine
+
+Databases
+*********
+
+HSQLDB replaced by H2
+---------------------
+
+|tag-project-changed| |tag-ops-changed|
+
+The HSQLDB JDBC driver is no longer part of Axon Ivy. We ship the H2 JDBC driver
+instead. The in-memory system database of the :ref:`demo-mode` now uses H2 as
+well.
+
+If your project uses HSQLDB as :ref:`external database <database-configuration>`,
+for example for tests or demos, switch to H2 in the :file:`databases.yaml`:
+
+.. code:: yaml
+
+    # before
+    Databases:
+      myDb:
+        Url: jdbc:hsqldb:mem:myDb
+        Driver: org.hsqldb.jdbc.JDBCDriver
+
+    # now
+    Databases:
+      myDb:
+        Url: jdbc:h2:mem:myDb;DB_CLOSE_DELAY=-1
+        Driver: org.h2.Driver
+
+- Without :code:`DB_CLOSE_DELAY=-1`, H2 drops an in-memory database as soon as
+  its last connection is closed.
+- Check your SQL statements, because the SQL syntax of H2 differs from HSQLDB in
+  some details.
+- H2 cannot read the database files of HSQLDB. If you use a file-based HSQLDB
+  database, export your data and import it into the new database.
+
+If you have explicitly configured HSQLDB as system database in your
+:file:`ivy.yaml`, remove that configuration. The Axon Ivy Engine then uses its
+built-in in-memory system database.
