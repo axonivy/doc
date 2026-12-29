@@ -14,7 +14,7 @@ is then redirected to this Error Boundary Event element and continued
 from there. Within the follow up flow the process can handle the error
 by executing compensation steps or user activities.
 
-See the `Error Handling <#ivy.concepts.error.catch.boundary>`__ concept
+See the :ref:`Error Handling <error-handling>` concept
 for sample use cases.
 
 Inscription

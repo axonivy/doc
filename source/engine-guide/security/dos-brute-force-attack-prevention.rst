@@ -3,7 +3,7 @@
 Denial of Service (DoS) and Brute Force Attack Prevention
 =========================================================
 
-`Web application firewalls (WAF) <https://en.wikipedia.org/wiki/Web_application_firewal>`_ or :ref:`reverse proxy servers <reverse-proxy>` 
+`Web application firewalls (WAF) <https://en.wikipedia.org/wiki/Web_application_firewall>`_ or :ref:`reverse proxy servers <reverse-proxy>` 
 prevent DoS and brute force attacks by default or by additional configurations.
 
 Rate Limits
