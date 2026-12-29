@@ -22104,7 +22104,7 @@ msgstr "ここでは、タスクの優先度を選択します。"
 
 #: ../../source/reference/process/process-elements/web-service-process-start.rst:128
 msgid "This is a post construct code block for the Task that is defined in this tab. The created Task is provided as variable called Consult :ref:`process-element-tab-task` for details and use cases."
-msgstr "このタブで定義されるタスクのポストコンストラクトコードブロックです。作成されたタスクは、という名前の変数として提供されます。詳細およびユースケースについては、:ref:`process-element-tab-task`\\ を参照してください。"
+msgstr "このタブで定義されるタスクのポストコンストラクトコードブロックです。作成されたタスクは、``task`` という名前の変数として提供されます。詳細およびユースケースについては、:ref:`process-element-tab-task` を参照してください。"
 
 #: ../../source/reference/process/process-elements/web-service-process-start.rst:135
 msgid "On this tab you can configure the Case created by this Web Service Process Start. See :ref:`process-element-tab-case`."
