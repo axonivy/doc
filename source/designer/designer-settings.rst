@@ -8,7 +8,7 @@ This chapters covers the different VS Code settings the Axon Ivy Designer provid
 For a general introduction to VS Code settings, refer to :ref:`designer-basics-settings`.
 
 Open the settings UI to the **Workspace** settings by executing the command :code:`Preferences: Open Workspace Settings (UI)`
-and then search for :code:`@ext:axonivy.vscode-designer-14`.
+and then open Extensions > Axon Ivy.
 
 Alternatively, you can click the status bar and press :code:`Open Axon Ivy Settings`.
 
@@ -34,11 +34,11 @@ Run Engine In Debug Mode
 This setting enables remote debugging for the engine. It allows you to debug Java classes referenced in your projects.
 
 
-Release Train
-~~~~~~~~~~~~~~~~
-Advanced use only. This setting should be empty.
+Engine Version
+~~~~~~~~~~~~~~
+Advanced use only. This setting should be empty by default.
 
-Only set it, if you want to work with a specific extension or engine version, as described in :ref:`designer-advanced-setup`
+Only set it, if you want to work with a specific engine version, as described in :ref:`designer-advanced-setup`
 
 
 Engine URL

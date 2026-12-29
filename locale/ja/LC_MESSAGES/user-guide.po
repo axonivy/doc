@@ -25,12 +25,12 @@ msgid "Advanced Designer Setup"
 msgstr "高度なデザイナーセットアップ"
 
 #: ../../source/designer/advanced-project-setup.rst:7
-msgid "This chapter is only relevant if you want to set up your Designer extension with a non-default version. If you want to work with the newest default version of the Designer, you can skip this chapter and stick with the instructions provided in the :ref:`designer-installation` chapter."
-msgstr "この章は、デフォルトでないバージョンでデザイナーの拡張子を設定したい場合にのみ関連します。 デザイナーの最新バージョンで動作する場合、この章をスキップして、:ref:`designer-installation` 章で提供される指示に固執することができます."
+msgid "This chapter is only relevant if you want to use a non-default Designer extension or work with a custom Engine version. If you want to work with the newest default version of the Designer and Engine, you can skip this chapter and stick with the instructions provided in the :ref:`designer-installation` chapter."
+msgstr "この章は、標準以外の Designer 拡張機能を使う場合や、カスタム Engine バージョンで作業する場合にのみ関係します。Designer と Engine の最新の標準バージョンを使う場合は、この章をスキップして :ref:`designer-installation` の章の手順に従ってください。"
 
 #: ../../source/designer/advanced-project-setup.rst:11
-msgid "This chapter describes advanced setups where you want to use a specific version of the Engine or de Designer. The following paragraphs will walk you through the most common use cases and how to set them up."
-msgstr "この章では、エンジンやデ・デザイナーの特定のバージョンを使用したい高度なセットアップについて説明します。 次の段落は、最も一般的なユースケースとそれらを設定する方法を通してあなたを歩くでしょう."
+msgid "This chapter describes advanced setups for using a specific version of the Engine with your Designer. The following sections walk you through the most common use cases and explain how to set them up."
+msgstr "この章では、Designer で特定のバージョンの Engine を使うための高度な設定について説明します。以降のセクションでは、一般的なユースケースとその設定方法を紹介します。"
 
 #: ../../source/designer/advanced-project-setup.rst:14
 msgid "As described in the :ref:`Introduction <designer-guide-vscode>`, there are three pieces of software involved when you work with the Designer:"
@@ -45,7 +45,7 @@ msgid "VS Code Extension -- The Designer"
 msgstr "VSコードエクステンション -- デザイナー"
 
 #: ../../source/designer/advanced-project-setup.rst:18
-msgid "Axon Ivy Engine -- The engine"
+msgid "Axon Ivy Engine -- The Engine"
 msgstr "Axon Ivy Engine -- エンジン"
 
 #: ../../source/designer/advanced-project-setup.rst:20
@@ -53,82 +53,48 @@ msgid "VS Code itself is not controlled by Axon Ivy and has frequent releases. I
 msgstr "VSコード自体はAxon Ivyによって制御されず、頻繁なリリースがあります。 したがって、VSコードを最新の状態に保つことがパラマウントされます."
 
 #: ../../source/designer/advanced-project-setup.rst:22
-msgid "By default, when you install the Designer, you automatically install the newest version of the extension and VS Code will update the extension for you. At startup, the Designer will check if there is a newer engine version available and prompt you to download it before starting. This ensures that you always have an up-to-date Designer and a matching engine."
-msgstr "デフォルトでは、Designerをインストールすると、拡張機能の最新バージョンが自動的にインストールされ、VSコードは拡張機能を更新します。 スタートアップでは、新しいエンジンバージョンが利用可能なかどうかを確認し、起動する前にダウンロードするプロンプトが表示されます。 最新のデザイナーとマッチングエンジンを常に備えています."
+msgid "By default, when you install the Designer, you automatically install the newest version of the extension and VS Code will keep the extension up to date for you. At startup, the Designer will check if there is a newer Engine version available and prompt you to download it before starting. This ensures that you always have an up-to-date Designer and a matching Engine."
+msgstr "デフォルトでは、Designer をインストールすると拡張機能の最新バージョンもインストールされ、VS Code が拡張機能を最新の状態に保ちます。起動時に、Designer は新しい Engine バージョンが利用可能か確認し、起動前にダウンロードするよう促します。これにより、Designer と互換性のある Engine を常に最新の状態で使用できます。"
 
 #: ../../source/designer/advanced-project-setup.rst:28
-msgid "Use case 1 : Work with an older Axon Ivy Engine version"
-msgstr "ユースケース1:古いアクソンアイビーエンジンバージョンで動作する"
+msgid "Work with an older Axon Ivy Designer"
+msgstr "古い Axon Ivy Designer を使用する"
 
 #: ../../source/designer/advanced-project-setup.rst:29
-msgid "Maybe you need to stick to an older version of the engine, because you need to replicate your production environment which does not use the most recent engine version."
-msgstr "多分あなたがエンジンの古いバージョンに固執する必要があります, あなたは、最新のエンジンバージョンを使用しないあなたの生産環境を複製する必要がありますので、."
+msgid "You may need to use an older Designer version to replicate a production environment that does not use the latest version."
+msgstr "最新バージョンを使用していない本番環境を再現するために、古い Designer バージョンが必要になる場合があります。"
 
 #: ../../source/designer/advanced-project-setup.rst:31
-msgid "For example, lets say you want to stay on the specific engine version :code:`14.0.2`, but we have released newer versions already. To stick with version :code:`14.0.2`, you can configure the :code:`axonivy.engine.releaseTrain` setting to :code:`14.0.2`. This tells the Designer to download exactly this version of the engine and use it on startup."
-msgstr "たとえば、特定のエンジンバージョン :code:`14.0.2` に滞在したいとしましょうが、既に新しいバージョンをリリースしました。 バージョン :code:`14.0.2` に固執するには、 :code:`axonivy.engine.releaseTrain` 設定を :code:`14.0.2` に設定することができます。 このバージョンのエンジンを正確にダウンロードし、起動時に使うためにデザイナーに指示します."
+msgid "For example, let's say you want to stay on a specific version, :code:`14.0.3`, even though newer versions have been released. To stick with version :code:`14.0.3`, you can install a specific version of the Designer."
+msgstr "たとえば、新しいバージョンがリリースされていても、特定のバージョン :code:`14.0.3` を使い続けたいとします。バージョン :code:`14.0.3` を使い続けるには、Designer の特定のバージョンをインストールします。"
 
-#: ../../source/designer/advanced-project-setup.rst:36
-msgid "The Designer might informs you on each startup that a newer engine version is available. Ignore those prompts as long as you work on the older engine version."
-msgstr "デザイナーは、新しいエンジンバージョンが利用可能になった各スタートアップに通知する場合があります。 古いエンジンバージョンで動作する限り、それらのプロンプトを無視します."
+#: ../../source/designer/advanced-project-setup.rst:34
+msgid "Disable the Designer extension auto-update"
+msgstr "Designer 拡張機能の自動更新を無効にする"
 
-#: ../../source/designer/advanced-project-setup.rst:39
-msgid "Fixing the engine version does not automatically fix the Designer extension version. The Designer can specify a minimum patch version, should it become necessary to enforce a minimum version of the engine in order to work properly."
-msgstr "エンジンバージョンの修正は、Designer拡張バージョンを自動的に修正しません。 Designer は、最小限のパッチバージョンを指定できます。エンジンの最小バージョンを適切に機能させるために必要になります."
+#: ../../source/designer/advanced-project-setup.rst:35
+msgid "Install extension version :code:`14.0.3` via :code:`Install Specific Version...` or by executing the command :code:`Extensions: Install Specific Version of Extension...`"
+msgstr ":code:`Install Specific Version...` を使うか、コマンド :code:`Extensions: Install Specific Version of Extension...` を実行して、拡張機能のバージョン :code:`14.0.3` をインストールします。"
 
-#: ../../source/designer/advanced-project-setup.rst:42
-msgid "If you happen to have a too old engine version specified in :code:`axonivy.engine.releaseTrain`, the Designer will inform you that it is not compatible with that old engine version anymore."
-msgstr ":code:`axonivy.engine.releaseTrain` で指定された古いエンジンバージョンがまだある場合は、その古いエンジンバージョンと互換性がないことを通知します."
+#: ../../source/designer/advanced-project-setup.rst:37
+msgid "The Designer will automatically download the newest compatible Engine version and use it on startup."
+msgstr "Designer は互換性のある最新の Engine バージョンを自動的にダウンロードし、起動時に使用します。"
 
-#: ../../source/designer/advanced-project-setup.rst:44
-msgid "To solve this, you will have to manually install an older version of the Designer extension."
-msgstr "これを解決するには、Designer拡張の古いバージョンを手動でインストールする必要があります."
+#: ../../source/designer/advanced-project-setup.rst:40
+msgid "The Designer might inform you at each startup that a newer Engine version is available. Ignore those prompts as long as you work on the older Engine version."
+msgstr "起動のたびに、新しい Engine バージョンが利用可能であることを Designer が通知する場合があります。古い Engine バージョンを使っている間は、その通知を無視してください。"
+
+#: ../../source/designer/advanced-project-setup.rst:45
+msgid "Set a custom Engine version different from the Extensions default"
+msgstr "拡張機能の標準とは異なるカスタム Engine バージョンを設定する"
 
 #: ../../source/designer/advanced-project-setup.rst:46
-#: ../../source/designer/advanced-project-setup.rst:63
-msgid "Run the command :code:`Extensions: Install Specific Version of Extension...`"
-msgstr "コマンドを実行する :code:`拡張子: 拡張子の特定のバージョンをインストール...`"
-
-#: ../../source/designer/advanced-project-setup.rst:47
-#: ../../source/designer/advanced-project-setup.rst:64
-msgid "Enter :code:`Axon Ivy PRO Designer 14`"
-msgstr ":code:`Axon Ivy PRO Designer 14` を入力します"
+msgid "Apart from installing a specific Designer version and using its default, you can also use a specific Engine version."
+msgstr "特定の Designer バージョンをインストールしてその標準設定を使うだけでなく、特定の Engine バージョンを使うこともできます。"
 
 #: ../../source/designer/advanced-project-setup.rst:48
-msgid "Choose the version one below the currently installed version"
-msgstr "現在インストールされているバージョンより1つ前のバージョンを選択します"
-
-#: ../../source/designer/advanced-project-setup.rst:52
-msgid "Use case 2 : Work with a milestone release"
-msgstr "ユースケース2:マイルストーンリリースで作業"
-
-#: ../../source/designer/advanced-project-setup.rst:53
-msgid "Milestone releases are snapshots of the current development versions. They allow you to work with new features, but at the same time offer you a stable Designer and engine version that does not change. Refer to this `blogpost <https://community.axonivy.com/d/1319-part-2-developing-in-vs-code-with-a-milestone-release>`_ for a tutorial on how to set it up."
-msgstr "マイルストーンリリースは、現在の開発バージョンのスナップショットです。 それらはあなたが新しい機能を使うことを可能にしますが、同時に変更しない安定したデザイナーおよびエンジン版を提供します。 この `blogpost <https://community.axonivy.com/d/1319-part-2-developing-in-vs-code-with-a-milestone-release>`  を参考にしてください."
-
-#: ../../source/designer/advanced-project-setup.rst:57
-msgid "In short, to work with a specific milestone, for example milestone 34:"
-msgstr "要するに、マイルストーン34などの特定のマイルストーンで動作します"
-
-#: ../../source/designer/advanced-project-setup.rst:59
-msgid "Configure the settings :code:`axonivy.engine.releaseTrain` to :code:`milestone`"
-msgstr "設定 :code:`axonivy.engine.releaseTrain` を :code:`milestone` に設定します"
-
-#: ../../source/designer/advanced-project-setup.rst:61
-msgid "There might pop up a warning that your extension version is not a milestone version and there is a mismatch."
-msgstr "エクステンションバージョンがマイルストーンバージョンではないという警告がポップアップし、ミスマッチがある可能性があります."
-
-#: ../../source/designer/advanced-project-setup.rst:65
-msgid "Choose the version :code:`14.0.34` where the 34 stands for milestone 34"
-msgstr ":code:`14.0.34` バージョンを選択し、34はマイルストーン34を表します"
-
-#: ../../source/designer/advanced-project-setup.rst:66
-msgid "Run the command :code:`Developer: Reload Window` if not prompted"
-msgstr "コマンドを実行する :code:`Developer: プロンプトが表示されていない場合は、Reload Window`"
-
-#: ../../source/designer/advanced-project-setup.rst:68
-msgid "The Designer will not most likely start to download the milestone 34 engine. After the download, you will again be asked to restart the window."
-msgstr "設計者は、マイルストーン34エンジンをダウンロードし始める可能性がほとんどありません。 ダウンロード後、再びウィンドウを再起動するように求められます."
+msgid "To do so, execute the command :code:`Axon Ivy: Configure Engine version`. You can specify either an Engine version in format :code:`<MAJOR>.<MINOR>.<PATCH>` or point to a directory where you have a locally running engine. The command will inform you if your desired engine version you type in is not compatible with the installed Designer version."
+msgstr "その場合は、コマンド :code:`Axon Ivy: Configure Engine version` を実行します。形式 :code:`<MAJOR>.<MINOR>.<PATCH>` で Engine バージョンを指定するか、ローカルで実行中の Engine があるディレクトリを指定できます。入力した Engine バージョンがインストール済みの Designer バージョンと互換性がない場合、コマンドが通知します。"
 
 #: ../../source/designer/ai-development.rst:2
 msgid "AI-assisted development"
@@ -223,6 +189,7 @@ msgid "The copilot chat is the best default integrated AI harness. However, you 
 msgstr "Copilot Chat は、統合 AI 環境として最適な既定の選択肢です。ただし、Claude Code や Copilot CLI など、任意のサードパーティ製環境も使用できます。サードパーティ製環境で Ivy の開発機能を利用するには、ツールを提供するための `MCP <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/mcp/mcp.md>`_ を設定し、`skills <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/skills/skills.md>`_ もインストールする必要があります。"
 
 #: ../../source/designer/commands/index.rst:4
+#: ../../source/engine-guide/reference/engine-config-cli.rst:19
 msgid "Commands"
 msgstr "コマンド"
 
@@ -1171,8 +1138,8 @@ msgid "For a general introduction to VS Code settings, refer to :ref:`designer-b
 msgstr "VS Code 設定の一般的な説明については :ref:`designer-basics-settings` を参照してください。"
 
 #: ../../source/designer/designer-settings.rst:10
-msgid "Open the settings UI to the **Workspace** settings by executing the command :code:`Preferences: Open Workspace Settings (UI)` and then search for :code:`@ext:axonivy.vscode-designer-14`."
-msgstr ":code:` コマンドを実行することで、設定 UI を :code:` に設定します。 設定: ` を開き、:code:` @ext:axonivy.vscode-designer-14` を検索します."
+msgid "Open the settings UI to the **Workspace** settings by executing the command :code:`Preferences: Open Workspace Settings (UI)` and then open Extensions > Axon Ivy."
+msgstr "コマンド :code:`Preferences: Open Workspace Settings (UI)` を実行して設定 UI の **Workspace** 設定を開き、次に Extensions > Axon Ivy を開きます。"
 
 #: ../../source/designer/designer-settings.rst:13
 msgid "Alternatively, you can click the status bar and press :code:`Open Axon Ivy Settings`."
@@ -1207,16 +1174,16 @@ msgid "This setting enables remote debugging for the engine. It allows you to de
 msgstr "この設定を有効にすると、エンジンのリモートデバッグが可能になり、プロジェクトで参照されている Java クラスをデバッグできます。"
 
 #: ../../source/designer/designer-settings.rst:38
-msgid "Release Train"
-msgstr "リリース系列"
+msgid "Engine Version"
+msgstr "Engine バージョン"
 
 #: ../../source/designer/designer-settings.rst:39
-msgid "Advanced use only. This setting should be empty."
-msgstr "高度な使用のみ. この設定は空でなければなりません."
+msgid "Advanced use only. This setting should be empty by default."
+msgstr "上級者向けです。この設定はデフォルトでは空にしてください。"
 
 #: ../../source/designer/designer-settings.rst:41
-msgid "Only set it, if you want to work with a specific extension or engine version, as described in :ref:`designer-advanced-setup`"
-msgstr ":ref:`designer-advanced-setup` で説明されているように、特定の拡張子またはエンジンバージョンで動作する場合のみ、設定します"
+msgid "Only set it, if you want to work with a specific engine version, as described in :ref:`designer-advanced-setup`"
+msgstr ":ref:`designer-advanced-setup` で説明されているように、特定の Engine バージョンを使う場合にのみ設定してください。"
 
 #: ../../source/designer/designer-settings.rst:45
 msgid "Engine URL"
@@ -1610,26 +1577,30 @@ msgid "This guide covers all aspects of the **Axon Ivy Designer**."
 msgstr "このガイドでは、**Axon Ivy Designer** のあらゆる側面を説明します。"
 
 #: ../../source/designer/index.rst:8
-msgid "Starting from version 14, the Axon Ivy Designer is provided as a `VS Code extension <https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-14>`_. This combines the general strengths of the Visual Studio Code IDE with the specific functionality of the Axon Ivy Designer."
-msgstr "バージョン 14 以降、Axon Ivy Designer は `VS Code 拡張機能 <https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-14>`_ として提供されています。Visual Studio Code IDE の幅広い機能と、Axon Ivy Designer 固有の機能を組み合わせて利用できます。"
+msgid "Starting from LTS version 14, the Axon Ivy Designer is provided as a `VS Code extension <https://marketplace.visualstudio.com>`_. This combines the general strengths of the Visual Studio Code IDE with the specific functionality of the Axon Ivy Designer."
+msgstr "LTS バージョン 14 以降、Axon Ivy Designer は `VS Code 拡張機能 <https://marketplace.visualstudio.com>`_ として提供されています。Visual Studio Code IDE の一般的な強みと Axon Ivy Designer 固有の機能を組み合わせています。"
 
 #: ../../source/designer/index.rst:13
+msgid "Each release has its own extension, e.g. LTS 14 uses \"Axon Ivy PRO Designer 14\", while a LE 15.1 uses \"Axon Ivy PRO Designer 15.1\""
+msgstr "各リリースには専用の拡張機能があります。たとえば、LTS 14 では \"Axon Ivy PRO Designer 14\"、LE 15.1 では \"Axon Ivy PRO Designer 15.1\" を使用します。"
+
+#: ../../source/designer/index.rst:15
 msgid "In the following, we refer to the Axon Ivy Designer simply as the Designer."
 msgstr "以下では、Axon Ivy Designer を Designer として紹介します."
 
-#: ../../source/designer/index.rst:15
+#: ../../source/designer/index.rst:17
 msgid "This means that the Designer setup consists of three parts:"
 msgstr "つまり、デザイナーのセットアップは3つの部分で構成されます"
 
-#: ../../source/designer/index.rst:17
+#: ../../source/designer/index.rst:19
 msgid "**VS Code IDE** - Managed independently of Axon Ivy. The platform where the Designer runs in."
 msgstr "**VSコードIDE** - Axon Ivyの独立して管理。 デザイナーが実行するプラットフォーム."
 
-#: ../../source/designer/index.rst:18
-msgid "**The VS Code extension \"Axon Ivy PRO Designer 14\"** - The Designer itself, supplied and managed by Axon Ivy, runs within VS Code. It provides the UI for the user to manage, draw and visualize Axon Ivy processes."
-msgstr "**VSコード拡張子 \"Axon Ivy PRO Designer 14\"** - デザイナー自身、Axon Ivyによって供給および管理され、VSコード内で動作します。 ユーザーがAxon Ivyプロセスを管理、描画、視覚化するためのUIを提供します."
+#: ../../source/designer/index.rst:20
+msgid "**The VS Code extension \"Axon Ivy PRO Designer\"** - The Designer itself, supplied and managed by Axon Ivy, runs within VS Code. It provides the UI for the user to manage, draw and visualize Axon Ivy processes."
+msgstr "**VS Code 拡張機能 \"Axon Ivy PRO Designer\"** - Axon Ivy が提供および管理する Designer 本体は、VS Code 内で動作します。ユーザーが Axon Ivy プロセスを管理、作成、視覚化するための UI を提供します。"
 
-#: ../../source/designer/index.rst:19
+#: ../../source/designer/index.rst:21
 msgid "**The Axon Ivy Engine** - Supplied by Axon Ivy, independent from the Designer. Is by default installed automatically by the Designer extension. Refer to :ref:`engine-guide` for more information about the engine. For more advanced setups with specific engine versions, refer to :ref:`designer-advanced-setup`"
 msgstr "**Axon Ivy Engine** - Axon Ivy が提供し、Designer とは独立しています。デフォルトでは Designer 拡張によって自動的にインストールされます。エンジンの詳細については :ref:`engine-guide` を参照してください。特定のエンジンバージョンを使った高度な設定については :ref:`designer-advanced-setup` を参照してください。"
 
@@ -1913,118 +1884,118 @@ msgid "Start VS Code."
 msgstr "VS Code を起動します。"
 
 #: ../../source/designer/installation/index.rst:15
-msgid "Install the `Axon Ivy Designer Extension <https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-14>`_ from the VS Code Marketplace. Search for \"Axon Ivy PRO Designer 14\" in the Extensions view and click :guilabel:`Install`. See `VS Code Extensions <https://code.visualstudio.com/docs/configure/extensions/extensions>`_ for more information about installing and managing extensions."
-msgstr "VS Code Marketplace から `Axon Ivy Designer 拡張機能 <https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-14>`_ をインストールします。Extensions ビューで \"Axon Ivy PRO Designer 14\" を検索し、:guilabel:`Install` をクリックします。拡張機能のインストールと管理について詳しくは、`VS Code 拡張機能 <https://code.visualstudio.com/docs/configure/extensions/extensions>`_ を参照してください。"
+msgid "Install the Axon Ivy Designer Extension from the VS Code Marketplace. Search for \"Axon Ivy PRO Designer\" in the Extensions view and click :guilabel:`Install`. See `VS Code Extensions <https://code.visualstudio.com/docs/configure/extensions/extensions>`_ for more information about installing and managing extensions."
+msgstr "VS Code Marketplace から Axon Ivy Designer Extension をインストールします。Extensions ビューで \"Axon Ivy PRO Designer\" を検索し、:guilabel:`インストール` をクリックします。拡張機能のインストールと管理について詳しくは、`VS Code 拡張機能 <https://code.visualstudio.com/docs/configure/extensions/extensions>`_ を参照してください。"
 
-#: ../../source/designer/installation/index.rst:21
+#: ../../source/designer/installation/index.rst:18
 msgid "If you are new to the Axon Ivy platform, start with :ref:`getting-productive` to learn about the functionality of Axon Ivy."
 msgstr "Axon Ivyプラットフォームに新しい場合は、Axon Ivyの機能について学ぶために :ref:`getting-productive` から始めましょう."
 
-#: ../../source/designer/installation/index.rst:24
+#: ../../source/designer/installation/index.rst:21
 msgid "Notes & Tips"
 msgstr "ノート&ヒント"
 
-#: ../../source/designer/installation/index.rst:25
+#: ../../source/designer/installation/index.rst:22
 msgid "Keep VS Code up-to-date. VS Code itself has weekly releases and will often prompt you to update. Not doing so might break the Extensions functionality."
 msgstr "VSコードを最新の状態に保ちます。 VSシリーズ コード自体は毎週リリースされ、頻繁に更新するように促します。 そのため、エクステンションの機能が壊れる可能性があります."
 
-#: ../../source/designer/installation/index.rst:26
+#: ../../source/designer/installation/index.rst:23
 msgid "VS Code will take care of updating the extensions automatically. You don't have to configure or update extension versions unless you want to work with a specific version as described in :ref:`designer-advanced-setup`."
 msgstr "VSコードは、エクステンションを自動的に更新するのに役立ちます。 :ref:`designer-advanced-setup` で記述されている特定のバージョンで動作したいと思う場合を除き、拡張バージョンの設定や更新する必要はありません."
 
-#: ../../source/designer/installation/index.rst:27
+#: ../../source/designer/installation/index.rst:24
 msgid "The Axon Ivy extension automatically installs the necessary Java and Maven extensions. They are also kept up-to-date by VS Code. Those extensions are needed for the Axon Ivy extension to work properly. This means that, apart from having a working Java and Maven installation on your system as described in the :ref:`designer-install-comprehensive-requirements`, you don't have to install any other VS Code extensions apart from the Axon Ivy extension itself."
 msgstr "Axon Ivyエクステンションは、必要なJavaとMavenエクステンションを自動的にインストールします。 また、VSコードで最新の状態を維持しています。 Axon Ivy 拡張機能では、Axon Ivy 拡張機能が正常に動作する必要があります。 これは、 :ref:`designer-install-comprehensive-requirements` で記述されているように、システムにJavaとMavenのインストールを動作させることとは別に、Axon Ivyエクステンション自体とは異なるVSコードの拡張子をインストールする必要はありません."
 
-#: ../../source/designer/installation/index.rst:32
+#: ../../source/designer/installation/index.rst:29
 msgid "Designer System Requirements"
 msgstr "Designer のシステム要件"
 
-#: ../../source/designer/installation/index.rst:34
+#: ../../source/designer/installation/index.rst:31
 msgid "These are the detailed requirements to ensure the Axon Ivy Designer works correctly, especially in corporate environments."
 msgstr "これらは、Axon Ivy Designerが、特に企業環境で正しく機能することを確認するための詳細な要件です."
 
-#: ../../source/designer/installation/index.rst:37
+#: ../../source/designer/installation/index.rst:34
 msgid "Some of it should work by default, some of it needs to be handled by IT administrators, and some of it might need to be configured by the end user. Whether a particular requirement needs to be handled and by whom depends on your organization's IT policies and environment. Refer to :ref:`designer-install-comprehensive-requirements` for more information on each item."
 msgstr "デフォルトで動作するものもありますが、一部はIT管理者によって処理される必要があります。また、エンドユーザが設定する必要があるかもしれません。 特定の要件が処理され、組織のITポリシーや環境に依存するかどうか。 各項目の詳細は :ref:`designer-install-comprehensive-requirements` を参照してください."
 
-#: ../../source/designer/installation/index.rst:48
+#: ../../source/designer/installation/index.rst:45
 msgid "Requirement"
 msgstr "システム要件"
 
-#: ../../source/designer/installation/index.rst:49
+#: ../../source/designer/installation/index.rst:46
 msgid "Details"
 msgstr "タスクの詳細"
 
-#: ../../source/designer/installation/index.rst:50
+#: ../../source/designer/installation/index.rst:47
 msgid ":ref:`Java <designer-install-java>`"
 msgstr ":ref:`Java <designer-install-java>`"
 
-#: ../../source/designer/installation/index.rst:51
+#: ../../source/designer/installation/index.rst:48
 msgid "Java Development Kit (JDK) 25 must be installed."
 msgstr "Java開発キット(JDK)25をインストールする必要があります."
 
-#: ../../source/designer/installation/index.rst:52
+#: ../../source/designer/installation/index.rst:49
 msgid ":ref:`Maven <designer-install-maven>`"
 msgstr ":ref:`Maven <designer-install-maven>`"
 
-#: ../../source/designer/installation/index.rst:53
+#: ../../source/designer/installation/index.rst:50
 msgid "Maven version greater than or equal to 3.9.0 but less than 4.0.0 must be installed."
 msgstr "Maven 3.9.0 以上、4.0.0 未満をインストールする必要があります。"
 
-#: ../../source/designer/installation/index.rst:54
+#: ../../source/designer/installation/index.rst:51
 msgid ":ref:`User permissions <designer-install-user-permissions>`"
 msgstr ":ref:`ユーザ権限 <designer-install-user-permissions>`"
 
-#: ../../source/designer/installation/index.rst:55
+#: ../../source/designer/installation/index.rst:52
 msgid "Read/write access to workspace directory, permission to open local ports."
 msgstr "ワークスペースディレクトリへの読み取り/書き込みアクセス権と、ローカルポートを開く権限。"
 
-#: ../../source/designer/installation/index.rst:56
+#: ../../source/designer/installation/index.rst:53
 msgid ":ref:`Localhost <designer-install-integrated-engine>`"
 msgstr ":ref:`ローカルホスト <designer-install-integrated-engine>`"
 
-#: ../../source/designer/installation/index.rst:57
+#: ../../source/designer/installation/index.rst:54
 msgid "Must not be blocked, must bypass the proxy."
 msgstr "ブロックしないでください。プロキシをバイパスする必要があります."
 
-#: ../../source/designer/installation/index.rst:58
+#: ../../source/designer/installation/index.rst:55
 msgid ":ref:`Network access <designer-install-network-access>`"
 msgstr ":ref:`ネットワークアクセス <designer-install-network-access>`"
 
-#: ../../source/designer/installation/index.rst:59
+#: ../../source/designer/installation/index.rst:56
 msgid "Allow ``developer.axonivy.com``, ``market.axonivy.com``, ``maven.axonivy.com``, and ``repo.maven.apache.org`` over HTTPS."
 msgstr "``developer.axonivy.com``、``market.axonivy.com``、``maven.axonivy.com``、および ``repo.maven.apache.org`` を HTTPS 上で許可します."
 
-#: ../../source/designer/installation/index.rst:61
+#: ../../source/designer/installation/index.rst:58
 msgid ":ref:`Proxy <designer-install-proxy-configuration>`"
 msgstr ":ref:`プロキシ <designer-install-proxy-configuration>`"
 
-#: ../../source/designer/installation/index.rst:62
+#: ../../source/designer/installation/index.rst:59
 msgid "Configure for :ref:`Maven <designer-install-proxy-configuration-maven>` and :ref:`JVM <designer-install-proxy-configuration-jvm>`."
 msgstr ":ref:`Maven <designer-install-proxy-configuration-maven>` と :ref:`JVM <designer-install-proxy-configuration-jvm>` の設定を行います."
 
-#: ../../source/designer/installation/index.rst:64
+#: ../../source/designer/installation/index.rst:61
 msgid ":ref:`Custom certificate <designer-install-custom-certificate>`"
 msgstr ":ref:`カスタム証明書 <designer-install-custom-certificate>`"
 
-#: ../../source/designer/installation/index.rst:65
+#: ../../source/designer/installation/index.rst:62
 msgid "Import corporate CA certificate into JVM trust store if the proxy performs SSL/TLS inspection."
 msgstr "プロキシがSSL/TLS検査を実行すると、企業CA証明書をJVM信託店にインポートします."
 
-#: ../../source/designer/installation/index.rst:67
+#: ../../source/designer/installation/index.rst:64
 msgid ":ref:`Virus scanner <designer-install-virus-scanner>`"
 msgstr ":ref:`ウイルススキャナ <designer-install-virus-scanner>`"
 
-#: ../../source/designer/installation/index.rst:68
+#: ../../source/designer/installation/index.rst:65
 msgid "Exclude workspace and Maven local repository directories."
 msgstr "ワークスペースとMavenのローカルリポジトリディレクトリを除外します."
 
-#: ../../source/designer/installation/index.rst:69
+#: ../../source/designer/installation/index.rst:66
 msgid ":ref:`Dev Drive (Windows) <designer-install-dev-drive>`"
 msgstr ":ref:`Devドライブ(Windows) <designer-install-dev-drive>`"
 
-#: ../../source/designer/installation/index.rst:70
+#: ../../source/designer/installation/index.rst:67
 msgid "Consider using a Dev Drive for improved performance."
 msgstr "性能向上のため、Dev Driveを利用してください."
 
@@ -3590,7 +3561,8 @@ msgstr "ファイルの接尾辞"
 #: ../../source/engine-guide/reference/axonivy-engine/files.rst:84
 #: ../../source/engine-guide/reference/axonivy-engine/files.rst:105
 #: ../../source/engine-guide/reference/axonivy-engine/launchers.rst:35
-#: ../../source/engine-guide/reference/engine-config-cli.rst:12
+#: ../../source/engine-guide/reference/engine-config-cli.rst:26
+#: ../../source/engine-guide/reference/engine-config-cli.rst:55
 #: ../../source/engine-guide/reference/setup-wizard.rst:88
 #: ../../source/getting-productive/data-modeling/persistence/persistence-api.rst:387
 #: ../../source/getting-productive/data-modeling/persistence/persistence-api.rst:444
@@ -6749,7 +6721,7 @@ msgid ":file:`bin/AxonIvyEngine`"
 msgstr ":file:`bin/AxonIvyEngine`"
 
 #: ../../source/engine-guide/reference/axonivy-engine/launchers.rst:31
-#: ../../source/engine-guide/reference/engine-config-cli.rst:10
+#: ../../source/engine-guide/reference/engine-config-cli.rst:46
 #: ../../source/reference/process/process-elements/start.rst:244
 msgid "Options"
 msgstr "オプション"
@@ -6759,7 +6731,7 @@ msgid "The following options are available for the Axon Ivy Engine:"
 msgstr "Axon Ivy Engine では以下のオプションを使用できます。"
 
 #: ../../source/engine-guide/reference/axonivy-engine/launchers.rst:35
-#: ../../source/engine-guide/reference/engine-config-cli.rst:12
+#: ../../source/engine-guide/reference/engine-config-cli.rst:54
 msgid "Option"
 msgstr "オプション"
 
@@ -8349,24 +8321,236 @@ msgid "EngineConfigCli"
 msgstr "EngineConfigCli"
 
 #: ../../source/engine-guide/reference/engine-config-cli.rst:6
-msgid "The console program is used to configure the Axon Ivy Engine, i.e., to configure, create or convert the system database."
-msgstr "このコンソールプログラムを使用して、Axon Ivy Engine の設定、すなわちシステムデータベースの設定、作成、変換を行います。"
+msgid "The console program **EngineConfigCli** configures an Axon Ivy Engine from the command line. Use it to automate the setup of an engine, e.g., in scripts or containers. If you prefer a user interface, use the :ref:`setup-wizard` or the :ref:`migration-wizard` instead."
+msgstr "コンソールプログラム **EngineConfigCli** は、コマンドラインから Axon Ivy Engine を設定します。スクリプトやコンテナーでの Engine の設定を自動化するために使用します。ユーザーインターフェースを使う場合は、代わりに :ref:`setup-wizard` または :ref:`migration-wizard` を使用してください。"
 
-#: ../../source/engine-guide/reference/engine-config-cli.rst:14
-msgid "help"
-msgstr "help"
+#: ../../source/engine-guide/reference/engine-config-cli.rst:11
+msgid "You find the program in the :file:`bin` directory of the Axon Ivy Engine:"
+msgstr "このプログラムは Axon Ivy Engine の :file:`bin` ディレクトリにあります。"
 
-#: ../../source/engine-guide/reference/engine-config-cli.rst:14
-msgid "Shows which commands and options are possible."
-msgstr "実行可能なコマンドとオプションを表示します。"
+#: ../../source/engine-guide/reference/engine-config-cli.rst:25
+msgid "Command"
+msgstr "コマンド"
 
-#: ../../source/engine-guide/reference/engine-config-cli.rst:16
-msgid "<command> help"
-msgstr "<command> help"
+#: ../../source/engine-guide/reference/engine-config-cli.rst:27
+msgid ":ref:`config-db <engine-config-cli-config-db>`"
+msgstr ":ref:`config-db <engine-config-cli-config-db>`"
 
-#: ../../source/engine-guide/reference/engine-config-cli.rst:16
-msgid "Get help to a specific command e.g., ``EngineConfigCli config-db help``"
-msgstr "特定のコマンドのヘルプを表示します（例：``EngineConfigCli config-db help``）。"
+#: ../../source/engine-guide/reference/engine-config-cli.rst:28
+msgid "Configures the connection to the system database"
+msgstr "システムデータベースへの接続を設定します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:29
+msgid ":ref:`create-db <engine-config-cli-create-db>`"
+msgstr ":ref:`create-db <engine-config-cli-create-db>`"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:30
+msgid "Creates the configured system database"
+msgstr "設定済みのシステムデータベースを作成します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:31
+msgid ":ref:`drop-db <engine-config-cli-drop-db>`"
+msgstr ":ref:`drop-db <engine-config-cli-drop-db>`"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:32
+msgid "Drops the configured system database"
+msgstr "設定済みのシステムデータベースを削除します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:33
+msgid ":ref:`create-admin <engine-config-cli-create-admin>`"
+msgstr ":ref:`create-admin <engine-config-cli-create-admin>`"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:34
+msgid "Creates or updates an administrator"
+msgstr "管理者を作成または更新します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:35
+msgid ":ref:`set-config <engine-config-cli-set-config>`"
+msgstr ":ref:`set-config <engine-config-cli-set-config>`"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:36
+msgid "Sets one or multiple configurations"
+msgstr "1つ以上の設定を指定します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:37
+msgid ":ref:`migrate-engine <engine-config-cli-migrate-engine>`"
+msgstr ":ref:`migrate-engine <engine-config-cli-migrate-engine>`"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:38
+msgid "Migrates an old Axon Ivy Engine installation"
+msgstr "古い Axon Ivy Engine のインストールを移行します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:39
+msgid ":ref:`migrate-project <engine-config-cli-migrate-project>`"
+msgstr ":ref:`migrate-project <engine-config-cli-migrate-project>`"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:40
+msgid "Migrates Axon Ivy projects to the latest version"
+msgstr "Axon Ivy プロジェクトを最新バージョンに移行します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:42
+msgid "Run the program without a command to list all available commands."
+msgstr "コマンドを指定せずにプログラムを実行すると、使用可能なコマンドがすべて表示されます。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:48
+msgid "The following options are available for every command:"
+msgstr "以下のオプションは、すべてのコマンドで使用できます。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:56
+msgid "``-h``, ``--help``, ``help``"
+msgstr "``-h``, ``--help``, ``help``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:57
+msgid "Shows the help of the command, e.g., ``EngineConfigCli config-db help``"
+msgstr "コマンドのヘルプを表示します。例: ``EngineConfigCli config-db help``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:58
+msgid "``-v``, ``--verbose``"
+msgstr "``-v``, ``--verbose``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:59
+msgid "Sets the log level to info. The default log level is warn."
+msgstr "ログレベルを info に設定します。デフォルトのログレベルは warn です。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:60
+msgid "``-d``, ``--debug``"
+msgstr "``-d``, ``--debug``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:61
+msgid "Sets the log level to debug"
+msgstr "ログレベルを debug に設定します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:62
+msgid "``-q``, ``--quiet``"
+msgstr "``-q``, ``--quiet``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:63
+msgid "Suppresses normal output. Only errors are shown."
+msgstr "通常の出力を抑制し、エラーのみを表示します。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:69
+msgid "config-db"
+msgstr "config-db"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:71
+msgid "Configures the connection to the system database in :ref:`ivy-yaml`. You need to provide the JDBC driver, the connection URL, the user, and the password. You can add further connection properties in the format ``key=value``."
+msgstr ":ref:`ivy-yaml` でシステムデータベースへの接続を設定します。JDBC ドライバー、接続 URL、ユーザー、パスワードを指定する必要があります。``key=value`` 形式で接続プロパティを追加できます。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:81
+msgid "Run ``EngineConfigCli config-db help`` to get an example for each supported database system."
+msgstr "``EngineConfigCli config-db help`` を実行すると、サポートされている各データベースシステムの例を確認できます。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:88
+msgid "create-db"
+msgstr "create-db"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:90
+msgid "Creates the system database. Configure the connection with :ref:`config-db <engine-config-cli-config-db>` first."
+msgstr "システムデータベースを作成します。先に :ref:`config-db <engine-config-cli-config-db>` で接続を設定してください。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:97
+msgid "You can provide creation parameters in the format ``key=value``, e.g., for Oracle:"
+msgstr "``key=value`` 形式で作成パラメーターを指定できます。たとえば、Oracle の場合は次のように指定します。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:108
+msgid "drop-db"
+msgstr "drop-db"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:110
+msgid "Drops the configured system database. You need to provide the credentials of a database user with the permission to drop the database."
+msgstr "設定済みのシステムデータベースを削除します。データベースを削除する権限を持つデータベースユーザーの認証情報を指定する必要があります。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:118
+msgid "This command deletes all data in the system database."
+msgstr "このコマンドは、システムデータベース内のすべてのデータを削除します。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:124
+msgid "create-admin"
+msgstr "create-admin"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:126
+msgid "Creates an administrator or updates an existing one. The full name and the email address are optional. See also :ref:`engine-administrators`."
+msgstr "管理者を作成するか、既存の管理者を更新します。氏名とメールアドレスは省略可能です。:ref:`engine-administrators` も参照してください。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:137
+msgid "set-config"
+msgstr "set-config"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:139
+msgid "Sets one or multiple configurations in :ref:`ivy-yaml`."
+msgstr ":ref:`ivy-yaml` で1つ以上の設定を指定します。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:149
+msgid "migrate-engine"
+msgstr "migrate-engine"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:151
+msgid "Migrates the configuration, data, and databases of an old Axon Ivy Engine installation to the new Axon Ivy Engine. Run the command in the new engine and provide the directory of the old one. The old engine must be stopped. Consult the :ref:`migration` chapter before you migrate an engine."
+msgstr "古い Axon Ivy Engine の設定、データ、データベースを新しい Axon Ivy Engine に移行します。新しい Engine でコマンドを実行し、古い Engine のディレクトリを指定します。古い Engine は停止しておく必要があります。Engine を移行する前に :ref:`migration` の章を確認してください。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:160
+msgid "If you install the new engine in the same place as the old one (in-place migration), the command changes the existing configuration files. This does not work if these files are read-only, which is common in container environments. In this case, use the option ``--use-temp-config-dir``:"
+msgstr "新しい Engine を古い Engine と同じ場所にインストールする場合（インプレース移行）、このコマンドは既存の設定ファイルを変更します。コンテナー環境でよくあるように、これらのファイルが読み取り専用の場合は機能しません。その場合は、オプション ``--use-temp-config-dir`` を使用してください。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:169
+msgid "The migrated configuration files are then written to the directory :file:`work/engine-migration-configuration`. After the migration, you must manually add these files to the configuration of the engine."
+msgstr "移行された設定ファイルは、ディレクトリ :file:`work/engine-migration-configuration` に書き込まれます。移行後、これらのファイルを Engine の設定に手動で追加する必要があります。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:177
+msgid "migrate-project"
+msgstr "migrate-project"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:179
+msgid "Migrates one or multiple Axon Ivy projects to the latest version. Provide the relative or absolute paths to the project directories."
+msgstr "1つ以上の Axon Ivy プロジェクトを最新バージョンに移行します。プロジェクトディレクトリへの相対パスまたは絶対パスを指定してください。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:190
+msgid "Deprecated Usages"
+msgstr "非推奨の使い方"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:192
+msgid "Since Axon Ivy Engine 14.0.4, the following usages are deprecated. They still work, but log a warning and will be removed in a future version. Adjust your scripts and containers:"
+msgstr "Axon Ivy Engine 14.0.4 以降、以下の使い方は非推奨です。引き続き使用できますが、警告がログに記録され、将来のバージョンで削除されます。スクリプトとコンテナーを修正してください。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:200
+msgid "Deprecated"
+msgstr "非推奨"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:201
+msgid "Replacement"
+msgstr "置き換え"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:202
+msgid "``set-property <key=value>``"
+msgstr "``set-property <key=value>``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:203
+msgid "``set-config <key=value>``"
+msgstr "``set-config <key=value>``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:204
+msgid "``migrate-engine <oldEngineDir> true``"
+msgstr "``migrate-engine <oldEngineDir> true``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:205
+msgid "``migrate-engine --use-temp-config-dir <oldEngineDir>``"
+msgstr "``migrate-engine --use-temp-config-dir <oldEngineDir>``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:206
+msgid "``migrate-engine <oldEngineDir> false``"
+msgstr "``migrate-engine <oldEngineDir> false``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:207
+msgid "``migrate-engine <oldEngineDir>``"
+msgstr "``migrate-engine <oldEngineDir>``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:208
+msgid "``wait-for-db-server``"
+msgstr "``wait-for-db-server``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:209
+msgid "None. The Axon Ivy Engine itself waits for the system database server at startup."
+msgstr "ありません。Axon Ivy Engine 自体が起動時にシステムデータベースサーバーを待機します。"
 
 #: ../../source/engine-guide/reference/index.rst:2 ../../source/index.rst:13
 #: ../../source/reference/index.rst:2
@@ -33581,3 +33765,56 @@ msgstr "Axon Ivy Engine は定期的に新しいバージョンを確認し、�
 
 #~ msgid "See the `Error Handling <#ivy.concepts.error.catch.boundary>`__ concept for sample use cases."
 #~ msgstr "サンプルユースケースの`エラー処理<#ivy.concepts.error.catch.boundary>`__ のコンセプトを参照してください。"
+#~ msgid "Fixing the engine version does not automatically fix the Designer extension version. The Designer can specify a minimum patch version, should it become necessary to enforce a minimum version of the engine in order to work properly."
+#~ msgstr "エンジンバージョンの修正は、Designer拡張バージョンを自動的に修正しません。 Designer は、最小限のパッチバージョンを指定できます。エンジンの最小バージョンを適切に機能させるために必要になります."
+
+#~ msgid "If you happen to have a too old engine version specified in :code:`axonivy.engine.releaseTrain`, the Designer will inform you that it is not compatible with that old engine version anymore."
+#~ msgstr ":code:`axonivy.engine.releaseTrain` で指定された古いエンジンバージョンがまだある場合は、その古いエンジンバージョンと互換性がないことを通知します."
+
+#~ msgid "To solve this, you will have to manually install an older version of the Designer extension."
+#~ msgstr "これを解決するには、Designer拡張の古いバージョンを手動でインストールする必要があります."
+
+#~ msgid "Enter :code:`Axon Ivy PRO Designer 14`"
+#~ msgstr ":code:`Axon Ivy PRO Designer 14` を入力します"
+
+#~ msgid "Choose the version one below the currently installed version"
+#~ msgstr "現在インストールされているバージョンより1つ前のバージョンを選択します"
+
+#~ msgid "Use case 2 : Work with a milestone release"
+#~ msgstr "ユースケース2:マイルストーンリリースで作業"
+
+#~ msgid "Milestone releases are snapshots of the current development versions. They allow you to work with new features, but at the same time offer you a stable Designer and engine version that does not change. Refer to this `blogpost <https://community.axonivy.com/d/1319-part-2-developing-in-vs-code-with-a-milestone-release>`_ for a tutorial on how to set it up."
+#~ msgstr "マイルストーンリリースは、現在の開発バージョンのスナップショットです。 それらはあなたが新しい機能を使うことを可能にしますが、同時に変更しない安定したデザイナーおよびエンジン版を提供します。 この `blogpost <https://community.axonivy.com/d/1319-part-2-developing-in-vs-code-with-a-milestone-release>`  を参考にしてください."
+
+#~ msgid "In short, to work with a specific milestone, for example milestone 34:"
+#~ msgstr "要するに、マイルストーン34などの特定のマイルストーンで動作します"
+
+#~ msgid "Configure the settings :code:`axonivy.engine.releaseTrain` to :code:`milestone`"
+#~ msgstr "設定 :code:`axonivy.engine.releaseTrain` を :code:`milestone` に設定します"
+
+#~ msgid "There might pop up a warning that your extension version is not a milestone version and there is a mismatch."
+#~ msgstr "エクステンションバージョンがマイルストーンバージョンではないという警告がポップアップし、ミスマッチがある可能性があります."
+
+#~ msgid "Choose the version :code:`14.0.34` where the 34 stands for milestone 34"
+#~ msgstr ":code:`14.0.34` バージョンを選択し、34はマイルストーン34を表します"
+
+#~ msgid "Run the command :code:`Developer: Reload Window` if not prompted"
+#~ msgstr "コマンドを実行する :code:`Developer: プロンプトが表示されていない場合は、Reload Window`"
+
+#~ msgid "The Designer will not most likely start to download the milestone 34 engine. After the download, you will again be asked to restart the window."
+#~ msgstr "設計者は、マイルストーン34エンジンをダウンロードし始める可能性がほとんどありません。 ダウンロード後、再びウィンドウを再起動するように求められます."
+
+#~ msgid "Release Train"
+#~ msgstr "リリース系列"
+
+#~ msgid "The console program is used to configure the Axon Ivy Engine, i.e., to configure, create or convert the system database."
+#~ msgstr "このコンソールプログラムを使用して、Axon Ivy Engine の設定、すなわちシステムデータベースの設定、作成、変換を行います。"
+
+#~ msgid "help"
+#~ msgstr "help"
+
+#~ msgid "Shows which commands and options are possible."
+#~ msgstr "実行可能なコマンドとオプションを表示します。"
+
+#~ msgid "<command> help"
+#~ msgstr "<command> help"
