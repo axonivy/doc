@@ -13,16 +13,17 @@ various elements in a process (:ref:`process-element-end-page`, a
 :ref:`process-element-task-switch-gateway` element). When the process reaches
 such an element, then the defined content is presented to the user.
 
-You are free to use HTML-based content (plain HTML, JSP) or other
-resources (such as images, text files, and many more) as long as
-they can be displayed in a web browser.
+You are free to use plain HTML or other resources (such as images, text files,
+and many more) as long as they can be displayed in a web browser. If you want to
+show process data on the page, use a :ref:`static JSF page <static-jsf-pages>`
+instead.
 
 .. warning::
 
-   When you re-use resources like JSP pages in different process
+   When you re-use resources like static JSF pages in different process
    elements, you need to carefully consider how to integrate the content
    with the process. When you access members of the data class (e.g., in
-   the JSP) you must ensure that this member is accessible in all
+   the static JSF page) you must ensure that this member is accessible in all
    processes that use the resource. Furthermore, in Web Page elements
    you need to ensure that
    
@@ -86,37 +87,6 @@ Alternatively, you can use the |browser| button to select an entirely
 different page to be displayed.
 
 You can also edit the specified path manually if you like.
-
-
-JSP Page
-^^^^^^^^
-
-Inside of a JSP page, you can make use of the
-:ref:`Environment Variable Ivy <ivyscript-reference-environmentvariable>`.
-It is imported and declared as follows:
-
-::
-
-       <%@ page import="ch.ivyteam.ivy.page.engine.jsp.IvyJSP"%>
-       <jsp:useBean id="ivy" class="ch.ivyteam.ivy.page.engine.jsp.IvyJSP" scope="session"/>
-
-You can also use the *in* object (i.e., process data) of the process where the
-associated process element is located. You can access the process data by using
-the ``ivy.html.get()`` method, e.g., 
-
-::
-
-       <%=ivy.cms.co("myUri")"%>
-       <%=ivy.html.get("in.myString")%>
-
-Furthermore, you can insert references to content from the :file:`webContent` directory
-into your JSP content objects, e.g., 
-
-::
-
-       <jsp:include page="/jspToInclude/include.jsp" />
-       <img src="images/myImage.jpg" >
-
 
 
 .. _web-page-store:

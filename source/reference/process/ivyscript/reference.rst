@@ -286,18 +286,6 @@ project you use:
    context information will not be available, most likely resulting in an
    ``EnvironmentNotAvailableException``.
 
-   **Access from JSP:**
-
-   The ``ivy`` variable is also accessible from JSP. You can import the
-   class :public-api:`ch.ivyteam.ivy.page.engine.jsp.IvyJSP </ch/ivyteam/ivy/page/engine/jsp/IvyJSP.html>`
-   and declare the variable ``ivy`` in your JSP as follows:
-
-   ::
-
-      <%@ page import="ch.ivyteam.ivy.page.engine.jsp.IvyJSP"%>
-      <jsp:useBean id="ivy" class="ch.ivyteam.ivy.page.engine.jsp.IvyJSP" scope="session"/>
-                      
-
 The following environment objects are available on ``ivy`` (details of
 the objects are described in the :public-api:`Public API </>`):
 
