@@ -97,3 +97,55 @@ for example for tests or demos, switch to H2 in the :file:`databases.yaml`:
 If you have explicitly configured HSQLDB as system database in your
 :file:`ivy.yaml`, remove that configuration. The Axon Ivy Engine then uses its
 built-in in-memory system database.
+
+User Interface
+**************
+
+JSP pages removed
+-----------------
+
+|tag-project-removed|
+
+JSP pages are no longer supported. This affects your project if it contains
+:file:`.jsp`, :file:`.jspx` or :file:`.jspf` files in the :file:`webContent`
+directory or in the :ref:`CMS <CMS>`.
+
+- The Axon Ivy Engine no longer executes JSP pages. Requests to these files are
+  answered with the HTTP status 404.
+- The process validation reports an error if an end page or a task switch
+  element refers to a JSP page.
+- The Public API class :code:`ch.ivyteam.ivy.page.engine.jsp.IvyJSP` has been
+  removed.
+
+There is no automatic conversion. Replace your JSP pages as follows and select
+the new page in the affected process elements:
+
+- If the page shows process data or uses the :code:`ivy` variable, create a
+  :ref:`static JSF page <static-jsf-pages>` in the :file:`webContent/view`
+  directory.
+- If the page only has static content, use a plain HTML
+  :ref:`web page <user-interface-web-page>`.
+
+Before, in :file:`webContent/endPage.jsp`:
+
+.. code:: jsp
+
+    <%@ page import="ch.ivyteam.ivy.page.engine.jsp.IvyJSP"%>
+    <jsp:useBean id="ivy" class="ch.ivyteam.ivy.page.engine.jsp.IvyJSP" scope="session"/>
+    <html>
+      <body>
+        <%=ivy.cms.co("/myUri")%>
+        <%=ivy.html.get("in.myString")%>
+      </body>
+    </html>
+
+Now, in :file:`webContent/view/endPage.xhtml`:
+
+.. code:: xml
+
+    <html xmlns="http://www.w3.org/1999/xhtml" xmlns:h="jakarta.faces.html">
+      <h:body>
+        <h:outputText value="#{ivy.cms.co('/myUri')}" />
+        <h:outputText value="#{ivyEndPage.data.myString}" />
+      </h:body>
+    </html>

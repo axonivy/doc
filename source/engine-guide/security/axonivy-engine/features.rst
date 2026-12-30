@@ -34,9 +34,8 @@ set in the :ref:`ivy-yaml`.
 * ``Session.RenewIdOnLogin`` should always be set to ``true``, so that
   the session id is renewed after log in.
 * Since Axon Ivy 14.0.3, macro expansion is disabled by default in the
-  ``IvyContentServlet`` and ``IvyPageServlet``. This does not affect JSP end
-  pages. The behavior can be changed with the
-  ``WebServer.Servlet.IvyContentServlet.MacroExpansion`` and
+  ``IvyContentServlet`` and ``IvyPageServlet``. The behavior can be changed with
+  the ``WebServer.Servlet.IvyContentServlet.MacroExpansion`` and
   ``WebServer.Servlet.IvyPageServlet.MacroExpansion`` settings.
 * Since Axon Ivy Engine 14.0.3, the
   ``WebServer.Servlet.IvyFileServlet.RequireAuthentication`` setting should remain
