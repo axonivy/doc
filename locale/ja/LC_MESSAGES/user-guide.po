@@ -25,12 +25,12 @@ msgid "Advanced Designer Setup"
 msgstr "高度なデザイナーセットアップ"
 
 #: ../../source/designer/advanced-project-setup.rst:7
-msgid "This chapter is only relevant if you want to set up your Designer extension with a non-default version. If you want to work with the newest default version of the Designer, you can skip this chapter and stick with the instructions provided in the :ref:`designer-installation` chapter."
-msgstr "この章は、デフォルトでないバージョンでデザイナーの拡張子を設定したい場合にのみ関連します。 デザイナーの最新バージョンで動作する場合、この章をスキップして、:ref:`designer-installation` 章で提供される指示に固執することができます."
+msgid "This chapter is only relevant if you want to use a non-default Designer extension or work with a custom Engine version. If you want to work with the newest default version of the Designer and Engine, you can skip this chapter and stick with the instructions provided in the :ref:`designer-installation` chapter."
+msgstr "この章は、デフォルト以外の Designer 拡張機能を使用する場合や、カスタム Engine バージョンを使用する場合にのみ関係します。Designer と Engine の最新のデフォルトバージョンを使用する場合は、この章をスキップし、:ref:`designer-installation` の手順に従ってください。"
 
 #: ../../source/designer/advanced-project-setup.rst:11
-msgid "This chapter describes advanced setups where you want to use a specific version of the Engine or de Designer. The following paragraphs will walk you through the most common use cases and how to set them up."
-msgstr "この章では、エンジンやデ・デザイナーの特定のバージョンを使用したい高度なセットアップについて説明します。 次の段落は、最も一般的なユースケースとそれらを設定する方法を通してあなたを歩くでしょう."
+msgid "This chapter describes advanced setups for using a specific version of the Engine with your Designer. The following sections walk you through the most common use cases and explain how to set them up."
+msgstr "この章では、Designer で特定のバージョンの Engine を使用するための高度な設定について説明します。以降のセクションでは、一般的なユースケースを紹介し、それぞれの設定方法を説明します。"
 
 #: ../../source/designer/advanced-project-setup.rst:14
 msgid "As described in the :ref:`Introduction <designer-guide-vscode>`, there are three pieces of software involved when you work with the Designer:"
@@ -45,7 +45,7 @@ msgid "VS Code Extension -- The Designer"
 msgstr "VSコードエクステンション -- デザイナー"
 
 #: ../../source/designer/advanced-project-setup.rst:18
-msgid "Axon Ivy Engine -- The engine"
+msgid "Axon Ivy Engine -- The Engine"
 msgstr "Axon Ivy Engine -- エンジン"
 
 #: ../../source/designer/advanced-project-setup.rst:20
@@ -53,82 +53,48 @@ msgid "VS Code itself is not controlled by Axon Ivy and has frequent releases. I
 msgstr "VSコード自体はAxon Ivyによって制御されず、頻繁なリリースがあります。 したがって、VSコードを最新の状態に保つことがパラマウントされます."
 
 #: ../../source/designer/advanced-project-setup.rst:22
-msgid "By default, when you install the Designer, you automatically install the newest version of the extension and VS Code will update the extension for you. At startup, the Designer will check if there is a newer engine version available and prompt you to download it before starting. This ensures that you always have an up-to-date Designer and a matching engine."
-msgstr "デフォルトでは、Designerをインストールすると、拡張機能の最新バージョンが自動的にインストールされ、VSコードは拡張機能を更新します。 スタートアップでは、新しいエンジンバージョンが利用可能なかどうかを確認し、起動する前にダウンロードするプロンプトが表示されます。 最新のデザイナーとマッチングエンジンを常に備えています."
+msgid "By default, when you install the Designer, you automatically install the newest version of the extension and VS Code will keep the extension up to date for you. At startup, the Designer will check if there is a newer Engine version available and prompt you to download it before starting. This ensures that you always have an up-to-date Designer and a matching Engine."
+msgstr "デフォルトでは、Designer をインストールすると拡張機能の最新バージョンも自動的にインストールされ、VS Code によって最新の状態に保たれます。起動時に Designer は新しい Engine バージョンが利用可能かどうかを確認し、起動前にダウンロードを促します。これにより、Designer と互換性のある Engine を常に最新の状態で使用できます。"
 
 #: ../../source/designer/advanced-project-setup.rst:28
-msgid "Use case 1 : Work with an older Axon Ivy Engine version"
-msgstr "ユースケース1:古いアクソンアイビーエンジンバージョンで動作する"
+msgid "Work with an older Axon Ivy Designer"
+msgstr "古い Axon Ivy Designer を使用する"
 
 #: ../../source/designer/advanced-project-setup.rst:29
-msgid "Maybe you need to stick to an older version of the engine, because you need to replicate your production environment which does not use the most recent engine version."
-msgstr "多分あなたがエンジンの古いバージョンに固執する必要があります, あなたは、最新のエンジンバージョンを使用しないあなたの生産環境を複製する必要がありますので、."
+msgid "You may need to use an older Designer version to replicate a production environment that does not use the latest version."
+msgstr "最新バージョンを使用していない本番環境を再現するために、古い Designer バージョンを使用する必要がある場合があります。"
 
 #: ../../source/designer/advanced-project-setup.rst:31
-msgid "For example, lets say you want to stay on the specific engine version :code:`14.0.2`, but we have released newer versions already. To stick with version :code:`14.0.2`, you can configure the :code:`axonivy.engine.releaseTrain` setting to :code:`14.0.2`. This tells the Designer to download exactly this version of the engine and use it on startup."
-msgstr "たとえば、特定のエンジンバージョン :code:`14.0.2` に滞在したいとしましょうが、既に新しいバージョンをリリースしました。 バージョン :code:`14.0.2` に固執するには、 :code:`axonivy.engine.releaseTrain` 設定を :code:`14.0.2` に設定することができます。 このバージョンのエンジンを正確にダウンロードし、起動時に使うためにデザイナーに指示します."
+msgid "For example, let's say you want to stay on a specific version, :code:`15.1.0`, even though newer versions have been released. To stick with version :code:`15.1.0`, you can install a specific version of the Designer."
+msgstr "たとえば、新しいバージョンがリリースされていても、特定のバージョン :code:`15.1.0` を使い続けたいとします。バージョン :code:`15.1.0` を使うには、特定のバージョンの Designer をインストールします。"
 
-#: ../../source/designer/advanced-project-setup.rst:36
-msgid "The Designer might informs you on each startup that a newer engine version is available. Ignore those prompts as long as you work on the older engine version."
-msgstr "デザイナーは、新しいエンジンバージョンが利用可能になった各スタートアップに通知する場合があります。 古いエンジンバージョンで動作する限り、それらのプロンプトを無視します."
+#: ../../source/designer/advanced-project-setup.rst:34
+msgid "Disable the Designer extension auto-update"
+msgstr "Designer 拡張機能の自動更新を無効にする"
 
-#: ../../source/designer/advanced-project-setup.rst:39
-msgid "Fixing the engine version does not automatically fix the Designer extension version. The Designer can specify a minimum patch version, should it become necessary to enforce a minimum version of the engine in order to work properly."
-msgstr "エンジンバージョンの修正は、Designer拡張バージョンを自動的に修正しません。 Designer は、最小限のパッチバージョンを指定できます。エンジンの最小バージョンを適切に機能させるために必要になります."
+#: ../../source/designer/advanced-project-setup.rst:35
+msgid "Install extension version :code:`15.0.1` via :code:`Install Specific Version...` or by executing the command :code:`Extensions: Install Specific Version of Extension...`"
+msgstr ":code:`Install Specific Version...` を使うか、コマンド :code:`Extensions: Install Specific Version of Extension...` を実行して、拡張機能のバージョン :code:`15.0.1` をインストールします。"
 
-#: ../../source/designer/advanced-project-setup.rst:42
-msgid "If you happen to have a too old engine version specified in :code:`axonivy.engine.releaseTrain`, the Designer will inform you that it is not compatible with that old engine version anymore."
-msgstr ":code:`axonivy.engine.releaseTrain` で指定された古いエンジンバージョンがまだある場合は、その古いエンジンバージョンと互換性がないことを通知します."
+#: ../../source/designer/advanced-project-setup.rst:37
+msgid "The Designer will automatically download the newest compatible Engine version and use it on startup."
+msgstr "Designer は互換性のある最新の Engine バージョンを自動的にダウンロードし、起動時に使用します。"
 
-#: ../../source/designer/advanced-project-setup.rst:44
-msgid "To solve this, you will have to manually install an older version of the Designer extension."
-msgstr "これを解決するには、Designer拡張の古いバージョンを手動でインストールする必要があります."
+#: ../../source/designer/advanced-project-setup.rst:40
+msgid "The Designer might inform you at each startup that a newer Engine version is available. Ignore those prompts as long as you work on the older Engine version."
+msgstr "起動のたびに、新しい Engine バージョンが利用可能であることを Designer が通知する場合があります。古い Engine バージョンを使用している間は、その通知を無視してください。"
+
+#: ../../source/designer/advanced-project-setup.rst:45
+msgid "Set a custom Engine version different from the Extensions default"
+msgstr "拡張機能のデフォルトとは異なる Engine バージョンを設定する"
 
 #: ../../source/designer/advanced-project-setup.rst:46
-#: ../../source/designer/advanced-project-setup.rst:63
-msgid "Run the command :code:`Extensions: Install Specific Version of Extension...`"
-msgstr "コマンドを実行する :code:`拡張子: 拡張子の特定のバージョンをインストール...`"
-
-#: ../../source/designer/advanced-project-setup.rst:47
-#: ../../source/designer/advanced-project-setup.rst:64
-msgid "Enter :code:`Axon Ivy PRO Designer 14`"
-msgstr ":code:`Axon Ivy PRO Designer 14` を入力します"
+msgid "Apart from installing a specific Designer version and using its default, you can also use a specific Engine version."
+msgstr "特定の Designer バージョンをインストールして、そのデフォルトの Engine を使う方法のほかに、特定の Engine バージョンを使用することもできます。"
 
 #: ../../source/designer/advanced-project-setup.rst:48
-msgid "Choose the version one below the currently installed version"
-msgstr "現在インストールされているバージョンより1つ前のバージョンを選択します"
-
-#: ../../source/designer/advanced-project-setup.rst:52
-msgid "Use case 2 : Work with a milestone release"
-msgstr "ユースケース2:マイルストーンリリースで作業"
-
-#: ../../source/designer/advanced-project-setup.rst:53
-msgid "Milestone releases are snapshots of the current development versions. They allow you to work with new features, but at the same time offer you a stable Designer and engine version that does not change. Refer to this `blogpost <https://community.axonivy.com/d/1319-part-2-developing-in-vs-code-with-a-milestone-release>`_ for a tutorial on how to set it up."
-msgstr "マイルストーンリリースは、現在の開発バージョンのスナップショットです。 それらはあなたが新しい機能を使うことを可能にしますが、同時に変更しない安定したデザイナーおよびエンジン版を提供します。 この `blogpost <https://community.axonivy.com/d/1319-part-2-developing-in-vs-code-with-a-milestone-release>`  を参考にしてください."
-
-#: ../../source/designer/advanced-project-setup.rst:57
-msgid "In short, to work with a specific milestone, for example milestone 34:"
-msgstr "要するに、マイルストーン34などの特定のマイルストーンで動作します"
-
-#: ../../source/designer/advanced-project-setup.rst:59
-msgid "Configure the settings :code:`axonivy.engine.releaseTrain` to :code:`milestone`"
-msgstr "設定 :code:`axonivy.engine.releaseTrain` を :code:`milestone` に設定します"
-
-#: ../../source/designer/advanced-project-setup.rst:61
-msgid "There might pop up a warning that your extension version is not a milestone version and there is a mismatch."
-msgstr "エクステンションバージョンがマイルストーンバージョンではないという警告がポップアップし、ミスマッチがある可能性があります."
-
-#: ../../source/designer/advanced-project-setup.rst:65
-msgid "Choose the version :code:`14.0.34` where the 34 stands for milestone 34"
-msgstr ":code:`14.0.34` バージョンを選択し、34はマイルストーン34を表します"
-
-#: ../../source/designer/advanced-project-setup.rst:66
-msgid "Run the command :code:`Developer: Reload Window` if not prompted"
-msgstr "コマンドを実行する :code:`Developer: プロンプトが表示されていない場合は、Reload Window`"
-
-#: ../../source/designer/advanced-project-setup.rst:68
-msgid "The Designer will not most likely start to download the milestone 34 engine. After the download, you will again be asked to restart the window."
-msgstr "設計者は、マイルストーン34エンジンをダウンロードし始める可能性がほとんどありません。 ダウンロード後、再びウィンドウを再起動するように求められます."
+msgid "To do so, execute the command :code:`Axon Ivy: Configure Engine version`. You can specify either an Engine version in format :code:`<MAJOR>.<MINOR>.<PATCH>` or point to a directory where you have a locally running engine. The command will inform you if your desired engine version you type in is not compatible with the installed Designer version."
+msgstr "そのためには、コマンド :code:`Axon Ivy: Configure Engine version` を実行します。形式 :code:`<MAJOR>.<MINOR>.<PATCH>` の Engine バージョンを指定するか、ローカルで実行している Engine のディレクトリを指定できます。入力した Engine バージョンがインストール済みの Designer バージョンと互換性がない場合、コマンドが通知します。"
 
 #: ../../source/designer/ai-development.rst:2
 msgid "AI-assisted development"
@@ -219,10 +185,11 @@ msgid "The agentic chat does not enforce a specific model or subscription. Just 
 msgstr "エージェントチャットは特定のモデルやサブスクリプションを強制しません。 モデルプロバイダの構成により、選択したベンダーから独自のモデルを持参してください。 独自のモデル <https://code.visualstudio.com/docs/agent-customization/language-models#_bring-your-own-language-model-key>`  を参照."
 
 #: ../../source/designer/ai-development.rst:78
-msgid "The copilot chat is the best default integrated AI harness. However, you can use any third-party harness like Claude Code or Copilot CLI. To bring the ivy development power into any third-party harness, you need to configure our `MCP <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/mcp/mcp.md>`_ for tool provisioning, and also install our `skills <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/skills/skills.md>`_."
-msgstr "Copilot Chat は、統合 AI 環境として最適な既定の選択肢です。ただし、Claude Code や Copilot CLI など、任意のサードパーティ製環境も使用できます。サードパーティ製環境で Ivy の開発機能を利用するには、ツールを提供するための `MCP <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/mcp/mcp.md>`_ を設定し、`skills <https://github.com/axonivy/vscode-designer/blob/release/14.0/doc/skills/skills.md>`_ もインストールする必要があります。"
+msgid "The copilot chat is the best default integrated AI harness. However, you can use any third-party harness like Claude Code or Copilot CLI. To bring the ivy development power into any third-party harness, .. TODO : Update vscode-designer docs for 15.1 you need to configure our `MCP <https://github.com/axonivy/vscode-designer/blob/release/15.1/doc/mcp/mcp.md>`_ for tool provisioning, and also install our `skills <https://github.com/axonivy/vscode-designer/blob/release/15.1/doc/skills/skills.md>`_."
+msgstr "Copilot Chat は、統合 AI ハーネスのデフォルトとして最適です。ただし、Claude Code や Copilot CLI など、任意のサードパーティ製ハーネスも使用できます。サードパーティ製ハーネスで Ivy の開発機能を利用するには、ツールを提供するための `MCP <https://github.com/axonivy/vscode-designer/blob/release/15.1/doc/mcp/mcp.md>`_ を設定し、`skills <https://github.com/axonivy/vscode-designer/blob/release/15.1/doc/skills/skills.md>`_ もインストールする必要があります。"
 
 #: ../../source/designer/commands/index.rst:4
+#: ../../source/engine-guide/reference/engine-config-cli.rst:19
 msgid "Commands"
 msgstr "コマンド"
 
@@ -1171,8 +1138,8 @@ msgid "For a general introduction to VS Code settings, refer to :ref:`designer-b
 msgstr "VS Code 設定の一般的な説明については :ref:`designer-basics-settings` を参照してください。"
 
 #: ../../source/designer/designer-settings.rst:10
-msgid "Open the settings UI to the **Workspace** settings by executing the command :code:`Preferences: Open Workspace Settings (UI)` and then search for :code:`@ext:axonivy.vscode-designer-14`."
-msgstr ":code:` コマンドを実行することで、設定 UI を :code:` に設定します。 設定: ` を開き、:code:` @ext:axonivy.vscode-designer-14` を検索します."
+msgid "Open the settings UI to the **Workspace** settings by executing the command :code:`Preferences: Open Workspace Settings (UI)` and then open Extensions > Axon Ivy."
+msgstr "コマンド :code:`Preferences: Open Workspace Settings (UI)` を実行して設定 UI の **Workspace** 設定を開き、次に Extensions > Axon Ivy を開きます。"
 
 #: ../../source/designer/designer-settings.rst:13
 msgid "Alternatively, you can click the status bar and press :code:`Open Axon Ivy Settings`."
@@ -1207,16 +1174,16 @@ msgid "This setting enables remote debugging for the engine. It allows you to de
 msgstr "この設定を有効にすると、エンジンのリモートデバッグが可能になり、プロジェクトで参照されている Java クラスをデバッグできます。"
 
 #: ../../source/designer/designer-settings.rst:38
-msgid "Release Train"
-msgstr "リリース系列"
+msgid "Engine Version"
+msgstr "Engine バージョン"
 
 #: ../../source/designer/designer-settings.rst:39
-msgid "Advanced use only. This setting should be empty."
-msgstr "高度な使用のみ. この設定は空でなければなりません."
+msgid "Advanced use only. This setting should be empty by default."
+msgstr "高度な用途向けです。この設定はデフォルトでは空にしてください。"
 
 #: ../../source/designer/designer-settings.rst:41
-msgid "Only set it, if you want to work with a specific extension or engine version, as described in :ref:`designer-advanced-setup`"
-msgstr ":ref:`designer-advanced-setup` で説明されているように、特定の拡張子またはエンジンバージョンで動作する場合のみ、設定します"
+msgid "Only set it, if you want to work with a specific engine version, as described in :ref:`designer-advanced-setup`"
+msgstr ":ref:`designer-advanced-setup` の説明に従って、特定の Engine バージョンを使用する場合にのみ設定してください。"
 
 #: ../../source/designer/designer-settings.rst:45
 msgid "Engine URL"
@@ -1610,26 +1577,30 @@ msgid "This guide covers all aspects of the **Axon Ivy Designer**."
 msgstr "このガイドでは、**Axon Ivy Designer** のあらゆる側面を説明します。"
 
 #: ../../source/designer/index.rst:8
-msgid "Starting from version 14, the Axon Ivy Designer is provided as a `VS Code extension <https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-14>`_. This combines the general strengths of the Visual Studio Code IDE with the specific functionality of the Axon Ivy Designer."
-msgstr "バージョン 14 以降、Axon Ivy Designer は `VS Code 拡張機能 <https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-14>`_ として提供されています。Visual Studio Code IDE の幅広い機能と、Axon Ivy Designer 固有の機能を組み合わせて利用できます。"
+msgid "Starting from LTS version 14, the Axon Ivy Designer is provided as a `VS Code extension <https://marketplace.visualstudio.com>`_. This combines the general strengths of the Visual Studio Code IDE with the specific functionality of the Axon Ivy Designer."
+msgstr "LTS バージョン 14 以降、Axon Ivy Designer は `VS Code 拡張機能 <https://marketplace.visualstudio.com>`_ として提供されています。Visual Studio Code IDE の汎用的な強みと Axon Ivy Designer 固有の機能を組み合わせています。"
 
 #: ../../source/designer/index.rst:13
+msgid "Each release has its own extension, e.g. LTS 14 uses \"Axon Ivy PRO Designer 14\", while a LE 15.1 uses \"Axon Ivy PRO Designer 15.1\""
+msgstr "各リリースにはそれぞれ専用の拡張機能があります。たとえば、LTS 14 では「Axon Ivy PRO Designer 14」を、LE 15.1 では「Axon Ivy PRO Designer 15.1」を使用します。"
+
+#: ../../source/designer/index.rst:15
 msgid "In the following, we refer to the Axon Ivy Designer simply as the Designer."
 msgstr "以下では、Axon Ivy Designer を Designer として紹介します."
 
-#: ../../source/designer/index.rst:15
+#: ../../source/designer/index.rst:17
 msgid "This means that the Designer setup consists of three parts:"
 msgstr "つまり、デザイナーのセットアップは3つの部分で構成されます"
 
-#: ../../source/designer/index.rst:17
+#: ../../source/designer/index.rst:19
 msgid "**VS Code IDE** - Managed independently of Axon Ivy. The platform where the Designer runs in."
 msgstr "**VSコードIDE** - Axon Ivyの独立して管理。 デザイナーが実行するプラットフォーム."
 
-#: ../../source/designer/index.rst:18
-msgid "**The VS Code extension \"Axon Ivy PRO Designer 14\"** - The Designer itself, supplied and managed by Axon Ivy, runs within VS Code. It provides the UI for the user to manage, draw and visualize Axon Ivy processes."
-msgstr "**VSコード拡張子 \"Axon Ivy PRO Designer 14\"** - デザイナー自身、Axon Ivyによって供給および管理され、VSコード内で動作します。 ユーザーがAxon Ivyプロセスを管理、描画、視覚化するためのUIを提供します."
+#: ../../source/designer/index.rst:20
+msgid "**The VS Code extension \"Axon Ivy PRO Designer\"** - The Designer itself, supplied and managed by Axon Ivy, runs within VS Code. It provides the UI for the user to manage, draw and visualize Axon Ivy processes."
+msgstr "**VS Code 拡張機能「Axon Ivy PRO Designer」** - Axon Ivy が提供、管理する Designer 本体で、VS Code 内で動作します。ユーザーが Axon Ivy プロセスを管理、描画、視覚化するための UI を提供します。"
 
-#: ../../source/designer/index.rst:19
+#: ../../source/designer/index.rst:21
 msgid "**The Axon Ivy Engine** - Supplied by Axon Ivy, independent from the Designer. Is by default installed automatically by the Designer extension. Refer to :ref:`engine-guide` for more information about the engine. For more advanced setups with specific engine versions, refer to :ref:`designer-advanced-setup`"
 msgstr "**Axon Ivy Engine** - Axon Ivy が提供し、Designer とは独立しています。デフォルトでは Designer 拡張によって自動的にインストールされます。エンジンの詳細については :ref:`engine-guide` を参照してください。特定のエンジンバージョンを使った高度な設定については :ref:`designer-advanced-setup` を参照してください。"
 
@@ -1816,8 +1787,8 @@ msgid "Proxy settings also need to be configured at the JVM level. This is done 
 msgstr "プロキシ設定は JVM レベルで設定する必要があります。 これは、エンジンディレクトリにある ``jvm.options`` ファイルにシステムプロパティを追加することによって行われます."
 
 #: ../../source/designer/installation/comprehensive-requirements.rst:173
-msgid "Locate the Engine downloaded to VS Code's global storage directory, typically at ``%APPDATA%\\Code\\User\\globalStorage\\axonivy.vscode-designer-14\\engines`` (Windows) or ``~/.config/Code/User/globalStorage/axonivy.vscode-designer-14/engines`` (Linux)."
-msgstr "VS Code のグローバルストレージディレクトリにダウンロードされた Engine を確認します。通常、Windows では ``%APPDATA%\\Code\\User\\globalStorage\\axonivy.vscode-designer-14\\engines``、Linux では ``~/.config/Code/User/globalStorage/axonivy.vscode-designer-14/engines`` にあります。"
+msgid "Locate the Engine downloaded to VS Code's global storage directory, typically at ``%APPDATA%\\Code\\User\\globalStorage\\axonivy.vscode-designer-15-1\\engines`` (Windows) or ``~/.config/Code/User/globalStorage/axonivy.vscode-designer-15-1/engines`` (Linux)."
+msgstr "VS Code のグローバルストレージディレクトリにダウンロードされた Engine を確認します。通常、Windows では ``%APPDATA%\\Code\\User\\globalStorage\\axonivy.vscode-designer-15-1\\engines``、Linux では ``~/.config/Code/User/globalStorage/axonivy.vscode-designer-15-1/engines`` にあります。"
 
 #: ../../source/designer/installation/comprehensive-requirements.rst:180
 msgid "Add the following lines to ``<engine-directory>\\configuration\\jvm.options``:"
@@ -1913,118 +1884,118 @@ msgid "Start VS Code."
 msgstr "VS Code を起動します。"
 
 #: ../../source/designer/installation/index.rst:15
-msgid "Install the `Axon Ivy Designer Extension <https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-14>`_ from the VS Code Marketplace. Search for \"Axon Ivy PRO Designer 14\" in the Extensions view and click :guilabel:`Install`. See `VS Code Extensions <https://code.visualstudio.com/docs/configure/extensions/extensions>`_ for more information about installing and managing extensions."
-msgstr "VS Code Marketplace から `Axon Ivy Designer 拡張機能 <https://marketplace.visualstudio.com/items?itemName=axonivy.vscode-designer-14>`_ をインストールします。Extensions ビューで \"Axon Ivy PRO Designer 14\" を検索し、:guilabel:`Install` をクリックします。拡張機能のインストールと管理について詳しくは、`VS Code 拡張機能 <https://code.visualstudio.com/docs/configure/extensions/extensions>`_ を参照してください。"
+msgid "Install the Axon Ivy Designer Extension from the VS Code Marketplace. Search for \"Axon Ivy PRO Designer\" in the Extensions view and click :guilabel:`Install`. See `VS Code Extensions <https://code.visualstudio.com/docs/configure/extensions/extensions>`_ for more information about installing and managing extensions."
+msgstr "VS Code Marketplace から Axon Ivy Designer 拡張機能をインストールします。Extensions ビューで「Axon Ivy PRO Designer」を検索し、:guilabel:`Install` をクリックします。拡張機能のインストールと管理の詳細については、`VS Code 拡張機能 <https://code.visualstudio.com/docs/configure/extensions/extensions>`_ を参照してください。"
 
-#: ../../source/designer/installation/index.rst:21
+#: ../../source/designer/installation/index.rst:18
 msgid "If you are new to the Axon Ivy platform, start with :ref:`getting-productive` to learn about the functionality of Axon Ivy."
 msgstr "Axon Ivyプラットフォームに新しい場合は、Axon Ivyの機能について学ぶために :ref:`getting-productive` から始めましょう."
 
-#: ../../source/designer/installation/index.rst:24
+#: ../../source/designer/installation/index.rst:21
 msgid "Notes & Tips"
 msgstr "ノート&ヒント"
 
-#: ../../source/designer/installation/index.rst:25
+#: ../../source/designer/installation/index.rst:22
 msgid "Keep VS Code up-to-date. VS Code itself has weekly releases and will often prompt you to update. Not doing so might break the Extensions functionality."
 msgstr "VSコードを最新の状態に保ちます。 VSシリーズ コード自体は毎週リリースされ、頻繁に更新するように促します。 そのため、エクステンションの機能が壊れる可能性があります."
 
-#: ../../source/designer/installation/index.rst:26
+#: ../../source/designer/installation/index.rst:23
 msgid "VS Code will take care of updating the extensions automatically. You don't have to configure or update extension versions unless you want to work with a specific version as described in :ref:`designer-advanced-setup`."
 msgstr "VSコードは、エクステンションを自動的に更新するのに役立ちます。 :ref:`designer-advanced-setup` で記述されている特定のバージョンで動作したいと思う場合を除き、拡張バージョンの設定や更新する必要はありません."
 
-#: ../../source/designer/installation/index.rst:27
+#: ../../source/designer/installation/index.rst:24
 msgid "The Axon Ivy extension automatically installs the necessary Java and Maven extensions. They are also kept up-to-date by VS Code. Those extensions are needed for the Axon Ivy extension to work properly. This means that, apart from having a working Java and Maven installation on your system as described in the :ref:`designer-install-comprehensive-requirements`, you don't have to install any other VS Code extensions apart from the Axon Ivy extension itself."
 msgstr "Axon Ivyエクステンションは、必要なJavaとMavenエクステンションを自動的にインストールします。 また、VSコードで最新の状態を維持しています。 Axon Ivy 拡張機能では、Axon Ivy 拡張機能が正常に動作する必要があります。 これは、 :ref:`designer-install-comprehensive-requirements` で記述されているように、システムにJavaとMavenのインストールを動作させることとは別に、Axon Ivyエクステンション自体とは異なるVSコードの拡張子をインストールする必要はありません."
 
-#: ../../source/designer/installation/index.rst:32
+#: ../../source/designer/installation/index.rst:29
 msgid "Designer System Requirements"
 msgstr "Designer のシステム要件"
 
-#: ../../source/designer/installation/index.rst:34
+#: ../../source/designer/installation/index.rst:31
 msgid "These are the detailed requirements to ensure the Axon Ivy Designer works correctly, especially in corporate environments."
 msgstr "これらは、Axon Ivy Designerが、特に企業環境で正しく機能することを確認するための詳細な要件です."
 
-#: ../../source/designer/installation/index.rst:37
+#: ../../source/designer/installation/index.rst:34
 msgid "Some of it should work by default, some of it needs to be handled by IT administrators, and some of it might need to be configured by the end user. Whether a particular requirement needs to be handled and by whom depends on your organization's IT policies and environment. Refer to :ref:`designer-install-comprehensive-requirements` for more information on each item."
 msgstr "デフォルトで動作するものもありますが、一部はIT管理者によって処理される必要があります。また、エンドユーザが設定する必要があるかもしれません。 特定の要件が処理され、組織のITポリシーや環境に依存するかどうか。 各項目の詳細は :ref:`designer-install-comprehensive-requirements` を参照してください."
 
-#: ../../source/designer/installation/index.rst:48
+#: ../../source/designer/installation/index.rst:45
 msgid "Requirement"
 msgstr "システム要件"
 
-#: ../../source/designer/installation/index.rst:49
+#: ../../source/designer/installation/index.rst:46
 msgid "Details"
 msgstr "タスクの詳細"
 
-#: ../../source/designer/installation/index.rst:50
+#: ../../source/designer/installation/index.rst:47
 msgid ":ref:`Java <designer-install-java>`"
 msgstr ":ref:`Java <designer-install-java>`"
 
-#: ../../source/designer/installation/index.rst:51
+#: ../../source/designer/installation/index.rst:48
 msgid "Java Development Kit (JDK) 25 must be installed."
 msgstr "Java開発キット(JDK)25をインストールする必要があります."
 
-#: ../../source/designer/installation/index.rst:52
+#: ../../source/designer/installation/index.rst:49
 msgid ":ref:`Maven <designer-install-maven>`"
 msgstr ":ref:`Maven <designer-install-maven>`"
 
-#: ../../source/designer/installation/index.rst:53
+#: ../../source/designer/installation/index.rst:50
 msgid "Maven version greater than or equal to 3.9.0 but less than 4.0.0 must be installed."
 msgstr "Maven 3.9.0 以上、4.0.0 未満をインストールする必要があります。"
 
-#: ../../source/designer/installation/index.rst:54
+#: ../../source/designer/installation/index.rst:51
 msgid ":ref:`User permissions <designer-install-user-permissions>`"
 msgstr ":ref:`ユーザ権限 <designer-install-user-permissions>`"
 
-#: ../../source/designer/installation/index.rst:55
+#: ../../source/designer/installation/index.rst:52
 msgid "Read/write access to workspace directory, permission to open local ports."
 msgstr "ワークスペースディレクトリへの読み取り/書き込みアクセス権と、ローカルポートを開く権限。"
 
-#: ../../source/designer/installation/index.rst:56
+#: ../../source/designer/installation/index.rst:53
 msgid ":ref:`Localhost <designer-install-integrated-engine>`"
 msgstr ":ref:`ローカルホスト <designer-install-integrated-engine>`"
 
-#: ../../source/designer/installation/index.rst:57
+#: ../../source/designer/installation/index.rst:54
 msgid "Must not be blocked, must bypass the proxy."
 msgstr "ブロックしないでください。プロキシをバイパスする必要があります."
 
-#: ../../source/designer/installation/index.rst:58
+#: ../../source/designer/installation/index.rst:55
 msgid ":ref:`Network access <designer-install-network-access>`"
 msgstr ":ref:`ネットワークアクセス <designer-install-network-access>`"
 
-#: ../../source/designer/installation/index.rst:59
+#: ../../source/designer/installation/index.rst:56
 msgid "Allow ``developer.axonivy.com``, ``market.axonivy.com``, ``maven.axonivy.com``, and ``repo.maven.apache.org`` over HTTPS."
 msgstr "``developer.axonivy.com``、``market.axonivy.com``、``maven.axonivy.com``、および ``repo.maven.apache.org`` を HTTPS 上で許可します."
 
-#: ../../source/designer/installation/index.rst:61
+#: ../../source/designer/installation/index.rst:58
 msgid ":ref:`Proxy <designer-install-proxy-configuration>`"
 msgstr ":ref:`プロキシ <designer-install-proxy-configuration>`"
 
-#: ../../source/designer/installation/index.rst:62
+#: ../../source/designer/installation/index.rst:59
 msgid "Configure for :ref:`Maven <designer-install-proxy-configuration-maven>` and :ref:`JVM <designer-install-proxy-configuration-jvm>`."
 msgstr ":ref:`Maven <designer-install-proxy-configuration-maven>` と :ref:`JVM <designer-install-proxy-configuration-jvm>` の設定を行います."
 
-#: ../../source/designer/installation/index.rst:64
+#: ../../source/designer/installation/index.rst:61
 msgid ":ref:`Custom certificate <designer-install-custom-certificate>`"
 msgstr ":ref:`カスタム証明書 <designer-install-custom-certificate>`"
 
-#: ../../source/designer/installation/index.rst:65
+#: ../../source/designer/installation/index.rst:62
 msgid "Import corporate CA certificate into JVM trust store if the proxy performs SSL/TLS inspection."
 msgstr "プロキシがSSL/TLS検査を実行すると、企業CA証明書をJVM信託店にインポートします."
 
-#: ../../source/designer/installation/index.rst:67
+#: ../../source/designer/installation/index.rst:64
 msgid ":ref:`Virus scanner <designer-install-virus-scanner>`"
 msgstr ":ref:`ウイルススキャナ <designer-install-virus-scanner>`"
 
-#: ../../source/designer/installation/index.rst:68
+#: ../../source/designer/installation/index.rst:65
 msgid "Exclude workspace and Maven local repository directories."
 msgstr "ワークスペースとMavenのローカルリポジトリディレクトリを除外します."
 
-#: ../../source/designer/installation/index.rst:69
+#: ../../source/designer/installation/index.rst:66
 msgid ":ref:`Dev Drive (Windows) <designer-install-dev-drive>`"
 msgstr ":ref:`Devドライブ(Windows) <designer-install-dev-drive>`"
 
-#: ../../source/designer/installation/index.rst:70
+#: ../../source/designer/installation/index.rst:67
 msgid "Consider using a Dev Drive for improved performance."
 msgstr "性能向上のため、Dev Driveを利用してください."
 
@@ -3590,7 +3561,8 @@ msgstr "ファイルの接尾辞"
 #: ../../source/engine-guide/reference/axonivy-engine/files.rst:84
 #: ../../source/engine-guide/reference/axonivy-engine/files.rst:105
 #: ../../source/engine-guide/reference/axonivy-engine/launchers.rst:35
-#: ../../source/engine-guide/reference/engine-config-cli.rst:12
+#: ../../source/engine-guide/reference/engine-config-cli.rst:26
+#: ../../source/engine-guide/reference/engine-config-cli.rst:55
 #: ../../source/engine-guide/reference/setup-wizard.rst:88
 #: ../../source/getting-productive/data-modeling/persistence/persistence-api.rst:387
 #: ../../source/getting-productive/data-modeling/persistence/persistence-api.rst:444
@@ -4715,8 +4687,8 @@ msgid "Deploy a project"
 msgstr "プロジェクトの展開"
 
 #: ../../source/engine-guide/installation/windows/deploy.rst:4
-msgid "Let's deploy an Axon Ivy project to the Axon Ivy Engine. Download the :dev-url:`demo application </maven/com.axonivy.demo/ivy-demos-app/14.0/zip>` and drop it in :file:`[engineDir]/deploy` folder. Refresh the main page of the Axon Ivy Engine. There will be a new section for this deployed app."
-msgstr "Axon IvyプロジェクトをAxon Ivy Engineに展開してみましょう。:dev-url:`demo application </maven/com.axonivy.demo/ivy-demos-app/14.0/zip>` をダウンロードし、:file:`[engineDir]/deploy` フォルダーに配置します。Axon Ivy Engineのメインページを更新してください。この展開されたアプリ用の新しいセクションが表示されます。"
+msgid "Let's deploy an Axon Ivy project to the Axon Ivy Engine. Download the :dev-url:`demo application </maven/com.axonivy.demo/ivy-demos-app/15.1/zip>` and drop it in :file:`[engineDir]/deploy` folder. Refresh the main page of the Axon Ivy Engine. There will be a new section for this deployed app."
+msgstr "Axon Ivy プロジェクトを Axon Ivy Engine にデプロイしましょう。:dev-url:`デモアプリケーション </maven/com.axonivy.demo/ivy-demos-app/15.1/zip>` をダウンロードし、:file:`[engineDir]/deploy` フォルダーに配置します。Axon Ivy Engine のメインページを更新すると、デプロイしたアプリの新しいセクションが表示されます。"
 
 #: ../../source/engine-guide/installation/windows/deploy.rst:9
 msgid "Congratulations, you have installed and configured your first Axon Ivy Engine and deployed your first Axon Ivy project."
@@ -5244,7 +5216,7 @@ msgid "Click on :guilabel:`Add`"
 msgstr ":guilabel:`追加` をクリックします。"
 
 #: ../../source/engine-guide/integration/identity-provider/microsoft-entra-id/microsoft-entra-id-app.rst:30
-#: ../../source/reference/process/process-elements/program-start.rst:36
+#: ../../source/reference/process/process-elements/program-start.rst:47
 msgid "Permission"
 msgstr "権限"
 
@@ -6749,7 +6721,7 @@ msgid ":file:`bin/AxonIvyEngine`"
 msgstr ":file:`bin/AxonIvyEngine`"
 
 #: ../../source/engine-guide/reference/axonivy-engine/launchers.rst:31
-#: ../../source/engine-guide/reference/engine-config-cli.rst:10
+#: ../../source/engine-guide/reference/engine-config-cli.rst:46
 #: ../../source/reference/process/process-elements/start.rst:244
 msgid "Options"
 msgstr "オプション"
@@ -6759,7 +6731,7 @@ msgid "The following options are available for the Axon Ivy Engine:"
 msgstr "Axon Ivy Engine では以下のオプションを使用できます。"
 
 #: ../../source/engine-guide/reference/axonivy-engine/launchers.rst:35
-#: ../../source/engine-guide/reference/engine-config-cli.rst:12
+#: ../../source/engine-guide/reference/engine-config-cli.rst:54
 msgid "Option"
 msgstr "オプション"
 
@@ -7938,6 +7910,7 @@ msgstr "各チャネルには独自の設定があります。チャネルは有
 
 #: ../../source/engine-guide/reference/engine-cockpit/services.rst:31
 #: ../../source/reference/configuration/databases.rst:4
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:62
 msgid "Databases"
 msgstr "データベース"
 
@@ -8345,28 +8318,193 @@ msgid "If your engine runs with a :ref:`license-edition` license, your are able 
 msgstr ":ref:`license-edition` のライセンスでエンジンが動作している場合、 :ref:`クラスタ<cluster>` を定義できます。エンジンコックピットのナビゲーションメニューに［ **クラスタ** ］が表示されます。 実行中のノードの概要ページと、いずれかのノードをクリックした場合は詳細ビューのダイアログが表示されます。"
 
 #: ../../source/engine-guide/reference/engine-config-cli.rst:4
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:7
 msgid "EngineConfigCli"
 msgstr "EngineConfigCli"
 
 #: ../../source/engine-guide/reference/engine-config-cli.rst:6
-msgid "The console program is used to configure the Axon Ivy Engine, i.e., to configure, create or convert the system database."
-msgstr "このコンソールプログラムを使用して、Axon Ivy Engine の設定、すなわちシステムデータベースの設定、作成、変換を行います。"
+msgid "The console program **EngineConfigCli** configures an Axon Ivy Engine from the command line. Use it to automate the setup of an engine, e.g., in scripts or containers. If you prefer a user interface, use the :ref:`setup-wizard` or the :ref:`migration-wizard` instead."
+msgstr "コンソールプログラム **EngineConfigCli** は、コマンドラインから Axon Ivy Engine を設定します。スクリプトやコンテナーなどで Engine のセットアップを自動化するために使用します。ユーザーインターフェースを使う場合は、代わりに :ref:`setup-wizard` または :ref:`migration-wizard` を使用してください。"
 
-#: ../../source/engine-guide/reference/engine-config-cli.rst:14
-msgid "help"
-msgstr "help"
+#: ../../source/engine-guide/reference/engine-config-cli.rst:11
+msgid "You find the program in the :file:`bin` directory of the Axon Ivy Engine:"
+msgstr "このプログラムは Axon Ivy Engine の :file:`bin` ディレクトリにあります。"
 
-#: ../../source/engine-guide/reference/engine-config-cli.rst:14
-msgid "Shows which commands and options are possible."
-msgstr "実行可能なコマンドとオプションを表示します。"
+#: ../../source/engine-guide/reference/engine-config-cli.rst:25
+msgid "Command"
+msgstr "コマンド"
 
-#: ../../source/engine-guide/reference/engine-config-cli.rst:16
-msgid "<command> help"
-msgstr "<command> help"
+#: ../../source/engine-guide/reference/engine-config-cli.rst:27
+msgid ":ref:`config-db <engine-config-cli-config-db>`"
+msgstr ":ref:`config-db <engine-config-cli-config-db>`"
 
-#: ../../source/engine-guide/reference/engine-config-cli.rst:16
-msgid "Get help to a specific command e.g., ``EngineConfigCli config-db help``"
-msgstr "特定のコマンドのヘルプを表示します（例：``EngineConfigCli config-db help``）。"
+#: ../../source/engine-guide/reference/engine-config-cli.rst:28
+msgid "Configures the connection to the system database"
+msgstr "システムデータベースへの接続を設定します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:29
+msgid ":ref:`create-db <engine-config-cli-create-db>`"
+msgstr ":ref:`create-db <engine-config-cli-create-db>`"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:30
+msgid "Creates the configured system database"
+msgstr "設定済みのシステムデータベースを作成します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:31
+msgid ":ref:`drop-db <engine-config-cli-drop-db>`"
+msgstr ":ref:`drop-db <engine-config-cli-drop-db>`"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:32
+msgid "Drops the configured system database"
+msgstr "設定済みのシステムデータベースを削除します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:33
+msgid ":ref:`create-admin <engine-config-cli-create-admin>`"
+msgstr ":ref:`create-admin <engine-config-cli-create-admin>`"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:34
+msgid "Creates or updates an administrator"
+msgstr "管理者を作成または更新します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:35
+msgid ":ref:`set-config <engine-config-cli-set-config>`"
+msgstr ":ref:`set-config <engine-config-cli-set-config>`"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:36
+msgid "Sets one or multiple configurations"
+msgstr "1 つ以上の設定を指定します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:37
+msgid ":ref:`migrate-engine <engine-config-cli-migrate-engine>`"
+msgstr ":ref:`migrate-engine <engine-config-cli-migrate-engine>`"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:38
+msgid "Migrates an old Axon Ivy Engine installation"
+msgstr "古い Axon Ivy Engine のインストール環境を移行します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:39
+msgid ":ref:`migrate-project <engine-config-cli-migrate-project>`"
+msgstr ":ref:`migrate-project <engine-config-cli-migrate-project>`"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:40
+msgid "Migrates Axon Ivy projects to the latest version"
+msgstr "Axon Ivy プロジェクトを最新バージョンに移行します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:42
+msgid "Run the program without a command to list all available commands."
+msgstr "コマンドを指定せずにプログラムを実行すると、使用可能なコマンドがすべて表示されます。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:48
+msgid "The following options are available for every command:"
+msgstr "すべてのコマンドで次のオプションを使用できます。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:56
+msgid "``-h``, ``--help``, ``help``"
+msgstr "``-h``, ``--help``, ``help``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:57
+msgid "Shows the help of the command, e.g., ``EngineConfigCli config-db help``"
+msgstr "コマンドのヘルプを表示します（例：``EngineConfigCli config-db help``）。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:58
+msgid "``-v``, ``--verbose``"
+msgstr "``-v``, ``--verbose``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:59
+msgid "Sets the log level to info. The default log level is warn."
+msgstr "ログレベルを info に設定します。デフォルトのログレベルは warn です。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:60
+msgid "``-d``, ``--debug``"
+msgstr "``-d``, ``--debug``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:61
+msgid "Sets the log level to debug"
+msgstr "ログレベルを debug に設定します"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:62
+msgid "``-q``, ``--quiet``"
+msgstr "``-q``, ``--quiet``"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:63
+msgid "Suppresses normal output. Only errors are shown."
+msgstr "通常の出力を抑制し、エラーのみを表示します。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:69
+msgid "config-db"
+msgstr "config-db"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:71
+msgid "Configures the connection to the system database in :ref:`ivy-yaml`. You need to provide the JDBC driver, the connection URL, the user, and the password. You can add further connection properties in the format ``key=value``."
+msgstr ":ref:`ivy-yaml` でシステムデータベースへの接続を設定します。JDBC ドライバー、接続 URL、ユーザー、パスワードを指定する必要があります。``key=value`` 形式で追加の接続プロパティを指定できます。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:81
+msgid "Run ``EngineConfigCli config-db help`` to get an example for each supported database system."
+msgstr "``EngineConfigCli config-db help`` を実行すると、サポートされている各データベースシステムの例が表示されます。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:88
+msgid "create-db"
+msgstr "create-db"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:90
+msgid "Creates the system database. Configure the connection with :ref:`config-db <engine-config-cli-config-db>` first."
+msgstr "システムデータベースを作成します。最初に :ref:`config-db <engine-config-cli-config-db>` で接続を設定してください。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:97
+msgid "You can provide creation parameters in the format ``key=value``, e.g., for Oracle:"
+msgstr "作成パラメーターは ``key=value`` 形式で指定できます（Oracle の例）。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:108
+msgid "drop-db"
+msgstr "drop-db"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:110
+msgid "Drops the configured system database. You need to provide the credentials of a database user with the permission to drop the database."
+msgstr "設定済みのシステムデータベースを削除します。データベースを削除する権限を持つデータベースユーザーの認証情報を指定する必要があります。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:118
+msgid "This command deletes all data in the system database."
+msgstr "このコマンドは、システムデータベース内のすべてのデータを削除します。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:124
+msgid "create-admin"
+msgstr "create-admin"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:126
+msgid "Creates an administrator or updates an existing one. The full name and the email address are optional. See also :ref:`engine-administrators`."
+msgstr "管理者を作成するか、既存の管理者を更新します。氏名とメールアドレスは省略可能です。:ref:`engine-administrators` も参照してください。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:137
+msgid "set-config"
+msgstr "set-config"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:139
+msgid "Sets one or multiple configurations in :ref:`ivy-yaml`."
+msgstr ":ref:`ivy-yaml` で 1 つ以上の設定を指定します。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:149
+msgid "migrate-engine"
+msgstr "migrate-engine"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:151
+msgid "Migrates the configuration, data, and databases of an old Axon Ivy Engine installation to the new Axon Ivy Engine. Run the command in the new engine and provide the directory of the old one. The old engine must be stopped. Consult the :ref:`migration` chapter before you migrate an engine."
+msgstr "古い Axon Ivy Engine の設定、データ、データベースを新しい Axon Ivy Engine に移行します。新しい Engine でコマンドを実行し、古い Engine のディレクトリを指定してください。古い Engine は停止しておく必要があります。Engine を移行する前に :ref:`migration` の章を参照してください。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:160
+msgid "If you install the new engine in the same place as the old one (in-place migration), the command changes the existing configuration files. This does not work if these files are read-only, which is common in container environments. In this case, use the option ``--use-temp-config-dir``:"
+msgstr "新しい Engine を古い Engine と同じ場所にインストールする場合（インプレース移行）、このコマンドは既存の設定ファイルを変更します。コンテナー環境でよくあるように、これらのファイルが読み取り専用の場合は機能しません。その場合は、オプション ``--use-temp-config-dir`` を使用してください。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:169
+msgid "The migrated configuration files are then written to the directory :file:`work/engine-migration-configuration`. After the migration, you must manually add these files to the configuration of the engine."
+msgstr "移行された設定ファイルは :file:`work/engine-migration-configuration` ディレクトリに書き込まれます。移行後、これらのファイルを Engine の設定に手動で追加する必要があります。"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:177
+msgid "migrate-project"
+msgstr "migrate-project"
+
+#: ../../source/engine-guide/reference/engine-config-cli.rst:179
+msgid "Migrates one or multiple Axon Ivy projects to the latest version. Provide the relative or absolute paths to the project directories."
+msgstr "1 つ以上の Axon Ivy プロジェクトを最新バージョンに移行します。プロジェクトディレクトリへの相対パスまたは絶対パスを指定してください。"
 
 #: ../../source/engine-guide/reference/index.rst:2 ../../source/index.rst:13
 #: ../../source/reference/index.rst:2
@@ -8640,26 +8778,26 @@ msgid "``Session.RenewIdOnLogin`` should always be set to ``true``, so that the 
 msgstr "ログイン後にセッション ID が更新されるように、``Session.RenewIdOnLogin`` は常に ``true`` に設定してください。"
 
 #: ../../source/engine-guide/security/axonivy-engine/features.rst:36
-msgid "Since Axon Ivy 14.0.3, macro expansion is disabled by default in the ``IvyContentServlet`` and ``IvyPageServlet``. This does not affect JSP end pages. The behavior can be changed with the ``WebServer.Servlet.IvyContentServlet.MacroExpansion`` and ``WebServer.Servlet.IvyPageServlet.MacroExpansion`` settings."
-msgstr "Axon Ivy 14.0.3 以降、``IvyContentServlet`` と ``IvyPageServlet`` ではマクロ展開が既定で無効になっています。これは JSP 終了ページには影響しません。この動作は、``WebServer.Servlet.IvyContentServlet.MacroExpansion`` および ``WebServer.Servlet.IvyPageServlet.MacroExpansion`` の設定で変更できます。"
+msgid "Since Axon Ivy 14.0.3, macro expansion is disabled by default in the ``IvyContentServlet`` and ``IvyPageServlet``. The behavior can be changed with the ``WebServer.Servlet.IvyContentServlet.MacroExpansion`` and ``WebServer.Servlet.IvyPageServlet.MacroExpansion`` settings."
+msgstr "Axon Ivy 14.0.3 以降、``IvyContentServlet`` と ``IvyPageServlet`` ではマクロ展開がデフォルトで無効になっています。この動作は、``WebServer.Servlet.IvyContentServlet.MacroExpansion`` および ``WebServer.Servlet.IvyPageServlet.MacroExpansion`` の設定で変更できます。"
 
-#: ../../source/engine-guide/security/axonivy-engine/features.rst:41
+#: ../../source/engine-guide/security/axonivy-engine/features.rst:40
 msgid "Since Axon Ivy Engine 14.0.3, the ``WebServer.Servlet.IvyFileServlet.RequireAuthentication`` setting should remain set to ``true``. This requires authentication to download application files and restricts case documents to users involved in the case. Setting it to ``false`` allows anonymous downloads."
 msgstr "Axon Ivy Engine 14.0.3 以降、``WebServer.Servlet.IvyFileServlet.RequireAuthentication`` は ``true`` のままにしてください。この設定により、アプリケーションファイルのダウンロードに認証が必要となり、ケース文書へのアクセスはそのケースに関与するユーザーに制限されます。``false`` にすると、匿名でダウンロードできるようになります。"
 
-#: ../../source/engine-guide/security/axonivy-engine/features.rst:46
+#: ../../source/engine-guide/security/axonivy-engine/features.rst:45
 msgid "By default, all cookies (including the session cookies ``JSESSIONID`` and ``IVYSESSIONID``) have the ``same-site`` cookie header set to ``lax``. You can disable or harden XSS cookie restrictions in :ref:`context-xml`."
 msgstr "デフォルトでは、セッション Cookie ``JSESSIONID`` と ``IVYSESSIONID`` を含むすべての Cookie で、``same-site`` Cookie ヘッダーの値が ``lax`` に設定されています。:ref:`context-xml` で XSS 対策の Cookie 制限を無効化または強化できます。"
 
-#: ../../source/engine-guide/security/axonivy-engine/features.rst:51
+#: ../../source/engine-guide/security/axonivy-engine/features.rst:50
 msgid "TLS"
 msgstr "TLS"
 
-#: ../../source/engine-guide/security/axonivy-engine/features.rst:53
+#: ../../source/engine-guide/security/axonivy-engine/features.rst:52
 msgid "TLS versions 1.2 and 1.3 are enabled by default. You can disable TLS version 1.2 by setting the Java system property ``jdk.tls.client.protocols`` to value ``\"TLSv1.3\"`` in the :ref:`configuration/jvm.options <jvm-options>` file."
 msgstr "TLS バージョン 1.2 と 1.3 がデフォルトで有効になっています :ref:`configuration/jvm.options <jvm-options>` ァイルで Java システムプロパティ ``jdk.tls.client.protocols`` の値を ``\"TLSv1.3\"`` に設定して、TLS バージョン 1.2 を無効にすることができます。"
 
-#: ../../source/engine-guide/security/axonivy-engine/features.rst:56
+#: ../../source/engine-guide/security/axonivy-engine/features.rst:55
 msgid "See also property ``jdk.tls.disabledAlgorithms`` that can be set in the JVM's ``conf/security/java.security`` file for more options."
 msgstr "JVM の ``conf/security/java.security`` ファイルで設定できるその他のオプションについては、``jdk.tls.disabledAlgorithms`` プロパティも参照してください。"
 
@@ -8741,8 +8879,8 @@ msgid "Rate limits control the number of requests a certain client can do in a c
 msgstr "レート制限は、特定のクライアントが一定時間内に行うことができるリクエストの数を制御します。クライアントが許容数を超えるリクエストを行った場合、一定時間ブロックされるか、エラーになります（503 Service Temporary Unavailable など）。"
 
 #: ../../source/engine-guide/security/dos-brute-force-attack-prevention.rst:16
-msgid "Have a look at our `ivy-reverse-proxy-ngnix-fail2ban docker examples <https://github.com/axonivy/docker-samples/tree/master/ivy-reverse-proxy-nginx-fail2ban>`_ to see how rate limits can be configured with :ref:`NGINX reverse proxy <reverse-proxy-nginx>`."
-msgstr ":ref:`NGINX リバースプロキシ<reverse-proxy-nginx>` でレート制限を設定する方法については、 `ivy-reverse-proxy-ngnix-fail2ban Docker の例 <https://github.com/axonivy/docker-samples/tree/master/ivy-reverse-proxy-nginx-fail2ban>`_ を参照してください。"
+msgid "Have a look at our `ivy-reverse-proxy-ngnix-fail2ban docker examples <https://github.com/axonivy/docker-samples/tree/main/ivy-reverse-proxy-nginx-fail2ban>`_ to see how rate limits can be configured with :ref:`NGINX reverse proxy <reverse-proxy-nginx>`."
+msgstr ":ref:`NGINX リバースプロキシ <reverse-proxy-nginx>` でレート制限を設定する方法については、 `ivy-reverse-proxy-ngnix-fail2ban Docker の例 <https://github.com/axonivy/docker-samples/tree/main/ivy-reverse-proxy-nginx-fail2ban>`_ を参照してください。"
 
 #: ../../source/engine-guide/security/dos-brute-force-attack-prevention.rst:20
 msgid "Network Banning"
@@ -8753,8 +8891,8 @@ msgid "Some tools can analyze log files from a :ref:`reverse proxy server <rever
 msgstr "いくつかのツールは、 :ref:`リバースプロキシサーバー<reverse-proxy>` からのログファイルを分析し、不正な行動をするクライアントを BAN できます。不正なクライアントの IP アドレスを停止するネットワークレベル、またはアプリケーションレベルで BAN することができます。"
 
 #: ../../source/engine-guide/security/dos-brute-force-attack-prevention.rst:25
-msgid "Have a look at our `ivy-reverse-proxy-ngnix-fail2ban docker examples <https://github.com/axonivy/docker-samples/tree/master/ivy-reverse-proxy-nginx-fail2ban>`_ to see how to configure network banning with `fail2ban <https://github.com/fail2ban/fail2ban>`_."
-msgstr "`fail2ban <https://github.com/fail2ban/fail2ban>`_ を使用してネットワークの使用禁止を設定する方法については、 `ivy-reverse-proxy-ngnix-fail2ban Docker の例 <https://github.com/axonivy/docker-samples/tree/master/ivy-reverse-proxy-nginx-fail2ban>`_ を参照してください。"
+msgid "Have a look at our `ivy-reverse-proxy-ngnix-fail2ban docker examples <https://github.com/axonivy/docker-samples/tree/main/ivy-reverse-proxy-nginx-fail2ban>`_ to see how to configure network banning with `fail2ban <https://github.com/fail2ban/fail2ban>`_."
+msgstr "`ivy-reverse-proxy-ngnix-fail2ban Docker の例 <https://github.com/axonivy/docker-samples/tree/main/ivy-reverse-proxy-nginx-fail2ban>`_ を参照すると、`fail2ban <https://github.com/fail2ban/fail2ban>`_ を使ってネットワークでのアクセス禁止を設定する方法がわかります。"
 
 #: ../../source/engine-guide/security/dos-brute-force-attack-prevention.rst:29
 msgid "Axon Ivy Login Pages (Brute Force Attack)"
@@ -9569,8 +9707,8 @@ msgid "Place your production project and its test project at the root of your wo
 msgstr "本番プロジェクトとそのテストプロジェクトをワークスペースのルートに配置します。この例では、プロジェクト名は ``crm`` と ``crmIntegrationTests`` です。"
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:189
-msgid "Create a :file:`pom.xml` at the workspace root. You can also refer to the `pom.xml in the project-build-examples repository <https://github.com/axonivy/project-build-examples/blob/master/compile-test/pom.xml>`__. In the **modules** section, add a **module** entry for each project using its path relative to the workspace root. The example below uses ``crm`` and ``crmIntegrationTests``:"
-msgstr "ワークスペースのルートに :file:`pom.xml` を作成します。`project-build-examples リポジトリ内の pom.xml <https://github.com/axonivy/project-build-examples/blob/master/compile-test/pom.xml>`__ も参照できます。**modules** セクションに、ワークスペースのルートからの相対パスを使って各プロジェクトの **module** エントリを追加します。以下の例では ``crm`` と ``crmIntegrationTests`` を使用します。"
+msgid "Create a :file:`pom.xml` at the workspace root. You can also refer to the `pom.xml in the project-build-examples repository <https://github.com/axonivy/project-build-examples/blob/main/compile-test/pom.xml>`__. In the **modules** section, add a **module** entry for each project using its path relative to the workspace root. The example below uses ``crm`` and ``crmIntegrationTests``:"
+msgstr "ワークスペースのルートに :file:`pom.xml` を作成します。`project-build-examples リポジトリの pom.xml <https://github.com/axonivy/project-build-examples/blob/main/compile-test/pom.xml>`__ も参照できます。**modules** セクションに、ワークスペースのルートからの相対パスを使って各プロジェクトの **module** エントリを追加します。以下の例では ``crm`` と ``crmIntegrationTests`` を使用します。"
 
 #: ../../source/getting-productive/ci-testing/web-testing.rst:199
 msgid "For this example, the folder structure looks as follows:"
@@ -11449,7 +11587,7 @@ msgstr "例えば、ユーザーがタスクを完了すると、自分のタス
 
 #: ../../source/getting-productive/user-interface/default-pages/index.rst:16
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:79
-#: ../../source/reference/process/process-elements/program-start.rst:69
+#: ../../source/reference/process/process-elements/program-start.rst:80
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:80
 msgid "Implementation"
 msgstr "実装"
@@ -11571,6 +11709,7 @@ msgid "Task List"
 msgstr "タスクリスト"
 
 #: ../../source/getting-productive/user-interface/index.rst:2
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:102
 msgid "User Interface"
 msgstr "ユーザーインターフェース"
 
@@ -11587,8 +11726,8 @@ msgid "For application-based views that do not need process or task data, you ca
 msgstr "プロセスデータやタスクデータが不要なアプリケーションベースのビューには、:ref:`静的ページ <static-jsf-pages>` で JSF を使用できます。静的 XHTML ページはワークフローの終了ページとしても使用でき、その場合はページからワークフローデータを利用できます。"
 
 #: ../../source/getting-productive/user-interface/index.rst:12
-msgid "You can also use plain HTML or JSP :ref:`user-interface-web-page` to display an end page."
-msgstr "また、プレーン HTML や JSP :ref:`user-interface-web-page` を使用して、終了ページを表示することもできます。"
+msgid "You can also use a plain HTML :ref:`user-interface-web-page` to display an end page."
+msgstr "終了ページの表示には、プレーン HTML の :ref:`user-interface-web-page` も使用できます。"
 
 #: ../../source/getting-productive/user-interface/static-jsf-pages.rst:4
 msgid "Static JSF Pages"
@@ -12539,126 +12678,110 @@ msgid "Such content is embedded within a business process by using end pages for
 msgstr "このようなコンテンツは、プロセス内のさまざまな要素に対してエンドページを使用することで、ビジネスプロセスに埋め込まれます（:ref:`process-element-end-page`、:ref:`process-element-task-switch-event`、または :ref:`process-element-task-switch-gateway` 要素）。プロセスが当該要素に到達すると、定義されたコンテンツがユーザーに表示されます。"
 
 #: ../../source/getting-productive/user-interface/web-page/index.rst:16
-msgid "You are free to use HTML-based content (plain HTML, JSP) or other resources (such as images, text files, and many more) as long as they can be displayed in a web browser."
-msgstr "ウェブブラウザで表示できるものであれば、HTML ベースのコンテンツ（プレーン HTML、JSP）などのリソース（画像、テキストファイルなど）を自由に使用できます。"
+msgid "You are free to use plain HTML or other resources (such as images, text files, and many more) as long as they can be displayed in a web browser. If you want to show process data on the page, use a :ref:`static JSF page <static-jsf-pages>` instead."
+msgstr "ウェブブラウザーで表示できるものであれば、プレーン HTML や画像、テキストファイルなどのリソースを自由に使用できます。ページにプロセスデータを表示する場合は、代わりに :ref:`静的 JSF ページ <static-jsf-pages>` を使用してください。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:22
-msgid "When you re-use resources like JSP pages in different process elements, you need to carefully consider how to integrate the content with the process. When you access members of the data class (e.g., in the JSP) you must ensure that this member is accessible in all processes that use the resource. Furthermore, in Web Page elements you need to ensure that"
-msgstr "JSP ページなどのリソースをさまざまなプロセス要素で再利用する場合は、コンテンツとプロセスの統合方法を慎重に検討する必要があります。（JSP などで）データクラスのメンバーにアクセスする際、そのメンバーがリソースを使用するすべてのプロセスでアクセス可能であることを確認してください。さらに、ウェブページ要素では、以下を確認する必要があります。"
+#: ../../source/getting-productive/user-interface/web-page/index.rst:23
+msgid "When you re-use resources like static JSF pages in different process elements, you need to carefully consider how to integrate the content with the process. When you access members of the data class (e.g., in the static JSF page) you must ensure that this member is accessible in all processes that use the resource. Furthermore, in Web Page elements you need to ensure that"
+msgstr "静的 JSF ページなどのリソースを複数のプロセス要素で再利用する場合は、そのコンテンツをプロセスにどう統合するかを慎重に検討する必要があります。データクラスのメンバー（静的 JSF ページ内など）にアクセスする場合は、そのリソースを使用するすべてのプロセスでメンバーにアクセスできることを確認してください。さらに、Web Page 要素では、次の点を確認してください。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:29
+#: ../../source/getting-productive/user-interface/web-page/index.rst:30
 msgid "there is a way to continue with the process, e.g., an out-link, and"
 msgstr "アウトリンクなど、プロセスを続行する手段があること。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:30
+#: ../../source/getting-productive/user-interface/web-page/index.rst:31
 msgid "this continuation is valid in all use cases of the resource."
 msgstr "プロセスの継続がリソースのすべてのユースケースで有効であること。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:34
+#: ../../source/getting-productive/user-interface/web-page/index.rst:35
 msgid "Please bear in mind that web pages can only be used if a single HTTP request is available from the client. This means that you *cannot* use web pages if at least one of the following conditions apply:"
 msgstr "クライアントからの HTTP リクエストが 1 つの場合のみ、ウェブページを使用できることに留意してください。つまり、以下の条件が 1 つ以上当てはまる場合、ウェブページを使用することは *できません*。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:38
+#: ../../source/getting-productive/user-interface/web-page/index.rst:39
 msgid "The current request was not triggered by HTTP (e.g., started by an Event Bean)."
 msgstr "現在のリクエストが HTTP によってトリガーされていない（イベント Bean によって開始されたなど）。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:41
+#: ../../source/getting-productive/user-interface/web-page/index.rst:42
 msgid "The current task is executed by SYSTEM."
 msgstr "現在のタスクがシステムによって実行されている。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:43
+#: ../../source/getting-productive/user-interface/web-page/index.rst:44
 msgid "The process is running in a parallel execution section, e.g., after a *Split* element."
 msgstr "*分割* 要素の後など、並列実行セクションでプロセスが実行中である。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:50
+#: ../../source/getting-productive/user-interface/web-page/index.rst:51
 msgid "Creating and Editing Web Pages From Within the Process"
 msgstr "プロセス内からのウェブページの作成と編集"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:52
+#: ../../source/getting-productive/user-interface/web-page/index.rst:53
 msgid "A web page can be created or accessed directly from the process. Open the inscription of any page-capable process element. Depending on whether the page is already defined or not, you will be presented with either of the two scenarios described below."
 msgstr "ウェブページは、プロセスから直接、作成／アクセスできます。ページに対応可能な任意のプロセス要素のインスクリプションを開きます。ページがすでに定義されているかどうかによって、以下の 2 つのシナリオのいずれかが発生します。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:57
+#: ../../source/getting-productive/user-interface/web-page/index.rst:58
 msgid "|end-page-inscription|"
 msgstr "|end-page-inscription|"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:142
+#: ../../source/getting-productive/user-interface/web-page/index.rst:112
 msgid "end-page-inscription"
 msgstr "end-page-inscription"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:60
+#: ../../source/getting-productive/user-interface/web-page/index.rst:61
 msgid "No Page Has Been Specified Yet"
 msgstr "ページがまだ指定されていない場合"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:62
+#: ../../source/getting-productive/user-interface/web-page/index.rst:63
 msgid "You can define the Web Page that should be displayed by using one of the following three methods:"
 msgstr "以下の 3 つの方法のいずれかを使用して、表示するウェブページを定義できます。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:65
+#: ../../source/getting-productive/user-interface/web-page/index.rst:66
 msgid "Enter the path to an existing page manually. Specify a path to a web content file (e.g., ``commonPages/infoPage.html``). Web content paths are always specified relative to the ``webContent`` folder of the current project. If you enter a path to a non-existing web content resource, then pressing the |open-file| button will create an empty file at the specified location in the ``webContent`` folder and open Eclipse's default editor on it."
 msgstr "既存ページへのパスを手動で入力します。ウェブコンテンツファイルへのパスを指定してください（例：``commonPages/infoPage.html``）。ウェブコンテンツパスは常に、現在のプロジェクトの ``webContent`` フォルダーに対して相対的に指定します。既存でないウェブコンテンツリソースへのパスを入力する場合は、|open-file| ボタンを押して、``webContent`` フォルダーの指定された場所に空のファイルを作成し、Eclipse のデフォルトのエディターを開きます。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:143
+#: ../../source/getting-productive/user-interface/web-page/index.rst:113
 msgid "open-file"
 msgstr "open-file"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:72
+#: ../../source/getting-productive/user-interface/web-page/index.rst:73
 msgid "Select an existing page from the :ref:`CMS <CMS>` by using the |browser| button. You can select any file, but a ``wrong type`` error will be displayed if the selected content object is not suitable as a page."
 msgstr "|browser| ボタンを使用して、 :ref:`CMS <CMS>` から既存ページを選択します。 by using the You can select any file, but a ``wrong type`` error will be displayed if the selected content object is not suitable as a page."
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:145
+#: ../../source/getting-productive/user-interface/web-page/index.rst:115
 msgid "browser"
 msgstr "browser"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:78
+#: ../../source/getting-productive/user-interface/web-page/index.rst:79
 msgid "A Page is Already Specified"
 msgstr "ページがすでに指定されている場合"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:80
+#: ../../source/getting-productive/user-interface/web-page/index.rst:81
 msgid "Click on |open-file| to open the specified page with the system's default editor so that you can edit its contents. You can change the default editor for any file type by opening *Window/Preferences* and navigating to */General/Editors/File Associations*."
 msgstr "|open-file| をクリックして、システムのデフォルトのエディターで指定されたページを開き、コンテンツを編集します。*Window/Preferences* を開き、*/General/Editors/File Associations* に移動して、ファイルのタイプのデフォルトのエディターを変更できます。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:85
+#: ../../source/getting-productive/user-interface/web-page/index.rst:86
 msgid "Alternatively, you can use the |browser| button to select an entirely different page to be displayed."
 msgstr "または、|browser| ボタンを使用し、まったく異なるページを選択して表示できます。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:88
+#: ../../source/getting-productive/user-interface/web-page/index.rst:89
 msgid "You can also edit the specified path manually if you like."
 msgstr "また、指定されたパスを手動で編集することもできます。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:92
-msgid "JSP Page"
-msgstr "JSP ページ"
-
-#: ../../source/getting-productive/user-interface/web-page/index.rst:94
-msgid "Inside of a JSP page, you can make use of the :ref:`Environment Variable Ivy <ivyscript-reference-environmentvariable>`. It is imported and declared as follows:"
-msgstr "JSP ページ内では :ref:`Ivy 環境変数<ivyscript-reference-environmentvariable>` 使用できます。以下のようにインポートされ、宣言されます。"
-
-#: ../../source/getting-productive/user-interface/web-page/index.rst:103
-msgid "You can also use the *in* object (i.e., process data) of the process where the associated process element is located. You can access the process data by using the ``ivy.html.get()`` method, e.g.,"
-msgstr "また、関連付けられたプロセス要素が配置されるプロセスの *in* オブジェクト（プロセスデータ）を使用することもできます。例えば、 ``ivy.html.get()`` メソッドを使用して、プロセスデータにアクセスできます。"
-
-#: ../../source/getting-productive/user-interface/web-page/index.rst:112
-msgid "Furthermore, you can insert references to content from the :file:`webContent` directory into your JSP content objects, e.g.,"
-msgstr "さらに、コンテンツへの参照を :file:`webContent` ディレクトリから JSP コンテンツオブジェクトに挿入できます。"
-
-#: ../../source/getting-productive/user-interface/web-page/index.rst:125
+#: ../../source/getting-productive/user-interface/web-page/index.rst:95
 msgid "Web Pages Storage"
 msgstr "ウェブページの格納"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:127
+#: ../../source/getting-productive/user-interface/web-page/index.rst:97
 msgid "The page that is displayed is stored in the :file:`webContent` folder of the project."
 msgstr "表示されるページは、プロジェクトの :file:`webContent` フォルダーに格納されます。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:130
+#: ../../source/getting-productive/user-interface/web-page/index.rst:100
 msgid "Pages in the web content folder can be stored in any hierarchy below the project's web content folder (it is not allowed to use or reference content that is stored outside the project's web content folder). You can use any type as long as it is possible to render it in the user's browser."
 msgstr "ウェブコンテンツフォルダーのページは、プロジェクトのウェブコンテンツフォルダーの下にある任意の階層に格納できます（プロジェクトのウェブコンテンツフォルダーの外部に格納されたコンテンツを使用、参照することはできません）。ユーザーのブラウザに表示できるものであれば、どのタイプでも使用できます。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:137
+#: ../../source/getting-productive/user-interface/web-page/index.rst:107
 msgid "Some browsers delegate the displaying of certain file types to plugins and/or applications depending on the configuration of the client. Thus, this behavior cannot be controlled by Ivy."
 msgstr "ブラウザの中には、クライアントの設定によって、特定のファイルタイプの表示をプラグインやアプリケーションに委任するものがあります。この動作は Ivy では制御できません。"
 
-#: ../../source/getting-productive/user-interface/web-page/index.rst:151
+#: ../../source/getting-productive/user-interface/web-page/index.rst:121
 msgid "Web Pages can be accessed without starting a process. This allows you to create for example a translated start page with some process start links. See also chapter :ref:`display cms content <cms-display-content>`."
 msgstr "プロセスを開始せずに、ウェブページにアクセスできるため、例えば、プロセス開始リンクを含む翻訳された開始ページを作成できます。 :ref:`コンテンツの表示<cms-display-content>` の章も参照してください。"
 
@@ -18409,110 +18532,102 @@ msgid "Please note that it is necessary that the Java code which makes use of th
 msgstr "``ivy`` コンテキスト変数を使用する Java コードは、Axon Ivy リクエスト内で実行する必要があることに注意してください。そうでない場合、コンテキスト情報を入手できず、ほとんどの場合、``EnvironmentNotAvailableException`` が発生します。"
 
 #: ../../source/reference/process/ivyscript/reference.rst:289
-msgid "**Access from JSP:**"
-msgstr "**JSP からのアクセス：**"
-
-#: ../../source/reference/process/ivyscript/reference.rst:291
-msgid "The ``ivy`` variable is also accessible from JSP. You can import the class :public-api:`ch.ivyteam.ivy.page.engine.jsp.IvyJSP </ch/ivyteam/ivy/page/engine/jsp/IvyJSP.html>` and declare the variable ``ivy`` in your JSP as follows:"
-msgstr "``ivy`` 変数は JSP からもアクセスできます。 :public-api:`ch.ivyteam.ivy.page.engine.jsp.IvyJSP </ch/ivyteam/ivy/page/engine/jsp/IvyJSP.html>` ラスをインポートし、JSP 内で以下のように ``ivy`` 変数を宣言します。"
-
-#: ../../source/reference/process/ivyscript/reference.rst:301
 msgid "The following environment objects are available on ``ivy`` (details of the objects are described in the :public-api:`Public API </>`):"
 msgstr "``ivy`` では、次の環境オブジェクトが利用可能です（オブジェクトの詳細は、「 :public-api:`Public API </>` 」に記載されています）："
 
-#: ../../source/reference/process/ivyscript/reference.rst:304
+#: ../../source/reference/process/ivyscript/reference.rst:292
 msgid "``cal`` - an :public-api:`IDefaultBusinessCalendar </ch/ivyteam/ivy/application/calendar/IDefaultBusinessCalendar.html>` object that gives access to business calendar information and calculations."
 msgstr "``cal`` - :public-api:`IDefaultBusinessCalendar </ch/ivyteam/ivy/application/calendar/IDefaultBusinessCalendar.html>` ブジェクトで、ビジネスカレンダーの情報と計算にアクセスできます。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:307
+#: ../../source/reference/process/ivyscript/reference.rst:295
 msgid "``request`` - an :public-api:`ProjectRequest </ch/ivyteam/ivy/request/ProjectRequest.html>` object, the representation of the request against the server to execute the current step"
 msgstr "``request`` - :public-api:`ProjectRequest </ch/ivyteam/ivy/request/ProjectRequest.html>` オブジェクトで、現在のステップを実行するためにサーバーへ送信するリクエストを表します。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:311
+#: ../../source/reference/process/ivyscript/reference.rst:299
 msgid "``response`` - an :public-api:`IResponse </ch/ivyteam/ivy/request/IResponse.html>` object, the response of the Axon Ivy Engine on the request to execute the most current step"
 msgstr "``response`` - :public-api:`IResponse </ch/ivyteam/ivy/request/IResponse.html>` ブジェクトで、最新のステップの実行要求に対する Axon Ivy Engine の応答です。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:314
+#: ../../source/reference/process/ivyscript/reference.rst:302
 msgid "``wf`` - an :public-api:`IWorkflowContext </ch/ivyteam/ivy/workflow/IWorkflowContext.html>` object giving access to all workflow objects (all tasks, all cases) of all users for the application under execution. Can be used to build a whole workflow administration UI application, find tasks, cases, do statistics, etc. There is a workflow context for each application and vice versa."
 msgstr "``wf`` - :public-api:`IWorkflowContext </ch/ivyteam/ivy/workflow/IWorkflowContext.html>` ブジェクトで、実行中のアプリケーションのすべてのユーザーのすべてのワークフローオブジェクト（すべてのタスク、すべてのケース）にアクセスできます。ワークフロー管理 UI アプリケーション全体の構築、タスク、ケースの検索、統計などに使用できます。各アプリケーションにはワークフローコンテキストがあり、各ワークフローコンテキストにはアプリケーションがあります。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:320
+#: ../../source/reference/process/ivyscript/reference.rst:308
 msgid "``session`` - an :public-api:`IWorkflowSession </ch/ivyteam/ivy/workflow/IWorkflowSession.html>` object gives access to all workflow objects (task and cases) that belongs to the user of the current session. A workflow object belongs to a user if:"
 msgstr "``session`` - :public-api:`IWorkflowSession </ch/ivyteam/ivy/workflow/IWorkflowSession.html>` ブジェクトは、現在のセッションのユーザーに属するすべてのワークフローオブジェクト（タスクとケース）にアクセスできます。以下の場合、ワークフローオブジェクトはユーザーに属します。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:324
+#: ../../source/reference/process/ivyscript/reference.rst:312
 msgid "A task is assigned to him or a role he owns."
 msgstr "タスクがユーザーまたはユーザーが所有するロールに割り当てられている。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:325
+#: ../../source/reference/process/ivyscript/reference.rst:313
 msgid "A task he is currently working on."
 msgstr "ユーザーが現在作業しているタスクである。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:326
+#: ../../source/reference/process/ivyscript/reference.rst:314
 msgid "A task he worked on in the past (needs permission)."
 msgstr "ユーザーが過去に作業したタスクである（権限が必要）。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:327
+#: ../../source/reference/process/ivyscript/reference.rst:315
 msgid "A task that a member of a role he owns has worked on in the past (needs permission)."
 msgstr "ユーザーが所有するロールのメンバーが過去に作業したタスク（権限が必要）。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:329
+#: ../../source/reference/process/ivyscript/reference.rst:317
 msgid "A case he has started (needs permission)."
 msgstr "ユーザーが開始したケースである（権限が必要）。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:330
+#: ../../source/reference/process/ivyscript/reference.rst:318
 msgid "A case that have been started by a member of a role he owns (needs permission),"
 msgstr "ユーザーが所有するロールのメンバーによって開始されたケース（権限が必要）。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:332
+#: ../../source/reference/process/ivyscript/reference.rst:320
 msgid "A case that has a task which he worked on (needs permission)."
 msgstr "ユーザーが作業したタスクを含むケースである（権限が必要）。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:333
+#: ../../source/reference/process/ivyscript/reference.rst:321
 msgid "A case that has a task which a member of a role he owns has worked on in the past (needs permission)."
 msgstr "ユーザーが所有するロールのメンバーが過去に作業したタスクを含むケース（権限が必要）。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:336
+#: ../../source/reference/process/ivyscript/reference.rst:324
 msgid "``task`` - an :public-api:`ITask </ch/ivyteam/ivy/workflow/ITask.html>` object, the representation of the user's current work unit in the process under execution."
 msgstr "``task`` - :public-api:`ITask </ch/ivyteam/ivy/workflow/ITask.html>` ブジェクトで、実行中のプロセスにおけるユーザーの現在の作業単位を表します。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:339
+#: ../../source/reference/process/ivyscript/reference.rst:327
 msgid "``case`` - an :public-api:`ICase </ch/ivyteam/ivy/workflow/ICase.html>` instance that represents the current process under execution"
 msgstr "``case`` - :public-api:`ICase </ch/ivyteam/ivy/workflow/ICase.html>` ンスタンスで、実行中のプロセスを表します。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:342
+#: ../../source/reference/process/ivyscript/reference.rst:330
 msgid "``cms`` - a :public-api:`IContentManagmentSystem </ch/ivyteam/ivy/cm/IContentManagementSystem.html>` object representing the CMS used in this project."
 msgstr "``cms`` - :public-api:`IContentManagmentSystem </ch/ivyteam/ivy/cm/IContentManagementSystem.html>` ブジェクトで、このプロジェクトで使用する CMS を表します。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:345
+#: ../../source/reference/process/ivyscript/reference.rst:333
 msgid "``html`` - a :public-api:`IHTMLDialogContext </ch/ivyteam/ivy/htmldialog/IHTMLDialogContext.html>` object specifies the Axon Ivy HTML environment"
 msgstr "``html`` - :public-api:`IHTMLDialogContext </ch/ivyteam/ivy/htmldialog/IHTMLDialogContext.html>` ブジェクトで、Axon Ivy の HTML 環境を指定します。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:348
+#: ../../source/reference/process/ivyscript/reference.rst:336
 msgid "``log`` - a :public-api:`Logger </ch/ivyteam/log/Logger.html>` object. You can define log outputs here that will be collected for each run. You can see these log entries in the :ref:`Runtime Log View <runtimelog-view>`."
 msgstr "``log`` - a :public-api:`Logger </ch/ivyteam/log/Logger.html>` ブジェクトです。ここでは、実行ごとに収集されるログの出力を定義できます。これらのログエントリは :ref:`ランタイムログビュー<runtimelog-view>` 見ることができます。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:352
+#: ../../source/reference/process/ivyscript/reference.rst:340
 msgid "``security`` - a :public-api:`ISecurityContext </ch/ivyteam/ivy/security/ISecurityContext.html>` object giving access to all security objects (all users, roles, sessions) for the application under execution. Can be used to build a whole user and role administration UI application. There is a security context for each application and vice versa."
 msgstr "``security`` - :public-api:`ISecurityContext </ch/ivyteam/ivy/security/ISecurityContext.html>` ブジェクトで、実行中のアプリケーションのすべてのセキュリティオブジェクト（すべてのユーザー、ロール、セッション）にアクセスできます。ユーザーとロールの管理 UI アプリケーション全体を作成するのに使用できます。各アプリケーションにはセキュリティコンテキストがあり、各セキュリティコンテキストにはアプリケーションがあります。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:357
+#: ../../source/reference/process/ivyscript/reference.rst:345
 msgid "``extensions`` - a :public-api:`IExtensions </ch/ivyteam/ivy/extension/IExtensions.html>` instance allowing access to Axon Ivy ``extensions``"
 msgstr "``extensions`` - :public-api:`IExtensions </ch/ivyteam/ivy/extension/IExtensions.html>` ンスタンスで、Axon Ivy の ``拡張機能`` にアクセスできます。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:360
+#: ../../source/reference/process/ivyscript/reference.rst:348
 msgid "``datacache`` - the reference to the :public-api:`IDataCacheContext </ch/ivyteam/ivy/data/cache/IDataCacheContext.html>` instances for the application and session"
 msgstr "``datacache`` - アプリケーションおよびセッション用の :public-api:`IDataCacheContext </ch/ivyteam/ivy/data/cache/IDataCacheContext.html>` インスタンスへの参照"
 
-#: ../../source/reference/process/ivyscript/reference.rst:363
+#: ../../source/reference/process/ivyscript/reference.rst:351
 msgid "``persistence`` - references to the existing persistence units in this application (see :ref:`persistence-configuration-editor` and :ref:`persistence-api` for more information about the API of the :ref:`Persistence <persistence>`)"
 msgstr "``persistence`` - このアプリケーション内の既存の永続性ユニットへの参照（ :ref:`Persistence <persistence>` のAPIに関する詳細は、「 :ref:`persistence-configuration-editor` 」および「 :ref:`persistence-api` 」を参照）"
 
-#: ../../source/reference/process/ivyscript/reference.rst:368
+#: ../../source/reference/process/ivyscript/reference.rst:356
 msgid "``var`` - references to the variables that are defined for this application (see :ref:`variables` for more information)"
 msgstr "``var`` - このアプリケーションに定義されている変数への参照（詳細については、「 :ref:`variables` 」を参照）。"
 
-#: ../../source/reference/process/ivyscript/reference.rst:374
+#: ../../source/reference/process/ivyscript/reference.rst:362
 msgid "The ``html`` object is only available within a business process."
 msgstr "``html`` オブジェクトはビジネスプロセス内でのみ使用可能です。"
 
@@ -19027,7 +19142,7 @@ msgstr "代替ゲートウェイ要素は、終了条件の評価に応じて、
 #: ../../source/reference/process/process-elements/process-end-page.rst:15
 #: ../../source/reference/process/process-elements/process-end.rst:15
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:40
-#: ../../source/reference/process/process-elements/program-start.rst:17
+#: ../../source/reference/process/process-elements/program-start.rst:28
 #: ../../source/reference/process/process-elements/rest-client-activity.rst:15
 #: ../../source/reference/process/process-elements/script-step.rst:24
 #: ../../source/reference/process/process-elements/signal-boundary-event.rst:18
@@ -20374,7 +20489,7 @@ msgid "|element| The *Program Interface Activity* element is located in the *Act
 msgstr "|element| *プログラムインターフェースアクティビティ* 要素は、プロセスエディターパレットの *アクティビティ* ドロワーにあります。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:133
-#: ../../source/reference/process/process-elements/program-start.rst:121
+#: ../../source/reference/process/process-elements/program-start.rst:132
 #: ../../source/reference/process/process-elements/user-dialog.rst:39
 #: ../../source/reference/process/process-elements/user-task.rst:51
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:134
@@ -20402,24 +20517,24 @@ msgid "Still, there might be edge cases where you prefer the programmable elemen
 msgstr "それでも、スタイルの方が作業しやすい、 :ref:`process-element-program-start`  :ref:`process-element-wait-program-intermediate-event` Bean の実装で知識を習得してきたなど、要素の設定にプログラマブルインフラストラクチャを使用したい場合は、引き続き使用できます。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:43
-#: ../../source/reference/process/process-elements/program-start.rst:23
+#: ../../source/reference/process/process-elements/program-start.rst:34
 msgid "Java Bean Tab"
 msgstr "Java Bean タブ"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:45
-#: ../../source/reference/process/process-elements/program-start.rst:25
+#: ../../source/reference/process/process-elements/program-start.rst:36
 msgid "On this tab you define the Java class to be executed."
 msgstr "このタブでは、実行する Java クラスを定義します。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:47
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:50
-#: ../../source/reference/process/process-elements/program-start.rst:27
-#: ../../source/reference/process/process-elements/program-start.rst:30
+#: ../../source/reference/process/process-elements/program-start.rst:38
+#: ../../source/reference/process/process-elements/program-start.rst:41
 msgid "Start tab"
 msgstr "開始タブ"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:52
-#: ../../source/reference/process/process-elements/program-start.rst:32
+#: ../../source/reference/process/process-elements/program-start.rst:43
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:36
 msgid "Java Class"
 msgstr "Java クラス"
@@ -20446,14 +20561,14 @@ msgid "Defines a timeout for the return call to the Java PI class. A timeout err
 msgstr "Java PI クラスの return 呼び出しのタイムアウトを定義します。タイムアウトエラーは、エラーをキャッチす :ref:`process-element-error-start` により処理できます。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:66
-#: ../../source/reference/process/process-elements/program-start.rst:44
-#: ../../source/reference/process/process-elements/program-start.rst:50
+#: ../../source/reference/process/process-elements/program-start.rst:55
+#: ../../source/reference/process/process-elements/program-start.rst:61
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:61
 msgid "Configuration Tab"
 msgstr "設定タブ"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:68
-#: ../../source/reference/process/process-elements/program-start.rst:46
+#: ../../source/reference/process/process-elements/program-start.rst:57
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:63
 msgid "The custom editor UI provided by the implementation of :code:`ch.ivyteam.ivy.process.program.ui.ProgramEditorUi` allows to configure its execution."
 msgstr ":code:`ch.ivyteam.ivy.process.program.ui.ProgramEditorUi` の実装が提供するカスタムエディター UI で、実行方法を設定できます。"
@@ -20464,7 +20579,7 @@ msgid "Editor Tab"
 msgstr "エディターのタブ"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:75
-#: ../../source/reference/process/process-elements/program-start.rst:53
+#: ../../source/reference/process/process-elements/program-start.rst:64
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:70
 msgid "A custom editor example"
 msgstr "カスタムエディターの例"
@@ -20478,7 +20593,7 @@ msgid "In order to supply a Program implementation, additional API is needed. Ad
 msgstr "Program 実装を提供するには、追加の API が必要です。取得するには、プロジェクトの :file:`pom.xml` に次の依存関係を追加します。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:84
-#: ../../source/reference/process/process-elements/program-start.rst:74
+#: ../../source/reference/process/process-elements/program-start.rst:85
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:85
 msgid "API reference"
 msgstr "API について"
@@ -20564,7 +20679,7 @@ msgid "Implementing the :code:`ProgramIconDecorator` is highly recommended for P
 msgstr ":ref:`market` でコネクターとして配布する Program Interface Activity には、:code:`ProgramIconDecorator` の実装を強く推奨します。"
 
 #: ../../source/reference/process/process-elements/program-interface-activity.rst:126
-#: ../../source/reference/process/process-elements/program-start.rst:114
+#: ../../source/reference/process/process-elements/program-start.rst:125
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:126
 msgid "Example implementation"
 msgstr "実装の例"
@@ -20577,76 +20692,84 @@ msgstr "|element| *エラー開始イベント* 要素は、プロセスエデ�
 msgid "The Program Start element allows you to start a process by a custom trigger. Therefore, it is perfect to integrate legacy-systems or any java-implementation you can think of being useful in starting workflow-cases."
 msgstr "プログラム開始要素を使用して、カスタムトリガーによりプロセスを開始できます。ワークフローケースの開始に有用だと思うレガシーシステムや Java 実装を統合するのに最適です。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:33
+#: ../../source/reference/process/process-elements/program-start.rst:17
+msgid "VS Code Designer"
+msgstr "VS Code Designer"
+
+#: ../../source/reference/process/process-elements/program-start.rst:19
+msgid "In the VS Code Designer, Program Starts are disabled by default. This prevents them from firing start signals during development and interrupting the developer. To activate a Program Start, select the element in the process editor and click the \"Activate Program Start\" button. The Program Start is activated and will fire as soon as its custom trigger fires. It will remain active until the application is restarted."
+msgstr "VS Code Designer では、Program Start はデフォルトで無効になっています。これにより、開発中に開始シグナルが発生して開発者の作業が中断されるのを防ぎます。Program Start を有効にするには、プロセスエディターで要素を選択し、「Activate Program Start」ボタンをクリックします。Program Start が有効になり、カスタムトリガーが発生すると実行されます。アプリケーションを再起動するまで有効なままです。"
+
+#: ../../source/reference/process/process-elements/program-start.rst:44
 msgid "Fully qualified name of the Java class that implements the ``ch.ivyteam.ivy.process.eventstart.IProcessStartEventBean`` interface."
 msgstr "``ch.ivyteam.ivy.process.eventstart.IProcessStartEventBean`` インターフェースを実装する Java クラスの完全修飾名。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:37
+#: ../../source/reference/process/process-elements/program-start.rst:48
 msgid "Defines the role that is required to be able to start a process. The bean will set up an authorized session that calls the ``fireProcessStartEventRequest()`` from the ``eventRuntime`` to trigger a process."
 msgstr "プロセスを開始するのに必要なロールを定義します。Bean は、プロセスをトリガーするため、``eventRuntime`` から``fireProcessStartEventRequest()`` 呼び出す、許可されたセッションをセットアップします。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:59
+#: ../../source/reference/process/process-elements/program-start.rst:70
 msgid "Existing Beans"
 msgstr "既存の Bean"
 
-#: ../../source/reference/process/process-elements/program-start.rst:61
+#: ../../source/reference/process/process-elements/program-start.rst:72
 msgid "TimerBean"
 msgstr "TimerBean"
 
-#: ../../source/reference/process/process-elements/program-start.rst:62
+#: ../../source/reference/process/process-elements/program-start.rst:73
 msgid "A bean that starts processes periodically with a defined delay or at certain times defined by a daily time or standard CRON expression. The configuration can either be configured directly or indirectly via a variable. If the variable changes the bean is reconfigured automatically."
 msgstr "定義された遅延で、または時刻や標準的な CRON 式で定義された時間に定期的にプロセスを開始する Bean。設定は直接、または変数により間接的に行うことができます。変数が変わると、Beam は自動的に再設定されます。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:76
+#: ../../source/reference/process/process-elements/program-start.rst:87
 msgid "The Program Start consumes a Java class that implements the :code:`ch.ivyteam.ivy.process.eventstart.IProcessStartEventBean` interface."
 msgstr "Program Start は、:code:`ch.ivyteam.ivy.process.eventstart.IProcessStartEventBean` インターフェースを実装する Java クラスを使用します。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:80
+#: ../../source/reference/process/process-elements/program-start.rst:91
 msgid "The common way to implement a Program Start is:"
 msgstr "プログラム開始を実装する一般的な方法は:"
 
-#: ../../source/reference/process/process-elements/program-start.rst:82
+#: ../../source/reference/process/process-elements/program-start.rst:93
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:93
 msgid "Implement the :code:`initialize()` method:"
 msgstr ":code:`initialize()` メソッドを実行します"
 
-#: ../../source/reference/process/process-elements/program-start.rst:84
+#: ../../source/reference/process/process-elements/program-start.rst:95
 msgid "fetch the :code:`IProcessStartEventBeanRuntime` and keep it in a member variable for later use"
 msgstr ":code:`IProcessStartEventBeanRuntime` を取得し、後で使用するためにメンバー変数に保存します"
 
-#: ../../source/reference/process/process-elements/program-start.rst:85
+#: ../../source/reference/process/process-elements/program-start.rst:96
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:96
 msgid "define the polling interval to check for new runs"
 msgstr "新しい実行を確認するポーリング間隔を定義します"
 
-#: ../../source/reference/process/process-elements/program-start.rst:86
+#: ../../source/reference/process/process-elements/program-start.rst:97
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:97
 msgid "(optional) read configuration parameters from custom widgets"
 msgstr "（任意）カスタムウィジェットから構成パラメーターを読み取ります"
 
-#: ../../source/reference/process/process-elements/program-start.rst:88
+#: ../../source/reference/process/process-elements/program-start.rst:99
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:99
 msgid "Implement the :code:`poll()` method:"
 msgstr ":code:`poll()` メソッドを実装します。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:90
+#: ../../source/reference/process/process-elements/program-start.rst:101
 msgid "check for new runs and call the method :code:`fireProcessStartEventRequest()` of :code:`IProcessStartEventBeanRuntime` to start a new process instance"
 msgstr "新しい実行を確認し、 :code:`IProcessStartEventBeanRuntime` の :code:`fireProcessStartEventRequest()` メソッドを呼び出して、新しいプロセスインスタンスを開始します。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:93
+#: ../../source/reference/process/process-elements/program-start.rst:104
 msgid "If you use an Axon Ivy Cluster, you may mark your implementation with the :public-api:`IMultiNodeCapable </ch/ivyteam/ivy/process/beans/IMultiNodeCapable.html>` interface. This will enable your Program Start not only on the master node, but on all available nodes."
 msgstr "Axon Ivy Cluster を使用する場合、:public-api:`IMultiNodeCapable </ch/ivyteam/ivy/process/beans/IMultiNodeCapable.html>` インターフェースで実装をマークできます。これにより、マスターノードだけでなく、使用可能なすべてのノードでプログラム開始が有効になります。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:99
+#: ../../source/reference/process/process-elements/program-start.rst:110
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:111
 msgid "Custom configuration"
 msgstr "カスタム設定"
 
-#: ../../source/reference/process/process-elements/program-start.rst:101
+#: ../../source/reference/process/process-elements/program-start.rst:112
 msgid "Very likely your Program Start implementation will accept configuration parameters to define the local environment. For instance a system specific file path to look for files being produced by a legacy system."
 msgstr "プログラムインターフェースアクティビティの実装では、レガシーシステムで作成されるファイルを検索するシステム固有のファイルパスなど、ローカル環境を定義する設定パラメーターを受け入れる可能性が高いです。"
 
-#: ../../source/reference/process/process-elements/program-start.rst:105
+#: ../../source/reference/process/process-elements/program-start.rst:116
 #: ../../source/reference/process/process-elements/wait-program-intermediate-event.rst:117
 msgid "We help you with these configs by providing an accessor to statically configured element configuration via :code:`ch.ivyteam.ivy.process.extension.ProgramConfig` which is provided in the :code:`initialize()` method."
 msgstr ":public-api:`getConfig() </ch/ivyteam/ivy/process/eventstart/AbstractProcessStartEventBean.html#getConfig()>` から静的に設定された要素を設定するためのアクセサを提供して、そのような設定を行うことができます。"
@@ -26502,8 +26625,8 @@ msgid "Docker's infrastructure enables you to automate various kinds of infrastr
 msgstr "Docker のインフラストラクチャでは、さまざまなインフラストラクチャのセットアップを自動化できます。そのため、主な移行手順もさまざまで、実際のセットアップに大きく依存します。ここでは、Docker ベースの Axon Ivy Engine を別のメジャーバージョンに移行する際の主な手順を紹介します。"
 
 #: ../../source/technical-info/migration/major/docker.rst:12
-msgid "All changes to the official Docker images are documented in the `CHANGELOG <https://github.com/axonivy/docker-image/blob/master/CHANGELOG.md>`_. In particular, changes to paths or volumes are important to ensure a smooth migration process."
-msgstr "公式 Docker イメージの変更点はすべて `CHANGELOG <https://github.com/axonivy/docker-image/blob/master/CHANGELOG.md>`_ に記載されています。特に、パスやボリュームの変更は移行を円滑に進めるうえで重要です。"
+msgid "All changes to the official Docker images are documented in the `CHANGELOG <https://github.com/axonivy/docker-image/blob/main/CHANGELOG.md>`_. In particular, changes to paths or volumes are important to ensure a smooth migration process."
+msgstr "公式 Docker イメージへの変更はすべて `CHANGELOG <https://github.com/axonivy/docker-image/blob/main/CHANGELOG.md>`_ に記載されています。特に、パスやボリュームの変更は移行を円滑に進めるうえで重要です。"
 
 #: ../../source/technical-info/migration/major/docker.rst:18
 #: ../../source/technical-info/migration/major/linux.rst:10
@@ -26603,47 +26726,47 @@ msgstr "移行に関する注記"
 msgid "This chapter informs you in detail about incompatibilities that were introduced between different Axon Ivy versions and tells you what needs to be done to get your existing projects working with the newest version. Go through the migration notes from version to version."
 msgstr "この章では、Axon Ivy の異なるバージョン間の非互換性について詳しく述べ、既存のプロジェクトを最新バージョンで動作させるためにすべきことを説明します。バージョンからバージョンへの移行に関する注記に目を通してください。"
 
-#: ../../source/technical-info/migration/migration-notes.rst:21
+#: ../../source/technical-info/migration/migration-notes.rst:22
 msgid "Previous Migration Notes"
 msgstr "以前の移行に関する注記"
 
-#: ../../source/technical-info/migration/migration-notes.rst:22
+#: ../../source/technical-info/migration/migration-notes.rst:23
 msgid ":ref:`migration-tools` still support migrating directly from this version:"
 msgstr ":ref:`migration-tools` は、このバージョンからの直接移行をサポートしています。"
 
-#: ../../source/technical-info/migration/migration-notes.rst:24
+#: ../../source/technical-info/migration/migration-notes.rst:25
 msgid ":dev-url:`Migrating from 10.0 to 12.0 </doc/12.0/migration-notes>`"
 msgstr ":dev-url:`10.0 から 12.0 への移行</doc/12.0/migration-notes>`"
 
-#: ../../source/technical-info/migration/migration-notes.rst:26
+#: ../../source/technical-info/migration/migration-notes.rst:27
 msgid "Migrating from these versions is no longer supported by the :ref:`migration-tools`:"
 msgstr "これらのバージョンからの移行は、 :ref:`migration-tools` のサポート対象外になりました。"
 
-#: ../../source/technical-info/migration/migration-notes.rst:28
+#: ../../source/technical-info/migration/migration-notes.rst:29
 msgid ":dev-url:`Migrating from 8.0 to 10.0 </doc/10.0/migration-notes>`"
 msgstr ":dev-url:`8.0 から 10.0 への移行</doc/10.0/migration-notes>`"
 
-#: ../../source/technical-info/migration/migration-notes.rst:29
+#: ../../source/technical-info/migration/migration-notes.rst:30
 msgid ":dev-url:`Migrating from 7.0 to 8.0 </doc/8.0.0/migration-notes>`"
 msgstr ":dev-url:`7.0 から 8.0 への移行</doc/8.0.0/migration-notes>`"
 
-#: ../../source/technical-info/migration/migration-notes.rst:30
+#: ../../source/technical-info/migration/migration-notes.rst:31
 msgid ":dev-url:`Migrating from 6.0 to 7.0 </doc/7.0.0/migration-notes>`"
 msgstr ":dev-url:`6.0 から 7.0 への移行</doc/7.0.0/migration-notes>`"
 
-#: ../../source/technical-info/migration/migration-notes.rst:31
+#: ../../source/technical-info/migration/migration-notes.rst:32
 msgid ":dev-url:`Migrating from 5.1 to 6.0 </doc/6.0.0/migration-notes>`"
 msgstr ":dev-url:`5.1 から 6.0 への移行</doc/6.0.0/migration-notes>`"
 
-#: ../../source/technical-info/migration/migration-notes.rst:32
+#: ../../source/technical-info/migration/migration-notes.rst:33
 msgid ":dev-url:`Migrating from 5.0 to 5.1 </doc/5.1.0/migration-notes>`"
 msgstr ":dev-url:`5.0 から 5.1 への移行</doc/5.1.0/migration-notes>`"
 
-#: ../../source/technical-info/migration/migration-notes.rst:33
+#: ../../source/technical-info/migration/migration-notes.rst:34
 msgid ":dev-url:`Migrating from 4.3 to 5.0 </doc/5.0.5/migration-notes>`"
 msgstr ":dev-url:`4.3 から 5.0 への移行</doc/5.0.5/migration-notes>`"
 
-#: ../../source/technical-info/migration/migration-notes.rst:35
+#: ../../source/technical-info/migration/migration-notes.rst:36
 msgid "Please migrate first to a newer version that still supports your old version and then migrate to the next version. E.g., for migrating from 6.0 to 12.0, first install 8.0 and migrate your old Axon Ivy Engine from 6.0 to 8.0 and then install 12.0 and migrate from 8.0 to 12.0."
 msgstr "古いバージョンをサポートしている新しいバージョンに移行してから、次のバージョンに移行してください。例えば 6.0 から 12.0 に移行する場合は、最初に 8.0 をインストールし、古い Axon Ivy Engine を 6.0 から 8.0 に移行してから、12.0 をインストールし、8.0 から 12.0 に移行します。"
 
@@ -26673,6 +26796,8 @@ msgstr "13.1へのアップグレードは、Axon Ivy Engine 10.0以降からの
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:148
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:187
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:206
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:25
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:41
 msgid "|tag-ops-changed|"
 msgstr "|tag-ops-changed|"
 
@@ -26758,6 +26883,7 @@ msgstr "ケースの範囲のオーバーライドの削除"
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:782
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:790
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:799
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:107
 msgid "|tag-project-removed|"
 msgstr "|tag-project-removed|"
 
@@ -26798,6 +26924,7 @@ msgstr "Server Control Center for Windows の削除"
 #: ../../source/technical-info/migration/_tagLegend.rst:19
 #: ../../source/technical-info/migration/migration-notes-120-131.rst:92
 #: ../../source/technical-info/migration/migration-notes-120-140.rst:761
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:15
 msgid "|tag-ops-removed|"
 msgstr "|tag-ops-removed|"
 
@@ -27825,6 +27952,118 @@ msgstr "プラットフォームの API と実装ライブラリを Java EE（:c
 #: ../../source/technical-info/migration/migration-notes-132-140.rst:504
 msgid "In the Axon Ivy Market, we maintain a `MIGRATE14 log <https://github.com/axonivy-market/market-up2date-keeper/blob/master/doc/MIGRATE14.md>`_ of popular manual conversion steps. You can use it for applied examples or feed it to your Agent for assisted migration."
 msgstr "Axon Ivy Market では、よくある手動変換手順をまとめた `MIGRATE14 log <https://github.com/axonivy-market/market-up2date-keeper/blob/master/doc/MIGRATE14.md>`_ を管理しています。具体例の確認や、支援付き移行のために Agent に読み込ませる際に利用できます。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:4
+msgid "Migrating from 14.0 to 15.1"
+msgstr "14.0 から 15.1 への移行"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:9
+msgid "We cleaned up the commands of the :ref:`engine-config-cli`. If you call the EngineConfigCli in scripts or containers, adjust the calls as described below."
+msgstr ":ref:`engine-config-cli` のコマンドを整理しました。スクリプトやコンテナーで EngineConfigCli を呼び出している場合は、以下の説明に従って呼び出しを変更してください。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:13
+msgid "Command wait-for-db-server removed"
+msgstr "wait-for-db-server コマンドの削除"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:17
+msgid "The command :code:`wait-for-db-server` has been removed without replacement. There should be no use case where this command is needed, because the Axon Ivy Engine itself waits for the system database server at startup. Remove the call from your scripts."
+msgstr "コマンド :code:`wait-for-db-server` は、代替コマンドなしで削除されました。Axon Ivy Engine 自体が起動時にシステムデータベースサーバーを待機するため、このコマンドが必要となるユースケースはありません。スクリプトからこの呼び出しを削除してください。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:23
+msgid "Command set-property replaced by set-config"
+msgstr "set-property コマンドを set-config に置き換え"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:27
+msgid "The command :code:`set-property` has been replaced by :code:`set-config`. The parameters are the same. Rename the command in your scripts:"
+msgstr "コマンド :code:`set-property` は :code:`set-config` に置き換えられました。パラメーターは同じです。スクリプト内のコマンド名を変更してください。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:39
+msgid "Parameter tmpDir of migrate-engine replaced"
+msgstr "migrate-engine の tmpDir パラメーターを置き換え"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:43
+msgid "The second parameter :code:`<tmpDir>` of the command :code:`migrate-engine` has been replaced by the option :code:`--use-temp-config-dir`. The parameter was misleading because it expected :code:`true` or :code:`false` instead of a directory. The command now fails if you still provide it."
+msgstr "コマンド :code:`migrate-engine` の 2 番目のパラメーター :code:`<tmpDir>` は、オプション :code:`--use-temp-config-dir` に置き換えられました。このパラメーターはディレクトリではなく :code:`true` または :code:`false` を指定するもので、誤解を招くものでした。引き続き指定すると、コマンドは失敗します。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:48
+msgid "If you provided :code:`true`, use the option :code:`--use-temp-config-dir`."
+msgstr ":code:`true` を指定していた場合は、オプション :code:`--use-temp-config-dir` を使用してください。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:49
+msgid "If you provided :code:`false`, remove the parameter."
+msgstr ":code:`false` を指定していた場合は、パラメーターを削除してください。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:65
+msgid "HSQLDB replaced by H2"
+msgstr "HSQLDB を H2 に置き換え"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:67
+msgid "|tag-project-changed| |tag-ops-changed|"
+msgstr "|tag-project-changed| |tag-ops-changed|"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:69
+msgid "The HSQLDB JDBC driver is no longer part of Axon Ivy. We ship the H2 JDBC driver instead. The in-memory system database of the :ref:`demo-mode` now uses H2 as well."
+msgstr "HSQLDB JDBC ドライバーは Axon Ivy に含まれなくなりました。代わりに H2 JDBC ドライバーが同梱されています。:ref:`demo-mode` のインメモリシステムデータベースも H2 を使用するようになりました。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:73
+msgid "If your project uses HSQLDB as :ref:`external database <database-configuration>`, for example for tests or demos, switch to H2 in the :file:`databases.yaml`:"
+msgstr "テストやデモなどでプロジェクトが HSQLDB を :ref:`外部データベース <database-configuration>` として使用している場合は、:file:`databases.yaml` で H2 に切り替えてください。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:90
+msgid "Without :code:`DB_CLOSE_DELAY=-1`, H2 drops an in-memory database as soon as its last connection is closed."
+msgstr ":code:`DB_CLOSE_DELAY=-1` がない場合、最後の接続が閉じられると H2 はインメモリデータベースを直ちに破棄します。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:92
+msgid "Check your SQL statements, because the SQL syntax of H2 differs from HSQLDB in some details."
+msgstr "H2 の SQL 構文は一部の点で HSQLDB と異なるため、SQL 文を確認してください。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:94
+msgid "H2 cannot read the database files of HSQLDB. If you use a file-based HSQLDB database, export your data and import it into the new database."
+msgstr "H2 は HSQLDB のデータベースファイルを読み取れません。ファイルベースの HSQLDB データベースを使用している場合は、データをエクスポートして新しいデータベースにインポートしてください。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:97
+msgid "If you have explicitly configured HSQLDB as system database in your :file:`ivy.yaml`, remove that configuration. The Axon Ivy Engine then uses its built-in in-memory system database."
+msgstr ":file:`ivy.yaml` で HSQLDB をシステムデータベースとして明示的に設定している場合は、その設定を削除してください。Axon Ivy Engine は組み込みのインメモリシステムデータベースを使用します。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:105
+msgid "JSP pages removed"
+msgstr "JSP ページの削除"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:109
+msgid "JSP pages are no longer supported. This affects your project if it contains :file:`.jsp`, :file:`.jspx` or :file:`.jspf` files in the :file:`webContent` directory or in the :ref:`CMS <CMS>`."
+msgstr "JSP ページはサポートされなくなりました。プロジェクトの :file:`webContent` ディレクトリまたは :ref:`CMS <CMS>` に :file:`.jsp`、:file:`.jspx`、:file:`.jspf` ファイルが含まれている場合に影響します。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:113
+msgid "The Axon Ivy Engine no longer executes JSP pages. Requests to these files are answered with the HTTP status 404."
+msgstr "Axon Ivy Engine は JSP ページを実行しなくなりました。これらのファイルへのリクエストには HTTP ステータス 404 が返されます。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:115
+msgid "The process validation reports an error if an end page or a task switch element refers to a JSP page."
+msgstr "終了ページまたはタスク切り替え要素が JSP ページを参照している場合、プロセス検証でエラーが報告されます。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:117
+msgid "The Public API class :code:`ch.ivyteam.ivy.page.engine.jsp.IvyJSP` has been removed."
+msgstr "Public API クラス :code:`ch.ivyteam.ivy.page.engine.jsp.IvyJSP` は削除されました。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:120
+msgid "There is no automatic conversion. Replace your JSP pages as follows and select the new page in the affected process elements:"
+msgstr "自動変換はありません。以下のように JSP ページを置き換え、影響を受けるプロセス要素で新しいページを選択してください。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:123
+msgid "If the page shows process data or uses the :code:`ivy` variable, create a :ref:`static JSF page <static-jsf-pages>` in the :file:`webContent/view` directory."
+msgstr "ページにプロセスデータを表示する場合、または :code:`ivy` 変数を使用する場合は、:file:`webContent/view` ディレクトリに :ref:`静的 JSF ページ <static-jsf-pages>` を作成してください。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:126
+msgid "If the page only has static content, use a plain HTML :ref:`web page <user-interface-web-page>`."
+msgstr "ページに静的コンテンツしかない場合は、プレーン HTML の :ref:`Web ページ <user-interface-web-page>` を使用してください。"
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:129
+msgid "Before, in :file:`webContent/endPage.jsp`:"
+msgstr "変更前（:file:`webContent/endPage.jsp`）："
+
+#: ../../source/technical-info/migration/migration-notes-140-151.rst:142
+msgid "Now, in :file:`webContent/view/endPage.xhtml`:"
+msgstr "変更後（:file:`webContent/view/endPage.xhtml`）："
 
 #: ../../source/technical-info/migration/migration-tools.rst:4
 msgid "Migration Tools"
@@ -33217,3 +33456,72 @@ msgstr "Axon Ivy Engine は定期的に新しいバージョンを確認し、�
 
 #~ msgid "Since Axon Ivy Engine 14.0.3, the IvyFileServlet requires authentication by default when downloading application files. Access to case documents is also restricted to users involved in the corresponding case. If you need to preserve anonymous access, set :code:`WebServer.Servlet.IvyFileServlet.RequireAuthentication` to :code:`false` in the Engine's :ref:`ivy-yaml` configuration. This weakens the security of file downloads and is not recommended."
 #~ msgstr ""
+
+#~ msgid "Fixing the engine version does not automatically fix the Designer extension version. The Designer can specify a minimum patch version, should it become necessary to enforce a minimum version of the engine in order to work properly."
+#~ msgstr "エンジンバージョンの修正は、Designer拡張バージョンを自動的に修正しません。 Designer は、最小限のパッチバージョンを指定できます。エンジンの最小バージョンを適切に機能させるために必要になります."
+
+#~ msgid "If you happen to have a too old engine version specified in :code:`axonivy.engine.releaseTrain`, the Designer will inform you that it is not compatible with that old engine version anymore."
+#~ msgstr ":code:`axonivy.engine.releaseTrain` で指定された古いエンジンバージョンがまだある場合は、その古いエンジンバージョンと互換性がないことを通知します."
+
+#~ msgid "To solve this, you will have to manually install an older version of the Designer extension."
+#~ msgstr "これを解決するには、Designer拡張の古いバージョンを手動でインストールする必要があります."
+
+#~ msgid "Enter :code:`Axon Ivy PRO Designer 14`"
+#~ msgstr ":code:`Axon Ivy PRO Designer 14` を入力します"
+
+#~ msgid "Choose the version one below the currently installed version"
+#~ msgstr "現在インストールされているバージョンより1つ前のバージョンを選択します"
+
+#~ msgid "Use case 2 : Work with a milestone release"
+#~ msgstr "ユースケース2:マイルストーンリリースで作業"
+
+#~ msgid "Milestone releases are snapshots of the current development versions. They allow you to work with new features, but at the same time offer you a stable Designer and engine version that does not change. Refer to this `blogpost <https://community.axonivy.com/d/1319-part-2-developing-in-vs-code-with-a-milestone-release>`_ for a tutorial on how to set it up."
+#~ msgstr "マイルストーンリリースは、現在の開発バージョンのスナップショットです。 それらはあなたが新しい機能を使うことを可能にしますが、同時に変更しない安定したデザイナーおよびエンジン版を提供します。 この `blogpost <https://community.axonivy.com/d/1319-part-2-developing-in-vs-code-with-a-milestone-release>`  を参考にしてください."
+
+#~ msgid "In short, to work with a specific milestone, for example milestone 34:"
+#~ msgstr "要するに、マイルストーン34などの特定のマイルストーンで動作します"
+
+#~ msgid "Configure the settings :code:`axonivy.engine.releaseTrain` to :code:`milestone`"
+#~ msgstr "設定 :code:`axonivy.engine.releaseTrain` を :code:`milestone` に設定します"
+
+#~ msgid "There might pop up a warning that your extension version is not a milestone version and there is a mismatch."
+#~ msgstr "エクステンションバージョンがマイルストーンバージョンではないという警告がポップアップし、ミスマッチがある可能性があります."
+
+#~ msgid "Choose the version :code:`14.0.34` where the 34 stands for milestone 34"
+#~ msgstr ":code:`14.0.34` バージョンを選択し、34はマイルストーン34を表します"
+
+#~ msgid "Run the command :code:`Developer: Reload Window` if not prompted"
+#~ msgstr "コマンドを実行する :code:`Developer: プロンプトが表示されていない場合は、Reload Window`"
+
+#~ msgid "The Designer will not most likely start to download the milestone 34 engine. After the download, you will again be asked to restart the window."
+#~ msgstr "設計者は、マイルストーン34エンジンをダウンロードし始める可能性がほとんどありません。 ダウンロード後、再びウィンドウを再起動するように求められます."
+
+#~ msgid "Release Train"
+#~ msgstr "リリース系列"
+
+#~ msgid "The console program is used to configure the Axon Ivy Engine, i.e., to configure, create or convert the system database."
+#~ msgstr "このコンソールプログラムを使用して、Axon Ivy Engine の設定、すなわちシステムデータベースの設定、作成、変換を行います。"
+
+#~ msgid "help"
+#~ msgstr "help"
+
+#~ msgid "Shows which commands and options are possible."
+#~ msgstr "実行可能なコマンドとオプションを表示します。"
+
+#~ msgid "<command> help"
+#~ msgstr "<command> help"
+
+#~ msgid "Inside of a JSP page, you can make use of the :ref:`Environment Variable Ivy <ivyscript-reference-environmentvariable>`. It is imported and declared as follows:"
+#~ msgstr "JSP ページ内では :ref:`Ivy 環境変数<ivyscript-reference-environmentvariable>` 使用できます。以下のようにインポートされ、宣言されます。"
+
+#~ msgid "You can also use the *in* object (i.e., process data) of the process where the associated process element is located. You can access the process data by using the ``ivy.html.get()`` method, e.g.,"
+#~ msgstr "また、関連付けられたプロセス要素が配置されるプロセスの *in* オブジェクト（プロセスデータ）を使用することもできます。例えば、 ``ivy.html.get()`` メソッドを使用して、プロセスデータにアクセスできます。"
+
+#~ msgid "Furthermore, you can insert references to content from the :file:`webContent` directory into your JSP content objects, e.g.,"
+#~ msgstr "さらに、コンテンツへの参照を :file:`webContent` ディレクトリから JSP コンテンツオブジェクトに挿入できます。"
+
+#~ msgid "**Access from JSP:**"
+#~ msgstr "**JSP からのアクセス：**"
+
+#~ msgid "The ``ivy`` variable is also accessible from JSP. You can import the class :public-api:`ch.ivyteam.ivy.page.engine.jsp.IvyJSP </ch/ivyteam/ivy/page/engine/jsp/IvyJSP.html>` and declare the variable ``ivy`` in your JSP as follows:"
+#~ msgstr "``ivy`` 変数は JSP からもアクセスできます。 :public-api:`ch.ivyteam.ivy.page.engine.jsp.IvyJSP </ch/ivyteam/ivy/page/engine/jsp/IvyJSP.html>` ラスをインポートし、JSP 内で以下のように ``ivy`` 変数を宣言します。"
